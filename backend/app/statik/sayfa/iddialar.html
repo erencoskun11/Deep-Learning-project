@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="idd.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<style>
+.idd-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:14px}
+.ikart{background:var(--kart);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.ikart.aktif-simdi{border-color:var(--vurgu);box-shadow:0 0 0 1px var(--vurgu)}
+.ikart .ust{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ikart h3{margin:0 0 4px;font-size:16px}
+.cubuk{display:grid;grid-template-columns:120px 1fr 52px;gap:8px;align-items:center;margin:6px 0;font-size:13px}
+.cubuk .bar{height:10px;margin:0}
+.ikart details{margin-top:8px}.ikart summary{cursor:pointer;color:var(--vurgu);font-size:13px}
+.form-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.form-izgara label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink2)}
+</style>
+</head><body><main>
+<h1 data-i18n="idd.baslik"></h1><p class="alt" data-i18n="idd.alt"></p>
+<div id="hata"></div>
+<div class="idd-izgara" id="liste"></div>
+<h2 data-i18n="idd.yeni"></h2>
+<div class="panel">
+ <p class="not" data-i18n="idd.yeni_not"></p>
+ <div class="form-izgara">
+  <label><span data-i18n="idd.f_id"></span><input id="f_id" placeholder="IDD-010"></label>
+  <label style="grid-column:span 2"><span data-i18n="idd.f_baslik"></span><input id="f_baslik"></label>
+  <label><span data-i18n="idd.f_varlik"></span><select id="f_varlik"></select></label>
+  <label><span data-i18n="idd.f_tip"></span><select id="f_tip"></select></label>
+ </div>
+ <div class="form-izgara" id="f_kosul" style="margin-top:10px"></div>
+ <div class="form-izgara" style="margin-top:10px">
+  <label><span data-i18n="idd.f_sonuc_yon"></span><select id="f_yon"><option value="yukselis"></option><option value="dusus"></option></select></label>
+  <label id="f_ay_k"><span data-i18n="idd.f_sonuc_ay"></span><select id="f_ay"><option>1</option><option>3</option><option>6</option><option selected>12</option></select></label>
+  <label><span data-i18n="idd.f_oran"></span><input id="f_oran" type="number" min="1" max="99" value="70"></label>
+  <label><span data-i18n="idd.f_agirlik"></span><input id="f_agirlik" type="number" min="0" max="1" step="0.05" value="0.5"></label>
+ </div>
+ <div class="sat" style="margin-top:12px"><button id="f_kaydet" data-i18n="idd.kaydet"></button><span class="not" id="f_durum"></span></div>
+</div>
+<p class="not" data-i18n="idd.dipnot" style="margin-top:12px"></p>
+<script>
+let D=null;
+const ALAN={ust_uste_yillik_getiri:[['yil_sayisi','number',2],['esik_yuzde','number',10],['yon','yon','uzeri']],son_n_ay_getiri:[['ay','ay',3],['esik_yuzde','number',15],['yon','yon','alti']],gosterge_esik:[['gosterge','gosterge','reel10'],['esik','number',0],['yon','yon','alti']],olay_sonrasi:[['olay','olay','btc_halving'],['pencere_ay','number',12]],periyodik_dusus:[['pencere_yil','number',10],['esik_yuzde','number',30]]};
+function kosulMetni(k){const y=k.yon==='alti'?t('idd.alti'):t('idd.uzeri');
+ if(k.tip==='ust_uste_yillik_getiri')return t('idd.k_yillik',{n:k.yil_sayisi,e:k.esik_yuzde,y});
+ if(k.tip==='son_n_ay_getiri')return t('idd.k_ay',{n:k.ay,e:k.esik_yuzde,y:k.yon==='alti'?t('idd.dustu'):t('idd.yukseldi')});
+ if(k.tip==='gosterge_esik')return t('idd.k_gosterge',{g:t(`idd.g_${k.gosterge}`),e:k.esik,y});
+ if(k.tip==='olay_sonrasi')return t('idd.k_olay',{o:t(`idd.o_${k.olay}`),n:k.pencere_ay});
+ if(k.tip==='periyodik_dusus')return t('idd.k_periyot',{n:k.pencere_yil,e:k.esik_yuzde});return ''}
+function sonucMetni(i){const s=i.sonuc;if(i.kosul.tip==='periyodik_dusus')return '';if(s.tip==='sonraki_yil_kapanis')return t('idd.s_yil',{y:s.yon==='yukselis'?t('idd.yukselis'):t('idd.dusus')});return t('idd.s_ay',{n:s.ay,y:s.yon==='yukselis'?t('idd.yukselis'):t('idd.dusus')})}
+function kart(r){const i=r.iddia,tt=r.test||{},s=tt.sonuc||{},sim=tt.simdi||{};
+ if(r.durum!=='ok')return `<div class="ikart"><h3>${i.id} · ${i.baslik||''}</h3><p class="asagi">${t('idd.gecersiz')}: ${(r.hatalar||[]).join(', ')}</p></div>`;
+ if(tt.durum!=='ok')return `<div class="ikart"><h3>${i.id} · ${i.baslik}</h3><p class="not">${t('idd.veri_yok')}</p></div>`;
+ const per=i.kosul.tip==='periyodik_dusus';
+ const bar=(ad,p,renk)=>`<div class="cubuk"><span>${ad}</span><div class="bar"><i style="width:${(p||0)*100}%;background:${renk}"></i></div><b>${p==null?'–':'%'+Math.round(p*100)}</b></div>`;
+ let h=`<div class="ikart ${sim.aktif?'aktif-simdi':''}"><div class="ust"><div><h3>${i.baslik}</h3><div class="not">${i.id} · ${t('varlik.'+({NASDAQ100:'nasdaq100',SP500:'sp500',ALTIN:'altin',BTC:'btc'})[i.varlik])} · ${kosulMetni(i.kosul)}${sonucMetni(i)?' → '+sonucMetni(i):''}</div></div>
+ <button data-id="${i.id}" data-d="${i.durum==='aktif'?'kapali':'aktif'}" class="degistir">${i.durum==='aktif'?t('idd.kapat'):t('idd.ac')}</button></div>`;
+ h+=bar(t('idd.iddia'),i.iddia_olasiligi,css('--mut'))+bar(t('idd.tarihsel'),s.tarihsel_oran,css('--vurgu'));
+ if(!per&&s.baz_oran!=null)h+=bar(t('idd.baz'),s.baz_oran,css('--grid'));
+ h+=`<div class="not">${per?t('idd.periyot_ozet',{n:s.olay_sayisi,b:s.bagimsiz_olay,ilk:tt.veri_baslangic}):t('idd.ozet',{n:s.olay_sayisi,k:s.tutan,a:s.guven_araligi?Math.round(s.guven_araligi[0]*100):'–',b:s.guven_araligi?Math.round(s.guven_araligi[1]*100):'–',ilk:tt.veri_baslangic})}</div>`;
+ if(s.uyari)h+=`<div class="rozet uyari" style="white-space:normal;margin-top:6px">${t('idd.uyari',{f:Math.round(Math.abs(s.fark_iddia)*100)})}</div>`;
+ if(per)h+=`<p style="margin:8px 0 0">${t('idd.periyot_simdi',{z:sayi(sim.zirveden,1),y:sim.son_dusustan_yil==null?'–':sayi(sim.son_dusustan_yil,1)})}</p>`;
+ else h+=`<p style="margin:8px 0 0"><b>${t('idd.simdi')}:</b> ${sim.aktif?`<span class="rozet uyari">${t('idd.aktif_simdi')}</span>`:t('idd.aktif_degil')}${sim.son_yillar?' · '+t('idd.son_yillar',{y:sim.son_yillar.map(x=>yuzdeIsaretli(x,1)).join(', '),h:sim.hedef_yil})+(sim.gecici?' ('+t('idd.gecici')+')':''):''}</p>
+  <p class="not" style="margin:4px 0 0">${t('idd.etki',{w:Math.round((r.etkin_agirlik||0)*100),p:r.kullanilan_oran==null?'–':Math.round(r.kullanilan_oran*100),k:r.oran_kaynagi==='tarihsel'?t('idd.k_tarihsel'):t('idd.k_iddia')})}${sim.aktif&&r.etkin_agirlik?'':' '+t('idd.etki_yok')}</p>`;
+ if(tt.duyarlilik&&tt.duyarlilik.length)h+=`<details><summary>${t('idd.duyarlilik')}</summary><table><thead><tr><th>${t('idd.esik')}</th><th class="s">${t('idd.olay')}</th><th class="s">${t('idd.oran')}</th></tr></thead><tbody>${tt.duyarlilik.map(d=>`<tr><td>${d.esik}</td><td class="s">${d.olay}</td><td class="s">${d.oran==null?'–':'%'+Math.round(d.oran*100)}</td></tr>`).join('')}</tbody></table></details>`;
+ h+=`<details><summary>${t('idd.olaylar',{n:(tt.olaylar||[]).length})}</summary><table><tbody>${(tt.olaylar||[]).slice().reverse().map(o=>`<tr><td>${o.tarih}</td><td class="s ${yon(o.getiri)}">${yuzdeIsaretli(o.getiri,1)}</td><td class="s">${o.tuttu?'<span class="yukari">✓</span>':'<span class="asagi">✗</span>'}</td></tr>`).join('')}</tbody></table></details>`;
+ return h+'</div>'}
+function formAlanlari(){const tip=document.getElementById('f_tip').value;const K=document.getElementById('f_kosul');
+ K.innerHTML=ALAN[tip].map(([ad,tur,v])=>{let inp;if(tur==='number')inp=`<input data-a="${ad}" type="number" value="${v}">`;else if(tur==='yon')inp=`<select data-a="${ad}"><option value="uzeri" ${v==='uzeri'?'selected':''}>${t('idd.uzeri')}</option><option value="alti" ${v==='alti'?'selected':''}>${t('idd.alti')}</option></select>`;else if(tur==='ay')inp=`<select data-a="${ad}">${[1,3,6,12].map(x=>`<option ${x===v?'selected':''}>${x}</option>`).join('')}</select>`;else if(tur==='gosterge')inp=`<select data-a="${ad}">${D.gostergeler.map(g=>`<option value="${g}">${t(`idd.g_${g}`)}</option>`).join('')}</select>`;else inp=`<select data-a="${ad}">${D.olaylar.map(o=>`<option value="${o}">${t(`idd.o_${o}`)}</option>`).join('')}</select>`;return `<label><span>${t(`idd.a_${ad}`)}</span>${inp}</label>`}).join('');
+ document.getElementById('f_ay_k').style.display=tip==='ust_uste_yillik_getiri'||tip==='periyodik_dusus'?'none':''}
+async function kaydet(){const tip=document.getElementById('f_tip').value;const kosul={tip};document.querySelectorAll('#f_kosul [data-a]').forEach(e=>{kosul[e.dataset.a]=e.type==='number'||e.dataset.a==='ay'?Number(e.value):e.value});
+ const sonuc=tip==='ust_uste_yillik_getiri'?{tip:'sonraki_yil_kapanis',yon:document.getElementById('f_yon').value}:tip==='periyodik_dusus'?{tip:'pencere_icinde'}:{tip:'sonraki_n_ay',ay:Number(document.getElementById('f_ay').value),yon:document.getElementById('f_yon').value};
+ const govde={id:document.getElementById('f_id').value.trim(),baslik:document.getElementById('f_baslik').value.trim(),varlik:document.getElementById('f_varlik').value,kosul,sonuc,iddia_olasiligi:Number(document.getElementById('f_oran').value)/100,kullanici_agirligi:Number(document.getElementById('f_agirlik').value)};
+ document.getElementById('f_durum').textContent=t('idd.test_ediliyor');
+ try{D={...D,...(await api('/api/iddialar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(govde)}))};document.getElementById('f_durum').textContent=t('idd.kaydedildi');ciz()}catch(h){document.getElementById('f_durum').textContent='';hataGoster('hata',h)}}
+function ciz(){document.getElementById('liste').innerHTML=D.iddialar.map(kart).join('');
+ document.querySelectorAll('.degistir').forEach(b=>b.onclick=async()=>{try{D={...D,...(await api(`/api/iddialar/${b.dataset.id}/durum`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({durum:b.dataset.d})}))};ciz()}catch(h){hataGoster('hata',h)}})}
+async function yukle(){document.getElementById('hata').innerHTML='';
+ try{D=await api('/api/iddialar')}catch(h){hataGoster('hata',h);return}
+ document.getElementById('f_varlik').innerHTML=D.varliklar.map(v=>`<option value="${v}">${t('varlik.'+({NASDAQ100:'nasdaq100',SP500:'sp500',ALTIN:'altin',BTC:'btc'})[v])}</option>`).join('');
+ document.getElementById('f_tip').innerHTML=D.tipler.map(x=>`<option value="${x}">${t(`idd.t_${x}`)}</option>`).join('');
+ document.querySelector('#f_yon option[value=yukselis]').textContent=t('idd.yukselis');document.querySelector('#f_yon option[value=dusus]').textContent=t('idd.dusus');
+ document.getElementById('f_tip').onchange=formAlanlari;formAlanlari();document.getElementById('f_kaydet').onclick=kaydet;ciz()}
+HAZIR.then(yukle);document.addEventListener('dildegisti',yukle);document.addEventListener('temadegisti',()=>{if(D)ciz()});
+</script>
+</main></body></html>
