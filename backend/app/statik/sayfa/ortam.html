@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="ort.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+.puan-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0}
+.puan{background:var(--bg);border-radius:12px;padding:14px 16px} .puan small{display:block;color:var(--mut);font-size:12px} .puan .buyuk{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:4px} .puan .alt2{font-size:13px;color:var(--ink2);margin-top:4px}
+.olcek{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--iyi),#e8c547,var(--kotu));position:relative;margin:10px 0 2px} .olcek i{position:absolute;top:-4px;width:4px;height:18px;background:var(--ink);border-radius:2px;margin-left:-2px} .olcek b{position:absolute;top:-4px;width:2px;height:18px;background:var(--mut);margin-left:-1px}
+#bayrak_tablo td{vertical-align:top} #bayrak_tablo td.ack{white-space:normal;min-width:200px;max-width:340px}
+#ayi_tablo td,#kos_tablo td,#test_tablo td{white-space:nowrap}
+.acik{color:var(--mut)}
+</style>
+</head><body><main>
+<h1 data-i18n="ort.baslik"></h1><p class="alt" data-i18n="ort.alt"></p>
+<div class="panel"><div class="cipler" id="varliklar"></div><p class="not" id="ort_bilgi" style="margin:10px 0 0"></p></div>
+<div id="hata"></div>
+<h2 data-i18n="ort.simdi_baslik"></h2>
+<div class="panel">
+ <p class="not" id="simdi_not"></p>
+ <div class="puan-izgara" id="puanlar"></div>
+ <div class="sar"><table id="bayrak_tablo"></table></div>
+ <p class="not" data-i18n="ort.bayrak_not"></p>
+</div>
+<h2 data-i18n="ort.ayi_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="ort.ayi_not"></p><div class="sar"><table id="ayi_tablo"></table></div><p id="ayi_ozet" style="margin:10px 0 0"></p></div>
+<h2 data-i18n="ort.kos_baslik"></h2>
+<div class="panel"><p class="not" id="kos_not"></p><div class="sar"><table id="kos_tablo"></table></div><p class="not" data-i18n="ort.kos_dip"></p></div>
+<h2 data-i18n="ort.seri_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="ort.seri_not"></p><div class="grafik" style="height:340px"><canvas id="seri"></canvas></div></div>
+<h2 data-i18n="ort.test_baslik"></h2>
+<div class="panel"><p class="not" id="test_not"></p><div class="sar"><table id="test_tablo"></table></div><p id="test_ozet" style="margin:10px 0 4px"></p><p class="not" data-i18n="ort.test_yontem"></p></div>
+<p class="not" data-i18n="ort.uyari" style="margin-top:12px"></p>
+<script>
+let VARLIKLAR=['sp500','nasdaq100'],SECILI=new URLSearchParams(location.search).get('varlik')||oku('ort_varlik','sp500'),D=null,G=null;
+const BAYRAK_SIRA=['ma200','vol_yuzdelik','getiri_2y','boga_yasi','cape_yuzdelik','faiz_degisim','enflasyon','vade_farki'];
+const pct=x=>x==null?'–':`%${Math.round(x*100)}`;
+const esc=s=>String(s==null?'':s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+function cipler(){const C=document.getElementById('varliklar');C.innerHTML=VARLIKLAR.map(k=>`<span class="cip ${k===SECILI?'secili':''}" data-v="${k}"><i class="renk" style="background:${varlikRengi(k)}"></i>${t(`varlik.${k}`)}</span>`).join('');C.querySelectorAll('.cip').forEach(c=>c.onclick=()=>{SECILI=c.dataset.v;yaz('ort_varlik',SECILI);yukle()})}
+function deger(ad,v){if(v==null)return '–';if(ad==='cape_yuzdelik'||ad==='vol_yuzdelik')return `%${Math.round(v*100)}`;if(ad==='boga_yasi')return t('ort.n_ay',{n:Math.round(v)});if(ad==='faiz_degisim'||ad==='vade_farki')return puanIsaretli(v,2);return yuzdeIsaretli(v,1)}
+function esikMetni(ad,b){const op=b.op==='>='?'≥':b.op==='<'?'<':'≤';if(ad==='cape_yuzdelik'||ad==='vol_yuzdelik')return `${op} %${Math.round(b.esik*100)}`;if(ad==='boga_yasi')return `${op} ${t('ort.n_ay',{n:b.esik})}`;if(ad==='faiz_degisim'||ad==='vade_farki')return `${op} ${sayi(b.esik,1)} ${t('ort.puan')}`;return `${op} %${b.esik}`}
+function simdi(){const s=D.simdi,H=D.hedefler;
+ document.getElementById('simdi_not').textContent=t('ort.simdi_not',{t:s.tarih,n:s.bayrak_sayisi,m:D.kullanilan_bayraklar.length});
+ const kart=(k,etiket)=>{const h=H[k];if(!h)return '';const p=h.simdi.kullanilan,tb=h.simdi.taban;const oran=tb?p/tb:null;const sinif=oran==null?'':oran>1.25?'asagi':oran<0.75?'yukari':'';
+  const konum=Math.max(2,Math.min(98,p*100*2));const tkon=Math.max(2,Math.min(98,tb*100*2));
+  return `<div class="puan"><small>${etiket}</small><div class="buyuk ${sinif}">${pct(p)}</div><div class="olcek"><b style="left:${tkon}%"></b><i style="left:${konum}%"></i></div><div class="alt2">${t('ort.normal',{p:pct(tb)})} · ${h.secim==='bayrak'?t('ort.secim_bayrak'):t('ort.secim_taban')}</div></div>`};
+ document.getElementById('puanlar').innerHTML=kart('12ay_10',t('ort.h_12_10'))+kart('12ay_20',t('ort.h_12_20'))+kart('6ay_10',t('ort.h_6_10'));
+ const et=(H['12ay_10']||{}).bayrak_etkileri||{};
+ document.getElementById('bayrak_tablo').innerHTML=`<thead><tr><th>${t('ort.bayrak')}</th><th class="s">${t('ort.simdiki')}</th><th class="s">${t('ort.esik')}</th><th class="s">${t('ort.durum')}</th><th class="s">${t('ort.etki')}</th><th>${t('ort.aciklama')}</th></tr></thead><tbody>`+
+  BAYRAK_SIRA.filter(a=>D.kullanilan_bayraklar.includes(a)||s.bayraklar[a]!=null).map(a=>{const b=D.bayraklar[a],v=s.degerler[a],acik=s.bayraklar[a];const e=et[a];
+   const etki=e&&e.bayrakli!=null?`<span class="${e.tutarli?'':'acik'}">${pct(e.bayraksiz)} → ${pct(e.bayrakli)}${e.tutarli?' ✓':''}</span>`:'–';
+   return `<tr><td><b>${t(`ort.b_${a}`)}</b></td><td class="s">${deger(a,v)}</td><td class="s">${esikMetni(a,b)}</td><td class="s">${acik==null?'<span class="acik">–</span>':acik?`<span class="rozet kotu">${t('ort.acik')}</span>`:`<span class="rozet iyi">${t('ort.kapali')}</span>`}</td><td class="s">${etki}</td><td class="ack not">${t(`ort.a_${a}`)}</td></tr>`}).join('')+'</tbody>'}
+function ayi(){const A=D.ayi_piyasalari;
+ document.getElementById('ayi_tablo').innerHTML=`<thead><tr><th>${t('ort.tepe')}</th><th class="s">${t('ort.dusus')}</th><th class="s">${t('ort.sure')}</th><th class="s">${t('ort.r1y')}</th><th class="s">${t('ort.r2y')}</th><th class="s">CAPE</th><th class="s">${t('ort.faiz_deg')}</th><th class="s">${t('ort.enf')}</th><th class="s">${t('ort.vol')}</th><th class="s">${t('ort.ma200')}</th><th class="s">${t('ort.bayrak_s')}</th></tr></thead><tbody>`+
+  A.map(r=>`<tr><td>${r.tepe}</td><td class="s asagi">${yuzdeIsaretli(r.dusus,1)}</td><td class="s">${t('ort.n_gun',{n:r.sure_gun})}</td><td class="s">${yuzdeIsaretli(r.getiri_1y,0)}</td><td class="s">${yuzdeIsaretli(r.getiri_2y,0)}</td><td class="s">${r.cape==null?'–':sayi(r.cape,1)}</td><td class="s">${r.faiz_degisim==null?'–':puanIsaretli(r.faiz_degisim,1)}</td><td class="s">${r.enflasyon==null?'–':yuzdeIsaretli(r.enflasyon,1)}</td><td class="s">${r.vol21==null?'–':sayi(r.vol21,0)}</td><td class="s">${r.ma200==null?'–':yuzdeIsaretli(r.ma200,0)}</td><td class="s"><b>${r.bayrak==null?'–':r.bayrak}</b></td></tr>`).join('')+'</tbody>';
+ const r2=A.map(r=>r.getiri_2y).filter(x=>x!=null).sort((a,b)=>a-b),c=A.map(r=>r.cape).filter(x=>x!=null).sort((a,b)=>a-b),f=A.map(r=>r.faiz_degisim).filter(x=>x!=null).sort((a,b)=>a-b);const med=x=>x.length?x[Math.floor(x.length/2)]:null;
+ const K=D.kosullu;document.getElementById('ayi_ozet').innerHTML=t('ort.ayi_ozet',{n:A.length,r2:yuzdeIsaretli(med(r2),0),c:med(c)==null?'–':sayi(med(c),1),f:med(f)==null?'–':puanIsaretli(med(f),1)})}
+function kosullar(){const K=D.kosullu,T=K.taban;document.getElementById('kos_not').textContent=t('ort.kos_not',{n:T.n,p10:pct(T.p10),p20:pct(T.p20)});
+ const sira=['ma200_alti','ma200_15_ustu','vol_yuksek','vol_dusuk','getiri_2y_50','getiri_2y_eksi','boga_5yil','cape_yuksek','cape_dusuk','faiz_artis_1','faiz_dusus_1','enflasyon_5','vade_ters','cape_yuksek_ve_getiri_50','cape_yuksek_ve_faiz_artis'];
+ const h=(p,b)=>p==null?'–':`<span class="${p>b*1.25?'asagi':p<b*0.75?'yukari':''}">${pct(p)}</span>`;
+ document.getElementById('kos_tablo').innerHTML=`<thead><tr><th>${t('ort.kosul')}</th><th class="s">${t('ort.ay_sayisi')}</th><th class="s">${t('ort.bagimsiz')}</th><th class="s">${t('ort.p10')}</th><th class="s">${t('ort.p20')}</th></tr></thead><tbody>`+
+  sira.filter(k=>K.kosullar[k]).map(k=>{const x=K.kosullar[k];return `<tr><td>${t(`ort.k_${k}`)}</td><td class="s">${x.n}</td><td class="s">${x.bagimsiz==null?'<span class="acik">'+t('ort.az')+'</span>':x.bagimsiz}</td><td class="s">${h(x.p10,T.p10)}</td><td class="s">${h(x.p20,T.p20)}</td></tr>`}).join('')+'</tbody>'}
+function seri(){const S=D.seri;if(G){G.destroy();G=null}if(!S||!S.ay)return;
+ G=new Chart(document.getElementById('seri'),{type:'bar',data:{labels:S.ay,datasets:[
+  {type:'line',label:t('ort.s_model'),data:S.olasilik.map(v=>100*v),borderColor:varlikRengi(SECILI),borderWidth:2,pointRadius:0,yAxisID:'y',order:1},
+  {type:'line',label:t('ort.s_taban'),data:S.taban.map(v=>100*v),borderColor:css('--mut'),borderDash:[4,3],borderWidth:1.2,pointRadius:0,yAxisID:'y',order:2},
+  {type:'bar',label:t('ort.s_gercek'),data:S.ileri_en_dusuk.map(v=>v==null?null:Math.min(0,v)),backgroundColor:css('--kotu')+'55',borderWidth:0,yAxisID:'y2',order:3,barPercentage:1,categoryPercentage:1}]},
+  options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},
+   scales:{x:{grid:{display:false},ticks:{color:css('--mut'),maxTicksLimit:12,maxRotation:0}},y:{position:'left',min:0,max:100,grid:{color:css('--grid')},ticks:{color:css('--mut'),callback:v=>'%'+v},title:{display:true,text:t('ort.y_olasilik'),color:css('--mut')}},y2:{position:'right',min:-60,max:0,grid:{display:false},ticks:{color:css('--mut'),callback:v=>'%'+v},title:{display:true,text:t('ort.y_dusus'),color:css('--mut')}}},
+   plugins:{legend:{position:'bottom',labels:{color:css('--ink2'),boxWidth:12}},tooltip:Object.assign(ipucu(),{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y==null?'–':sayi(c.parsed.y,0)}%`}})}}})}
+function testler(){const H=D.hedefler;document.getElementById('test_not').textContent=t('ort.test_not',{a:D.test_baslangic,p:D.pencere_yil})+(D.havuz?' '+t('ort.havuz',{v:t(`varlik.${D.havuz}`)}):'');
+ const b=x=>x==null?'–':`<span class="${yon(x)}">${puanIsaretli(x*100,1)}</span>`;const roz=h=>`<span class="rozet ${h==='gecti'?'iyi':h==='kismen'?'uyari':'kotu'}">${t(`ort.h_${h}`)}</span>`;const g=a=>a?`[${puanIsaretli(a[0]*100,0)}, ${puanIsaretli(a[1]*100,0)}]`:'–';
+ const satir=(k,m,o)=>{if(!o)return '';const kv=o.kovalar||[],alt=kv.find(x=>x.ad==='dusuk'),ust=kv.find(x=>x.ad==='yuksek');return `<tr><td>${t(`ort.h_${k}`)}</td><td>${m}</td><td class="s">${o.n} (${o.bagimsiz})</td><td class="s">${pct(o.gercek_oran)}</td><td class="s">${b(o.beceri)}</td><td class="s">${o.beceri_yarilar.map(x=>x==null?'–':puanIsaretli(x*100,0)).join(' / ')}</td><td class="s">${b(o.beceri_son20)}</td><td class="s">${g(o.guven)}</td><td class="s">${o.auc==null?'–':sayi(o.auc,2)}</td><td class="s">${alt&&ust?`${pct(alt.gercek)} → ${pct(ust.gercek)}`:'–'}</td><td>${roz(o.hukum)}</td></tr>`};
+ document.getElementById('test_tablo').innerHTML=`<thead><tr><th>${t('ort.hedef')}</th><th>${t('ort.model')}</th><th class="s">${t('ort.n')}</th><th class="s">${t('ort.gercek')}</th><th class="s">${t('ort.beceri')}</th><th class="s">${t('ort.yarilar')}</th><th class="s">${t('ort.son20')}</th><th class="s">${t('ort.guven')}</th><th class="s">AUC</th><th class="s">${t('ort.kovalar')}</th><th>${t('ort.sonuc')}</th></tr></thead><tbody>`+
+  Object.keys(H).map(k=>satir(k,t('ort.m_bayrak'),H[k].test.bayrak)+satir(k,t('ort.m_lojistik'),H[k].test.lojistik_denemesi)).join('')+'</tbody>';
+ const gecen=Object.keys(H).filter(k=>(H[k].test.bayrak||{}).hukum==='gecti'),kismen=Object.keys(H).filter(k=>(H[k].test.bayrak||{}).hukum==='kismen');
+ document.getElementById('test_ozet').innerHTML=`<b>${t('ort.sonuc')}:</b> ${t('ort.test_ozet',{g:gecen.length?gecen.map(k=>t(`ort.h_${k}`)).join(', '):'–',k:kismen.length?kismen.map(k=>t(`ort.h_${k}`)).join(', '):'–'})} ${t('ort.loj_ozet')}`}
+async function yukle(){
+ try{D=await api('/api/ortam?varlik='+SECILI)}catch(h){hataGoster('hata',h);return}
+ VARLIKLAR=D.varliklar;if(!VARLIKLAR.includes(SECILI))SECILI=VARLIKLAR[0];cipler();
+ document.getElementById('ort_bilgi').textContent=t('ort.bilgi',{a:D.veri_baslangic,b:D.veri_bitis,c:D.cape_son?`${sayi(D.cape_son.deger,1)} (${D.cape_son.tarih})`:'–'});
+ simdi();ayi();kosullar();seri();testler()}
+HAZIR.then(yukle);document.addEventListener('dildegisti',()=>{if(D)yukle()});document.addEventListener('temadegisti',()=>{if(D)seri()});
+</script></main></body></html>
