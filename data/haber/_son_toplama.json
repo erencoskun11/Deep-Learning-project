@@ -1,0 +1,781 @@
+{
+ "zaman": "2026-10-31T21:24:04+00:00",
+ "eklenen": 2917,
+ "toplam": 20092,
+ "kaynaklar": [
+  {
+   "kaynak": "haber",
+   "ad": "yahoo",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 404: Not Found"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "cnbc_piyasa",
+   "durum": "ok",
+   "satir": 30,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "cnbc_ekonomi",
+   "durum": "ok",
+   "satir": 30,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "marketwatch",
+   "durum": "ok",
+   "satir": 10,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "investing",
+   "durum": "ok",
+   "satir": 10,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "coindesk",
+   "durum": "ok",
+   "satir": 25,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "fed",
+   "durum": "ok",
+   "satir": 20,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "piyasa",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "nasdaq",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "sp500",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "fed",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "fed_indirim",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "powell",
+   "durum": "ok",
+   "satir": 35,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "fomc",
+   "durum": "ok",
+   "satir": 27,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "enflasyon",
+   "durum": "ok",
+   "satir": 31,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "tahvil",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "istihdam",
+   "durum": "ok",
+   "satir": 64,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "resesyon",
+   "durum": "ok",
+   "satir": 46,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "petrol",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "altin",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "bitcoin",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kripto",
+   "durum": "ok",
+   "satir": 60,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "cip",
+   "durum": "ok",
+   "satir": 24,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "nvidia",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ai",
+   "durum": "ok",
+   "satir": 70,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kazanc",
+   "durum": "ok",
+   "satir": 24,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ticaret",
+   "durum": "ok",
+   "satir": 22,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "dolar",
+   "durum": "ok",
+   "satir": 76,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "jeopolitik",
+   "durum": "ok",
+   "satir": 30,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ecb",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "boj",
+   "durum": "ok",
+   "satir": 100,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "likidite",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "fed_bilanco",
+   "durum": "ok",
+   "satir": 7,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "qt_son",
+   "durum": "ok",
+   "satir": 6,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "m2",
+   "durum": "ok",
+   "satir": 31,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "stablecoin",
+   "durum": "ok",
+   "satir": 55,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "pboc",
+   "durum": "ok",
+   "satir": 3,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "repo",
+   "durum": "ok",
+   "satir": 26,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_fed_projeksiyon",
+   "durum": "ok",
+   "satir": 23,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_fed_yetkili",
+   "durum": "ok",
+   "satir": 16,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_imf",
+   "durum": "ok",
+   "satir": 19,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_goldman",
+   "durum": "ok",
+   "satir": 56,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_jpm",
+   "durum": "ok",
+   "satir": 55,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ms",
+   "durum": "ok",
+   "satir": 22,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_bofa",
+   "durum": "ok",
+   "satir": 21,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_citi",
+   "durum": "ok",
+   "satir": 4,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ubs",
+   "durum": "ok",
+   "satir": 38,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_blackrock",
+   "durum": "ok",
+   "satir": 25,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_altin_hedef",
+   "durum": "ok",
+   "satir": 51,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_btc_hedef",
+   "durum": "ok",
+   "satir": 26,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_sp_hedef",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_fed_bank",
+   "durum": "ok",
+   "satir": 30,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ecb",
+   "durum": "ok",
+   "satir": 14,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_goldman_altin",
+   "durum": "ok",
+   "satir": 49,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_goldman_fed",
+   "durum": "ok",
+   "satir": 46,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_jpm_nasdaq",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_jpm_btc",
+   "durum": "ok",
+   "satir": 22,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ms_sp",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ark",
+   "durum": "ok",
+   "satir": 46,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_ark_teknoloji",
+   "durum": "ok",
+   "satir": 24,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_stanchart_btc",
+   "durum": "ok",
+   "satir": 29,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_stanchart_fed",
+   "durum": "ok",
+   "satir": 25,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_barclays",
+   "durum": "ok",
+   "satir": 11,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_barclays_hisse",
+   "durum": "ok",
+   "satir": 22,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_hsbc_altin",
+   "durum": "ok",
+   "satir": 18,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_hsbc_fed",
+   "durum": "ok",
+   "satir": 32,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_db_fed",
+   "durum": "ok",
+   "satir": 19,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_db_hisse",
+   "durum": "ok",
+   "satir": 28,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_commerzbank",
+   "durum": "ok",
+   "satir": 15,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_rbc",
+   "durum": "ok",
+   "satir": 24,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_rbc_altin",
+   "durum": "ok",
+   "satir": 14,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_td",
+   "durum": "ok",
+   "satir": 23,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "kurum_td_fed",
+   "durum": "ok",
+   "satir": 23,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "geri_kurum_sp_hedef_2026-08-02",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "geri_doldurma",
+   "durum": "ok",
+   "satir": 8790,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_fed",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_piyasa",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_altin",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_btc",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_petrol",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_cip",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_enflasyon",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_likidite",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_kurum",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_kurum_avrupa",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "gdelt_kurum_diger",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: GDELT yanit vermiyor"
+  }
+ ]
+}
