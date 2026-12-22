@@ -1,0 +1,2567 @@
+{
+ "uretim": "2026-10-31T21:24:07Z",
+ "kurumlar": [
+  {
+   "kurum": "Fed",
+   "haber": 2786,
+   "ton": -0.307,
+   "guvercin": 119,
+   "sahin": 813,
+   "gorus": {
+    "altin": {
+     "yukselis": 37,
+     "dusus": 13
+    },
+    "sp500": {
+     "yukselis": 35,
+     "dusus": 9
+    },
+    "btc": {
+     "yukselis": 12,
+     "dusus": 5
+    },
+    "nasdaq100": {
+     "yukselis": 11,
+     "dusus": 8
+    }
+   },
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 15:27",
+     "baslik": "Two Fed Officials Just Called for More Rate Hikes, Starting Soon",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEpuWVJGczZvbGU4TXZ2V25CRnNkVG1JS0NrRTgwSjVFSl9zTmFwa2xOMkl5OHJxRDlPOS16SWp0SDZJS19KNG0wbTNkNmQzdFFlRUk4anRSM09ibEVsOUd3NzZIUU4zTEJ6X1NOdXVNNnZaUkJpczdSc1doUEhJdWRVUmtNZ19qaGNsY3M1RXFrQ3F0bGdRRldrN3plM0stbF9CM2Jfb3hvZk0?oc=5",
+     "yayinci": "24/7 Wall St."
+    },
+    {
+     "tarih": "2026-10-31 08:30",
+     "baslik": "Federal Reserve Releases Interest Rate Decision",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUVDM0hOS2pBZ2owQWFjektBYWFUUS0tY1NKVkhlN0xVaXlhR0tfOXhEc2JyeFA5ZlpycGpnTFQ0VzdCZFhDUTZYbklNMlNFYVBJZGY3TEE3TzZpVEU5NXY4Qjg3dEhPM19uZlZiUjFaY3NXSmtJQ1o1NlRoTTdBaDIwLTI2dGU3ak10SkVMUVpMazVOUlVXNktQMlhET3M?oc=5",
+     "yayinci": "The Presidential Prayer Team"
+    },
+    {
+     "tarih": "2026-10-31 02:35",
+     "baslik": "US Dollar Index falls despite hawkish Fed outlook: Why is the Greenback struggling? | FXStreet",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XdDQ1TGJzN0NudENEc04tZVMtaFVGNjU3aC1mYmd5d3FySVVtOG03SUlNSXNJd3Z2MUczRzZzYlFNN192emNncldLdGx0cnZkR1E0?oc=5",
+     "yayinci": "شبكة تواصل الإخبارية"
+    },
+    {
+     "tarih": "2026-10-31 02:23",
+     "baslik": "U.S. Stocks Up, Treasury Yields Mixed After Fed Hold",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVpkc0tPSDBPVHptQ0w1dG1CTjVvTXpYZTAwbWlJOVpJUHc3UTN5R2pPeTA0QnoyVWpRVGpLS3JFd0xSeDdoWjJtRlJBNHZXVm5kcTBRaUdxQTNNeGdNQmFxYWE0MjBoZG80SVlscnJSaGRDdDBmUFRsT3BtWnd5TjlwZ3dqWDNDRnFVamJ4RlVqZThYTm5tVTJB?oc=5",
+     "yayinci": "WSJ"
+    },
+    {
+     "tarih": "2026-10-31 01:10",
+     "baslik": "The Fed Minute video series",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PcGlPak5kbnNNS0E1RVVaeVpMbHpfZkEwUnhhU3dPQTlYVDRHSk1zYnJ1LWwtRHNzTVJNODhiM19iUUswVVNfalFla3BmSXZIaWJpNW9yUUJlaGhxV1JEUW9peEs?oc=5",
+     "yayinci": "Invesco"
+    },
+    {
+     "tarih": "2026-10-30 21:38",
+     "baslik": "investingLive Americas FX news wrap 30 Oct: It’s a wrap: Nasdaq tumbles as AI costs worry investors; Fed speakers keep hikes in play",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRDYxVFk1Zk8xT0g3V2ZjT2FYbGRHa24ydGpyaXhubVdaTTViZ1dnNEQ0S3FCWTd5anI3NEtpdmZhZmJyTnF1eWZad0xfcXFfeExIbnlsUnp1YlJocG96elk5ak53UDUyckxtMmtGb2tFdTdTYmFabE9OeDJ5R1NaQnhDeklUT1ZfcE9ZU1hudUlqaThUMU9XX1pNZHVoUkRBN0FfMG83MWlpeV9YVFBpeTBOWjNyeFp2SWRKSm5PVWhNRE02MmRndGRVekpRdEx1RUROZmROVTRSY1RLN1EtZnN4MTdILUFlOHF4NXliQ2k3Z0U?oc=5",
+     "yayinci": "investingLive"
+    }
+   ]
+  },
+  {
+   "kurum": "JPMorgan",
+   "haber": 311,
+   "ton": 0.264,
+   "guvercin": 2,
+   "sahin": 3,
+   "gorus": {
+    "nasdaq100": {
+     "yukselis": 7,
+     "dusus": 8
+    },
+    "altin": {
+     "yukselis": 2,
+     "dusus": 4
+    },
+    "sp500": {
+     "yukselis": 8,
+     "dusus": 4
+    },
+    "btc": {
+     "yukselis": 3,
+     "dusus": 2
+    }
+   },
+   "hedef_sayisi": 4,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 14:34",
+     "baslik": "JPMorgan Has Returned 159% in Three Years. After Its First Miss Since 2023, Take Profits or Buy More?",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1l5QnZEd1dwN29UajRwdXNvWE9fZWtPd2xOT1I2ektIQlRzdkEtU3VxMXdBS0YzNzFzSm5Pc2l4T3pZLWVFMlNOUU5NZTRsdmkzYkVCWmhncUE3bFptUG1JNVk5WHhaZmNvR3FlSERfQzV2MGVnY0p2eUZxSFdMTGVvWDM3QXN2cWp4TkdLUzgxaXVmWkduazJ2RV84TE5OMFJjS2RVWEp1VE1TTVdHOGEyc1RvLTE2ajJpVFNydkRIZw?oc=5",
+     "yayinci": "TIKR.com"
+    },
+    {
+     "tarih": "2026-10-31 02:04",
+     "baslik": "META Stock Price Forecast: JPMorgan Raises Price Target to $940, Sees Over 50% Upside",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX3N0YmhNSG95MzcyZDJJS1J3QzREb3JLakVEbmlGWFppWEo5UFFKcVV6d3FrdS1KNUpmakozRVpoN2ZzQklyS19TZnoyMm1DSUEwRXdJQmRoUi1TOVBXOVdWRkhPQjRXU1ZseG1XT0l1MTBTakFmSXZTODhwM0FlWUMyOUZQd0FER05QaU83YlEtYlFiRHpfczItdTZ0VkNnS3lmMGI4VTV1bXBDQVdhU1M5RGNmYkRqVWxQVVd1eGE2Slp4RHk5MF8zWWc?oc=5",
+     "yayinci": "TradingKey"
+    },
+    {
+     "tarih": "2026-10-31 00:12",
+     "baslik": "First Solar (NASDAQ:FSLR) Stock Price Target Lowered at JPMorgan Chase & Co.",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {
+      "nasdaq100": "dusus"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdzl0aXd0WXhJQmhrMTMyZGZWS0MzWmswakhjTjBqNXBRT19aOEJ4QnJvT0hyRWlpWVFHLU5xaldlODEtWE9DaUxDeDdaOGtwOHhBdVVzc2xKNFNobU12Z1lsRFdRM3hLRGM0d3hweEZkSnk3OGhyMHcwWkZqaVdZaXZFS2RxTHY2ZFVFR0dPdUdVSFBCcFRlNGQzSENaZ2JmamZYY2xWRmI2LUtoU0N5Mlc0ZzlsRXdxck03Y2loZTJwRVFndmlqeG9tMXNZdw?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-31 00:12",
+     "baslik": "LKQ (NASDAQ:LKQ) Stock Price Target Cut by JPMorgan Chase & Co.",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQW9mdVBXQWNhUTJBOTktNDZ4ekRXbXMzZnNDY19jdG5Tb0NHY2hKSk51ZEtIVkM1OGtQMEJZdE9zUXVNZk9XdzNsQnAyUUQtdjNnYU03RFh2ZkZVdWhra2ZLSkJLUEFGRl9XN2JjT0tmN2RvdXA5RE50Y2F5NzkwbWl2U2pDYVQyNk9qTVdLMzMwOW8zTFBaNy1FRGpjbDZlQjBtMEFMZGFDdVp5SHRXSFB2NHVxQThoRGVyQQ?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-31 00:12",
+     "baslik": "JPMorgan Chase & Co. Has Lowered Expectations for Hilton Grand Vacations (NYSE:HGV) Stock Price",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbnNacTlIQVdUYTNQZ3B1MWh6ZWtQY3hhVl9adm1jSnI3UmxhZnlTN2tWVWZoYlUzVWFuSktBTTlndkNDeUgwR3BrZUxDWm9HeU5VYi1hR3hUMmF3bllJNkMzejJzYVJzcUVSUFN4ZmdtMkthSWhrY3pKSllraWVfX0FqeUV2QlVUdU14bS16SEF0b2NjTDVPUmVTTDVfMWJHdVFWcDVjYkJpRWEtNi1TU1phdVRSYkJCM2dTa2pOTVZnZXVmOTJUekk1RTl1RWNBeGdtbUdhMk9TMTM2aWk5S09CM2JVZG8?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-31 00:12",
+     "baslik": "Intel (NASDAQ:INTC) Stock Price Target Cut by JPMorgan Chase & Co.",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMTQzc1FsREFoV2NxRWZ6NWZYT0tDQXZaRFpMSTQyRkRhOVdDVDBqWHpMWHlHc2ViSUw1VnlEUk5FcVhWOThGb0hTRjBRMXBBTl9EWHlLdl9PcnZRbDM5ejJFVmZ1dDlubTcwLWdsSnp1Z0pEaUE5aXFqakVoWG5vRVJVMXRLaUs1T2lnTU9IVEJEdV9TYlA3ZXZHazQwNUZKNHdKaHN0T2FHOU0xN0NLdlM0aGhZLUpHTDMzLVFnOVQ?oc=5",
+     "yayinci": "MarketBeat"
+    }
+   ]
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "haber": 253,
+   "ton": 0.053,
+   "guvercin": 2,
+   "sahin": 32,
+   "gorus": {
+    "altin": {
+     "yukselis": 53,
+     "dusus": 36
+    },
+    "sp500": {
+     "yukselis": 8,
+     "dusus": 2
+    },
+    "nasdaq100": {
+     "yukselis": 1,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 10,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-30 22:27",
+     "baslik": "All That Glitters Is Not Gold: Goldman Sachs Finds Dark Side Of AI Boom",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1dYS2trWFhMUFVXUTNxMXRvb1Bqa1JpRThFZ0lwaWJJcVdJZjBuT2tsUmh5andqcGJMZmJvLXRNM1d2NVRzRENNdUwxSjFONVJGRnFCWVVLR3pYQVRFMzdKTnNBWDJsUGMyclRVQ3o2WmtCNnlsM2FLbWdOcDBsbThVRjBhNUc2akhsbVc4MHJoMm95LTB4NlY3OTlubFVtS0s4bmVnc2htRUVlS2NZem1RdDM4Y2pWY2c?oc=5",
+     "yayinci": "The Daily Caller"
+    },
+    {
+     "tarih": "2026-10-30 22:01",
+     "baslik": "Goldman Sachs Raises 2026 Brent Crude Average Price Forecast by $8 to $85 a Barrel, WTI to $79 a Barrel",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {
+      "altin": "yukselis"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVg2X190YVA4cHR2S2JPek01bm1OV0NabE1jQUphdTFOZHk4R1FFUjlJS0dBdHgwb3B6b3FYN2trUFFRRUdfbUJPXzhORzl3dG8yZTNFOXc5cDFsY1B2V0FVbHFxNGRlSEc4NU1ONlhZT2JVS2hSalg2TUdOa3VfM3QzbDRRVHVwdWZLRWxadUpiOTFROERzNzFaZklCNGk5VHVtaWU3ZldTaFRxOGlpSQ?oc=5",
+     "yayinci": "EnergyNow.com"
+    },
+    {
+     "tarih": "2026-10-30 19:01",
+     "baslik": "The Outlook for US Housing in 2027 amid Rising Mortgage Rates",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0kyVHNyaTRLelZaTGN5QU1kNG5nd1cyVGVCYkRuYWpwV2JxTXJTel9QYUkwN1ZJaVB1UVgzSUVDcHVuSk5SeEFfVkVlalpRNnhvM0FwczVDMFFROW4zc1VxY3JYSkNfZVo5RjA2NHNFQkFma3ctYzRRS3gxWW5XZTZ2T3V1VzRoLVhvdW5WNHRSeVJndWh1OGFzdktnSjRibTBERjZOSm1aQVF2?oc=5",
+     "yayinci": "Goldman Sachs"
+    },
+    {
+     "tarih": "2026-10-30 17:57",
+     "baslik": "The Goldman Sachs Group Issues Pessimistic Forecast for Coinbase Global (NASDAQ:COIN) Stock Price",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa1AwUk9SVmlVVnhLQkY2TjEwbGtfTzBEVDN2RGpMTUdqZ1J5NU5Va2xxajV1TEp4YlZqQU9UdnZKZURRN0NzcjN5cy1NR3hHZEhaX3hxdzNGTXVmak03QXZRdzd1bUpMa1laeTZIejRwa2ZienNvLXF6LUlXb2lBNU9RYkRzQzNzUnJtbHJSdzdhTDRFRUdjbnpfV1VQVUpPLXpDU1dhZS1tdG9nSXZVbU5IVWJZX2MwX2ZEcEVTOFN1NVZWV043NW05UEpxNFJnT3YzQzlBZ19taHdremRDZXhCTUhrLTdsRmJ6OGtR?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-30 17:27",
+     "baslik": "Goldman Sees More Upside in Altria After Strong Quarter",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {
+      "altin": "yukselis"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2NBeFZmaGJKdmFYMlllMVdZRDU3N2NxdlBuYXBtQkZrRG80WkR1RlUwRk9qSG9PbmRVMV9xa05BQ0pYbHM4NUxPZmRvMFdEc1Zyel9VeHFfRkY2TFVGUUZtTmlfeUVYU0I0Y21DTk9rUG0tRHJZeWRtbDlsVk9PVEJ1R25xRl8xYXg1WG9GN0lLNzVxOUp0RXhoT0owVDRCZ2VyZTRubldYdWdORGZUM3dKMkwwQQ?oc=5",
+     "yayinci": "TradingView"
+    },
+    {
+     "tarih": "2026-10-30 16:56",
+     "baslik": "Goldman Sachs Revises China Jewelry Stocks Amid Gold Price Retreat",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEswTUNhbjhuTTVLcm12M29FN3JTRk9HR0JLVkFtbU9mcUpybUVXRFcyY1RqQ1lhaHFzeGl5cm8wdGY4bGpxcFBzZExCX0dLa3FpOGRFM0hyRjhtWGxPUnNCUVNabGNFMm5yZ1Ayb0hBZzJtdER4U3JIblJLeFl3RFgxUEdYT2VCeXB2bVBTSDRyNG9jZGNHMEZ3Q0NwNkFQY2VlMnZsUnFMVjZTRzM0Z3NkNVlpYVZnVTNBMG94M3A?oc=5",
+     "yayinci": "Investing.com"
+    }
+   ]
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "haber": 202,
+   "ton": 0.167,
+   "guvercin": 0,
+   "sahin": 2,
+   "gorus": {
+    "sp500": {
+     "yukselis": 5,
+     "dusus": 12
+    },
+    "altin": {
+     "yukselis": 1,
+     "dusus": 1
+    },
+    "nasdaq100": {
+     "yukselis": 1,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 9,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 09:50",
+     "baslik": "McKesson stock: Morgan Stanley raises target to USD 1,207",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNam9CLVJVbWRES0lpQS1MOGk3bVRadTJreUlpejJjOTJSNWpEVjdjbVdLaUs4SDlRY3JDM3FlZkJKdEZqTGNSZzJ1c1hlMkwwYmxWQjRBRzFnYTNrcGRfRWpFMVlEei11U080cXdEb2NCNF9aZUxLdnEzX0NPTWlHcTZ0Q2VhRE45YVh3WFAzNjJ6ZUI1Y1NFUUJ0d0NJcURISU9BYkRlUFU5VXc5TFdMaFB1bm1ENl9SMHlj?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 15:12",
+     "baslik": "Ormat Technologies stock gets Morgan Stanley Overweight call",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFhHWEpyX1VTd3lOZ2ZYeXhENnFBeHpnNVY2R0xaTWo2Q0NnREM4WVE3TGZ4ZktZME52WE5UQWV2TzU1ZzRWUmNwVGM3WjJvUzh2aUhVR1JfaGN1NGwtV3ZFSkQ3LTAyNkZQcVVoTVd6S2NEeXY4ZVVaQ0lmdjFKMWhvVnJaLWRiYllNMnMtem16SlkxSzAxdkpTWjg0a2F5X2xhT3NhWjRMQnJkb3dBRFFhbC00Y0VYMDBWcmZ3XzQ?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 15:10",
+     "baslik": "T-Mobile price target lowered to $196 from $230 at Morgan Stanley",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVRhT05IYUFRS1NBZ0g3eHI0YXpiTFctalcxZjdNdFpFODFsOFRRUVBhUTkyajlYY0NpS1g3cFhvVEtHUUdyZWh2Qkl6cWVRa1RYMXU0cmZyRWxxT2JTOTZPZy1wWnNPTl9JMHRGYUt0NjlneDRhcFIzekpNdkpMUXo3ZWZhQlBvRW5qSUdaVlV5T2tuRTNsRE5zZE1WM3ZVMmVQajVGTUljVXh1V0JYOUxpSQ?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-30 09:01",
+     "baslik": "Ormat Technologies stock gets Overweight call from Morgan Stanley",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckZ1eWZWM0tIU3JTOENyV3gyblY4SElOckxwNThIXzc0NzhmYjB6WFNScGFvU09YS1BVS2NTbm9nSzUwQTR3NEJQMGNkcUxlQmVENHZBV1NoZWRVUVBvVm5nUWN4LXdLZTdsWFUzWEF1d1kwVlp6aHVMVUxwMmgyX0N5SS1vZ2Y5aG1GN1liN21iU2FkYTVWLUgyMG5XNkU1dU9zSi1CMW9WbDJaZVpQSzFMZVFmSzR1bHRCaFpPM2NMdHZOZXRB?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 01:08",
+     "baslik": "BeOne Medicines stock: Morgan Stanley maintains USD 425 target",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0RLQkJ6NGpkeUoxX2p5a0hqMy02SjctN21yMFAzY1luU0ZtbkdMLV9EZGlxV0xCVGt0eklpbkZpSlMtdXpxUHE1QkNDSmYxRlZpSG9BWGR2M0Z1dWFCaTJ1NE5oekdMYk9iWWowQjZiNU16U0VERU5sSUF0SXpacGVWS0xxajVVSGdCR011SlBTMU9VbHNSWUVSWmFGOXQ2M1J1R21zVTdhaEdFWUJXcWVOZjhoUC1WUEFnUA?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 00:19",
+     "baslik": "M&T Bank stock: Morgan Stanley trims target to USD 294",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnpJVUFzNFo1c1BWc0NRc1JZT3F5bmd4TlRibEdhd0d2c0JKSUZ6QUFZZFNoeG9IVVVtUmc5dkZ6VEVoQ3VBRktyb3I1dkVoc1pMS1FwWTRrTW1EaEhzcEZPSk9HRU43OUJsSHBfWGxhM3BBdmtpZDdQM1ZuVzdIQ3dzZWdJUzg4NUF3V1ItaUpBV1FmdTdDUTVuNS1NakNHMzJZOHJoRHROZENuV1ZhV3R3?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    }
+   ]
+  },
+  {
+   "kurum": "ECB",
+   "haber": 196,
+   "ton": -0.33,
+   "guvercin": 0,
+   "sahin": 25,
+   "gorus": {},
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 14:53",
+     "baslik": "Citi explains what ’hawk’ and ’dove’ really mean as ECB faces leadership change",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.investing.com/news/stock-market-news/citi-explains-what-hawk-and-dove-really-mean-as-ecb-faces-leadership-change-4989285",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-31 02:27",
+     "baslik": "European Central Bank: December hike still base case – UOB | FXStreet",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zM1JONWZ5TElnV3MzXy1aQlZhM3ZMRTVEUS10dExpbVJCaWlzd1BQdm9GM282OHFzSk1rUTRNMHh0U1cxb2wxT0VELTRJNjhuVTNJ?oc=5",
+     "yayinci": "شبكة تواصل الإخبارية"
+    },
+    {
+     "tarih": "2026-10-30 19:20",
+     "baslik": "How Markets Are Pricing an ECB December Rate Hike After the Hold",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTndZbmowdlFJWHFBdnhZSFZrQXQ5ME1wd0d4aDVMMWtUaWZWSVNkcW9nQ1N0TEVyMWpZRzc0VmRneFFYbTI0bHJQWVJvTFVUdGxsZVY2UUxQMlByWEF6OXJyU2hLaDhxSUNzTkw0cGdRUVJKT3hZM2xfZjBSRUQwOTJMN29pcU9sMnVwLWN2emw3VjNxcG5qcjZCUlFMV2tVa3c?oc=5",
+     "yayinci": "StoneX"
+    },
+    {
+     "tarih": "2026-10-30 16:36",
+     "baslik": "European Central Bank: UOB retains December rate hike as its base case",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3NTNk1UdC1lZTJjWTV6MkN1bENlOVpGLUFzZ2NjQUJEWWM5SzhfZ3JRNnB3YWhRZjB0Q3FPTVR0TTR2cVQ3emwtcFpvNWlUbEtKTkNsSmx5T3prXzZyUzUwOUtDRUxFUjA4OXNNQjc3X2p6TzQ2UEY0Y2hjWmNYMzBfVjEwUTNrNGI5YjhybjNKREdHbnZ6R3ltMzQ4VjRsNzMwMlJyS0pvRlZTWmhVMVdmbmdOTzE4VWFuTmpRYjBvdw?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 16:04",
+     "baslik": "European Central Bank: UOB retains December rate hike as base case",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUQ3a3ZfMU13bDFRVWNVREd4bWtfWjIzRnRIcDVJdUhXX3NIUlVKaWtGbHhoZ0RfMG1XeG93QzlNSU42Z093SXVNQkhCVWtfUXA1MnB2X2lhRzhxbVpMa2sxWVM5ZktNRGlHemFicjFwMWRtSGpqWWhFSi1VcEVSRU0xcHJjanU1VEstTVRtN0x6dlJkbDc3a1JwaVJ3TnBqaWU4dGhvYmRqNjZJOWZHQ0g5TmpFQTdYUzZvbE5lVVdkdw?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 13:58",
+     "baslik": "ECB holds rates steady, signals further hikes if inflation persists; Euro gains",
+     "net": -0.3333333333333333,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3lFQVh3OFdIaGExLV9vVWNhdl8wbUFsSlVhc3A4cUdERTdPMTRPMmRLelp0VFRJMmhDdXFJY2N3SVhmWHpDWk0xUkUtS0NoRzl0cVYxNEtrNEFiXzdvMGdMRmM4UkJ5Z1ZBLTJWVV9MUmQ2Y2pRdDFWbENnUUc2ZThyX19xZVNBcEZqYWtHTkdRdTR5Z1FoVDVJaU1jUngzWG9fRHV3b3AtREhTblRKWGU0dVJnOEpndjFzODB6QVJLeUxQ?oc=5",
+     "yayinci": "Equiti Global"
+    }
+   ]
+  },
+  {
+   "kurum": "UBS",
+   "haber": 154,
+   "ton": 0.061,
+   "guvercin": 0,
+   "sahin": 17,
+   "gorus": {
+    "altin": {
+     "yukselis": 8,
+     "dusus": 2
+    },
+    "sp500": {
+     "yukselis": 4,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 8,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-30 17:17",
+     "baslik": "Gold plunges, but UBS isn't budging on its price target",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1A1a0lTT01sTTJrU29MWllEMkp0amU3dElCQ0xvaHFSX0NEUzV3YUhLLUNoY2QyZUtaVUkyQU91Sy1SUTktTjZRNVF0Sy1UZkN0YnVvcEV5bWZ3QkZpY255SExUYktiaU1Nc0ZQU0F6dzhYejd3OW9kSlExMFhCYURmdzI?oc=5",
+     "yayinci": "Yahoo Finance Singapore"
+    },
+    {
+     "tarih": "2026-10-30 15:30",
+     "baslik": "Shell gets RBC and UBS target rises but ratings stay unchanged",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzRLclRKYkhJQlFLMlQtVm5ZdUpGOW5YbmJEbDFBR2F3aVZnU1ktbXloZk1PV01jTnNsX3R6dWpCRzhsUHJZb0htR0JtTzVyTUtGbl9nWGNveEtZdnlRb2hReTdNdmtDeVVmM0F6dnlaSnYwdlQyZUJNNzU2TWMwRUkyVHhuUTQwdGk2cDZHWXppU1pCdldNVDMyY0tIQ01HWnBSNTVmOXpCVTVRRHFVQnZkazVNTTJfb3RYTUdya0RrNE1CYVJpR3ZTNG11QQ?oc=5",
+     "yayinci": "Proactive financial news"
+    },
+    {
+     "tarih": "2026-10-30 15:00",
+     "baslik": "Chinese Yuan Outlook: UBS Eyes Stronger Yuan As Currency Conversions Continue",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekwxVHViZzg3UmZ5b3ZOVkpLSG16MXZOWEtxQXR2djhXREl1QTVPdHlnR3V1bU5lZVBxaC1YS0ZsZ1Y3N1g0V2d0Wm9iYUI2OERxanFvUFdQTzhzQzNKbWZ3TUhWMXY1QlMtZlJCVTg1a2hMNWs4TEJ1MWM3WGYwTlBaZlBRRlpTMGdWazNoX2twUFZKelE2WWlRU042c3BmRVhRYkY2QjZQYWFheXJRUUdtdFdLZHdiYjZSc3BYSVRna24ySDdEeXBiUFpMTGlLYkE?oc=5",
+     "yayinci": "Exchange Rates UK"
+    },
+    {
+     "tarih": "2026-10-30 14:17",
+     "baslik": "Gold plunges, but UBS isn’t budging on its price target",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81dVliUTd1MnU3OUFubUk4RGhfc0lWdURoMS1pM1BHSnVLQ2hIMkl1U0pHc1VBX21WNlNqX3dZNm02d0lUT1lhOFg0d3FxZXZBRjhTajRhVE5aUXYzSkt4eThmc3BpRmZwVjhaMU9BYw?oc=5",
+     "yayinci": "TheStreet"
+    },
+    {
+     "tarih": "2026-10-30 12:08",
+     "baslik": "UBS sees scope for further sterling gains as short positioning creates upside",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeENPbFNEZUNTTVMxVktvVFBXVjRyQTJnSjloTVJXUXAwWkpOWW1iVjA2Sk5EYlA5U3d3ZXZQbTluNVVseHJpZU1PcWhPcEtsLVZKaUN0eGhuTDlKRno2THpPYUNfT3FPYWFhQ084TmthbzZnTXdsdHhTejJ3d1dRbEFfY0hwa2ZDTEszU2JldXdmOHh1S3ozNU5DMjhoakllN2c?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-30 10:30",
+     "baslik": "Alphabet faces UBS target cut as Search and YouTube miss forecasts",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU1FMMTJfS1ptN0wyUjVZSVlyYWt3T3ROaXMwTXAwZk13VHd6VmhtTUdzeV9xUUtqUzJBTGtmU21uZ2VSNEJJMTQyVGhkVVRLMXcxOTd4VnhRbmtiV1ktZG95ampuLTJ2Mjc3dmNlR2hPWmthMFRORVVNSk9DU05jYVEyblcwSTFuQ3JJOW1oLWlSOHdHY3FSeDhLMkJINkJwWjBLeUE3NWtKTlNEek5hdEpqUDVzb1VWYkZBMnd0aHNDZUhfYXJEblhGekluVnRpbENV?oc=5",
+     "yayinci": "Proactive financial news"
+    }
+   ]
+  },
+  {
+   "kurum": "Barclays",
+   "haber": 149,
+   "ton": 0.326,
+   "guvercin": 0,
+   "sahin": 1,
+   "gorus": {
+    "nasdaq100": {
+     "yukselis": 1,
+     "dusus": 1
+    },
+    "sp500": {
+     "yukselis": 8,
+     "dusus": 0
+    },
+    "altin": {
+     "yukselis": 2,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 2,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-30 21:43",
+     "baslik": "Barclays Reports 5.02% Indirect Stake in Qiagen",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM1c0MldNbDhzMEx6U0FYcG1DTEVLUVdueG1SSjBDLUZSdGNXQzh0dzc0TUdlWHFPS3B2MWZDakJlQlBvSDJPTUhrTU1UZl9RZGFZcVBBU1ZiQ2Utb2gzTTlxcUlsdGh6LXFMTUw0RjY3WTlseEp3VUNOUXFLdFM4dXU0MDFaSzE3YXFZRWVhZzhROXlpbFJwRmJwd0pVZjc3RXEtc2dPbzF4bkZORG9oTmltSGZ2TDVtNXlIclpIazZuMnRlUUtieW85SURVZ3JBMnZNdHhJcW1YVWFo?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-30 17:50",
+     "baslik": "NRG Energy stock target cut by Barclays ahead of results",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUzc2d0tXOG5hX3ktQ3FGZmc3UnZYMnlhZ2VpcVd4WUpMTVZlSk5yMmtJR1BCT1B6aHpSZkpvYmNieXc4SmRiTjJOYTVJYy1DeUJ3d2RZMUVCMDRIQzZUdnZlTVIyZUNHbUJfQnM3Z3JuaERmQlNPajRoYnJ5WFpadlpiOWJQdHFmeVpQZW9VejhNZmt5UFBNM2NCRWFtVjBSWEljQzhjRVZaZG9ETFhPR3pnbTVQVmp0Ry00?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 16:43",
+     "baslik": "Coinbase Just Posted a $719 Million Profit. Why Did Barclays Cut Its Target to $120?",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdDJwSjJhQXJSeHZoNFJTbndFeDREVXNhMTE5d0Jxd0lYUFduYk41NS1nVVR0VGNrZ2RFRmFwTWZHQ19FYXYwZ2g4OUhpcDByS3I2T1FHOW1PRTZCTDBiRXdPamJsWXhxT08zcnBaT2pTaDgyN29uWnk3cnRCS0JJN3B5SlZxMTczMWhkcEpzNVVJSno4QXlvY1UxQjlvRTNtMFFtWGNaTzhxU2hTYzVyWWVlOTRRc1FFdFp0QUZRM0dTYzhrZWN3RTZqOGRLZDJMYmx4QXF3?oc=5",
+     "yayinci": "24/7 Wall St."
+    },
+    {
+     "tarih": "2026-10-30 16:40",
+     "baslik": "WST Maintained by Barclays -- Price Target Raised to $500",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmZpTHhTVWg2Tjl5Mlp0R05pNjVuOTJYQ2hyN0hiTkxkb2VMTlhMUWZYNDA2TnJsNFRvNUc5NG5Hc1JfOVMxWXAwcmZ1cEVvbXV1UDVfMENOQXV0Y1dQVzBNaUFIdFhUcXBHRjZCdTdMSURwWS1iSUhrWUQ0eVhJX2FiUUFUMG04SjF2akE5a01teFdPb0E0?oc=5",
+     "yayinci": "GuruFocus"
+    },
+    {
+     "tarih": "2026-10-30 00:44",
+     "baslik": "Pembina Pipeline stock: Barclays raises target to C$70",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzdqMEtIOEc1cWhNVWltUTk3V3VDWWMxZDB2RzhUcFJ0TlVmQ0dNdDdUNElRS1ZIVnJCUlFJMTNRcFAtVUxOY2pPQ3VIcGdzQ0JzTXpBT1VGWVBaRFFXNlVFUG9OMVR3Z1VZNUN4aVJLaHBidGRQWUdvR1dTR1dQZjVjekJFaVY4RXc5NjFzMDhDcko5TDcwYkRPTWNUVkNmWFZaaXdSWHNMUUN5N2tjSWV3?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-29 16:47",
+     "baslik": "Tesla Stock Analysis: Barclays $450 Target & October 2026 Outlook",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzlDN1dMU3dEQ2pQQktlNnE4Y0VfSWROdEhLeEF6TEdHM2F1Nk9BZEx2cXQ0THVIQzVXbmVXR2NwaWdxWEhkNE96dFZ0ZkJFc3R1czhpbUxmRkFrZ0MxeVQ2a2dJZ2JBdS1KMzkwVXVWZ0pHbjdPOWkyZ09DRElBS21OY2w?oc=5",
+     "yayinci": "Intellectia AI"
+    }
+   ]
+  },
+  {
+   "kurum": "Bank of America",
+   "haber": 118,
+   "ton": -0.116,
+   "guvercin": 3,
+   "sahin": 12,
+   "gorus": {
+    "sp500": {
+     "yukselis": 5,
+     "dusus": 4
+    },
+    "altin": {
+     "yukselis": 4,
+     "dusus": 3
+    },
+    "nasdaq100": {
+     "yukselis": 1,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 4,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 11:30",
+     "baslik": "Tech Bonds Are 'Diamonds in the Rough': Bank of America's Hartnett Says",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHBPS21kMG5wSDZoWm9NY2R2SUZBU1FObUJrRXpTMm1XZlBoX0xyM01QR3BucnZ2UHE2QUVwaW8yWGZzNTFsTGVYd09QNGhWTmhCYkQ2a21XdXFMNWZEVzlGZFJKcU5LRG1ORkYyT1RFTHpJQzl6cnBORzM5dVhHQlZqNFN2cUduVXdKaGJMbWtZZnd6M043Slk5VWU?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-31 10:03",
+     "baslik": "BofA’s Michael Hartnett prefers Mag7 bonds over AI shares after selloff",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSk9GQ1o5TmQzNkQ3Mi1kOGdZcTgwb0pTelVrZjlDTUNleHZ2b0pYbEIwaHk5U3RHaXlUS29UZ0R4RmVaM3ZPVmxRNjN0OGlsWlROdDFtbFM0QjMwb2NvbXQ2UjA4TVh0cTVWbkFlQnVuYlJSeWZQNGZ0Q0YtMGdIY3hSMW1OQm1xeXpFVzhpSWNlazZndGNn?oc=5",
+     "yayinci": "Invezz"
+    },
+    {
+     "tarih": "2026-10-30 21:25",
+     "baslik": "Bank of America (NYSE:BAC) Stock Falls 2.2% - What's Next?",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTlNc2ZQX2Z4YTFnVGdrVWROWWUzRGp0czlpZlNfejVkZ2liLVMwdTJpTjJMTXA1RlJsTjZsbFFuWGhvOUhvRTIwUlg2SXVuUUJHcUlaa1diUXU4SmhqT09RN1p2WWFPdndTdXNhUlpLSUpqeFNmUXAwM0hBZExGYThHVmxyeUFYT1VQLWR1c091aVVIS0VlRFh4Wnc4T0hCVmJ6dE83ZElrYVkyNjZJ?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-30 13:09",
+     "baslik": "Intel (INTC.US) issues negative guidance, prompting Bank of America and JPMorgan to lower their target prices.",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1JMSjhzZE1mem10X1pwbTZYXy05dXFIZFZ6Yi1PV2tWaVJYSmkzQ0VSTEh1RThjZXV4Rng2S2JRRU14ckR1U2k1R2JzdGZpMGFfNHRHYk5LVUwzWENNeWh4U0tqbjBWVDRnc193MmRySjllWHlOWVNyamw4QUNnTTJFSnhOdzE2cThLU1V4cldSaFhTd24teDNmRDFQcG9xN2JKNzhlUDNGZXA1N29nRw?oc=5",
+     "yayinci": "Moomoo"
+    },
+    {
+     "tarih": "2026-10-30 12:20",
+     "baslik": "5-Star Bank of America Analyst Slashes Reddit Stock (RDDT) Forecast to $135 on ‘Weaker Search-Referral Traffic’",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHRqRTJLRTBCVkRQN3dvQmJ1bElteEl3VUtoU1JfY3I0OGwwME1hTWlEZ0EwOV9UdDlNeFJzZ1NyMV9SV1BCMFduTHJQUDM5bk9EYzhBYlhRVS1JV2x6QWs3U1M2ZWJDSUFSY2sxVHA5UVNTcnp3VjFDNFhFSjU5cTcyNVJpVG5VV2xFVzZwMzN0bXlRelpwWmVGcWRwNW12ZFQxZnpSckx0U094dzl3cDg5UjBabWFzUDBNb1g0YjV6eTNXbm0tVVBBUS1KUFVKeWc?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-30 10:48",
+     "baslik": "BofA raises Harley-Davidson stock price target on strategy progress",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2RFZU9zT19qMG5HbThaZ0lZcEtyMlRfakM2WmpJSjA4RVBZOTdiX215RlNfLVBUZHV6YW1ka0lOMTQ4TnY0eEZwc2lrZXk2c0xqcGluX19HNE9yLVBoNlh3cmQ1WTlRQmFiRFo5b19PQVZJXzdpbjg0MGNVMTBsR1dfSDEzUGQ2bDZDdFN2eFA3M2NOSF9sZV9aYnVzZGY0Rnl4TUV2QjJ1M1hkNGtuaTZJT05ERGcyWXRYYlFkblB4dE1X?oc=5",
+     "yayinci": "Investing.com"
+    }
+   ]
+  },
+  {
+   "kurum": "BlackRock",
+   "haber": 111,
+   "ton": -0.023,
+   "guvercin": 0,
+   "sahin": 2,
+   "gorus": {
+    "sp500": {
+     "yukselis": 0,
+     "dusus": 1
+    },
+    "btc": {
+     "yukselis": 3,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 1,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 08:22",
+     "baslik": "Precision Trading with Blackrock Municipal 2030 Target Term Trust (BTT) Risk Zones",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNExqdjdXeFR3UmxPelZXRHdMbG9TQ25JXzhEQzhDdVZMUWRqbkFiZG5pdE1uMHdXY2VfSGJYUjNmMnpiQzdqVmZ0cnNWVi1GN3pDXzkyRUFxYjBGTHNudUhiaVNqY3lXZmJ4eUV6TkV4MmxfTEJyaWFDWi1WUU9IbnZfRHVKSU9qVVBYT2liNHRsdC1lTjB2SEE0SUpIRjRLbS1OR0pIeEJtdkxzd2FqbER0VWZZeWx1SmxaWXdDdktDdmFEYnJYWURTSjZDQjZnWVFGVFZlSXBteGFmaUFKNEFsMndVUU9Lb0UxNGdvZ1I?oc=5",
+     "yayinci": "Stock Traders Daily"
+    },
+    {
+     "tarih": "2026-10-31 05:10",
+     "baslik": "How Private Capital Growth Will Impact BlackRock Stock",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUh4ajJHMkJTX2VOTjdIREZJblA2T1BiYzVPemplQkVaSTNxSnRaWGFteU1rdEZQbXZtTmcxWmwzWjU4OWV5Ty05eHFhQTRMR1EybXRKUDNKUDJudW5rUWNLV1Z2cXNSYlFxX0tRbkI4aXZjZDNOTHdkeE5iWFJNRk5rOUIyUndNNjZjanptQllRWFhNNTNzQkdsRFN2bmNpekl6cUVlZw?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-30 15:02",
+     "baslik": "BlackRock Partner Securitize Announces Integration Plans With Stellar (XLM)",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHdjUXczU3QtR01JWFFJMTd5WGdBX3FGcE5oT3JRUGNOTkV3VkNZZm5mT3otSGZYYm9SRnh4RFpCcGtEZXZ2Q01sbHdpU2xyUVVEMFZtbFFVM0hPUF9scmhrSHk0ZEhtTUFRVTZxOWRraG1PLXh6d05fS01YbVhfcVk4NWV3MG42Q1pUTEZ2ZnBEdGVlTTlUS0J3MGs5b2lxMm9PMUpEV2htamtwSnRreTVlaU1rSWIxM1lldUF30gG-AUFVX3lxTFBwd2NRdzNTdC1HTUlYUUkxN3lYZ0FfcUZwTmhPclFQY05ORXdWQ1lmbmZPei1IZlhib1JGeHhEWkJwa0RldnZDTWxsd2lTbHJRVUQwVm1sUVUzSE9QX2xyaGtIeTRkSG1NQVFVNnE5ZGtobU8teHp3Tl9LTVhtWF9xWTg1ZXcwbjZDWlRMRnZmcER0ZWVNOVRLQncwazlvaXEyb08xSkRXaG1qa3BKdGt5NWVpTWtJYjEzWWV1QXc?oc=5",
+     "yayinci": "The Coin Republic"
+    },
+    {
+     "tarih": "2026-10-30 09:58",
+     "baslik": "BlackRock stock builds momentum with USD 205 billion Q3 inflows",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNEktQ3l2Ymp6LWVndmU4cERFNEZhOG9NZzRuYTByZDUwcjZ2eERRQU1Va2hMbzFaMDZiZ2JRQzJ3VS1ZMngzOWE2RXNqUlliVndBV29sb2Zjc3d0SlpCNEpoSjEyWVBCOFZiMGhEczJkNHoxTXcydktvamVqZ21WWXo1MlR5c1hQYzNOM0pJTGFMRDJNRU43VDB0SEItOHRHM1hNa1FOal9TNGNyUmZnNlVZOVJNalAzTEp2WnctZndTQ1Vy?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 08:50",
+     "baslik": "Blackrock Silver Corp. Advances +2.47% as Positive Market Sentiment Supports Shares",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMW50MXBybWIwVWJhcHUzamxVMWU4R3RDVFA1MHpOY2Etb0pjejVaSE1kSjhRMGg5WmZOTktJQVo5QmNRT2RNQ09QQ2I4eElGWlhiQWFPT1pHamthWVRnWjNtd2trS0lKbm5ORm5VVWNralJfSmRCRUFjd3VwTXQwM3ZuT3JiZmtVMFptQS0wYnZGTm5yRjhJbWJ1QkJ3ZGppNGotMlUzSmRSRThVcjRz?oc=5",
+     "yayinci": "kalkine.ca"
+    },
+    {
+     "tarih": "2026-10-29 18:38",
+     "baslik": "Freedom Broker raises BlackRock stock price target on strong earnings By Investing.com",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONGkwdUY5eWROMjJPczRaZ05CZmVzMmhydnY2Ymk0OFRWaVBBYjJpZTNFNmpPWExzS1AzUGlPclNGWVY3YjFEMVdMcmd0OFJWUHFtT0tKaEZzUXZiYjdpaUhhOWdZRi1zZU1SREVNVkhKb2tYYXNqSmtJUGdrMzN2Mkl5Q040Q25wbDNnV0FfV0tiVzByOTY1M25TcnNzT3BSeW4ydTFpb0hZRjJFQklkZlpFZUtGV3I3azNSd1dsZGk2dXNZTzR6WHpn?oc=5",
+     "yayinci": "Investing.com Nigeria"
+    }
+   ]
+  },
+  {
+   "kurum": "Deutsche Bank",
+   "haber": 107,
+   "ton": 0.165,
+   "guvercin": 0,
+   "sahin": 1,
+   "gorus": {
+    "altin": {
+     "yukselis": 1,
+     "dusus": 1
+    },
+    "btc": {
+     "yukselis": 0,
+     "dusus": 1
+    },
+    "sp500": {
+     "yukselis": 4,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 11:02",
+     "baslik": "Tech risk-reward turns favorable after rout, Deutsche Bank says",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.investing.com/news/stock-market-news/tech-riskreward-turns-favorable-after-rout-deutsche-bank-says-4989239",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-31 09:07",
+     "baslik": "PDD Holdings stock wins Deutsche Bank upgrade as Temu faces EU scrutiny",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObXBoT2xIbkxJeVNIZjdZTFg1bmUySUZMZTF3TllkcjJ2SVBSNEd0TTlvaGlScG9yTkhtTktkc0ZVTXdjd09hYldHUFMtWElaanJwVU4zUkswSDJjRFdYX0RJaTJUS2dPT2NiMUNwNWVHTVBGQlhHY0tXQjVNTjllR0xJQko0QUdhNHBlSG9EeFpLXzNLNHUyQXFESFlqRm9iVnZVd0Q5M1NLOVVjTGtidTBUSnRKSUtZRW9qb21vbmZjcWJla2RKRnlwcEFLcTQ?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 17:23",
+     "baslik": "Deutsche Bank Warns AI-Driven Selloff Could Weaken Dollar, Impacting Bitcoin and Gold",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {
+      "altin": "dusus",
+      "btc": "dusus"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkVYT2FFeURtNWpqWTRsRTJDYXNMTGx5c3hnVTBySjNQYlBybVBPaUs2RHo1VUxJUW42WngtdEdaOFFXTk5WVm1yRUNfMmtJeG1ZVWpuOWhqOEtHdjZOWlE5Mm80eXZIZEJZY21mR0pmYzVRZ290YmNZcTU1cjBmenRFUy1hZzlfUTYwbVVQQVhOT3MwNGlLMU9fM0dLOVV6a1JTTkRiVW5VN0V4U3ZQemRDYllObGV1cHc?oc=5",
+     "yayinci": "KuCoin"
+    },
+    {
+     "tarih": "2026-10-30 17:00",
+     "baslik": "Deutsche Bank's AI Dollar Warning Could Hit Bitcoin, Gold, and Stocks",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHNvaWN4WGk3bi1DOVVZOGxNRmFSUkxkTlI2UkpZS3ZIbU1MTmFTTHo5QnRtNW9kRGo3a3hCcnRBejZZZTFLakJhN3hFRlVtYk9qUDdlUGRxQXlhSUJDZloyUGx4SEJWS1JCcmxVeC1zMG96Y0UtZnd4YnRwWEFKWDdHVXl2eU92aWJza3ozQmhTejVrM0VVNDVhV1BoUUEtc29r?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-30 13:28",
+     "baslik": "Why has Deutsche Bank upgraded Aixtron despite lowering its price target?",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEltM05JdzJuWTJvajBIUlJ5SFlpQjJRN2M1azFfWUEwTWNDX1JLMlJkeVVZV1BtdGNhM3BidE53V2dsOHgxbmdqQUR4d0JibHA3cEZ5c0o2SEkyYlpQQUZTVDJBUnF0U1JVUkFYdzF1WDFUZlZWR244X3ctX3cwSDc2NGszWUFfT3FTbTFILVNlNDVQV05QRlJxaExTb0J3YUgtUzBPUTNmeDByVlhXMWgyak9TdWtXNzZ0ekZUTVY3bFRSbmc?oc=5",
+     "yayinci": "Investing.com"
+    },
+    {
+     "tarih": "2026-10-30 12:36",
+     "baslik": "Berenberg, Deutsche Bank turn bearish on Wacker on limited earnings growth; shares",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlNaNVRPVnpGZmNUQkljRDJxTjkwQkU3NWFyRWtCQWF2WGZBV0ZxVElhTEtIVmtpUnpvRTdpVENyeE9DX1F1LUlLSEFqMWxkWW9OY0dxaXlnc0lFQ3Q4a1BHX1Fhcm5jZ3dvVzNDV0FLM0doWE5keHc0YWtNaTZmTTI1OUFXaFBMb3Z2SFV3?oc=5",
+     "yayinci": "Yahoo Finance Singapore"
+    }
+   ]
+  },
+  {
+   "kurum": "IMF",
+   "haber": 107,
+   "ton": 0.012,
+   "guvercin": 1,
+   "sahin": 3,
+   "gorus": {},
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 08:00",
+     "baslik": "Vietnam’s GDP to surpass Indonesia this year: IMF",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlktOVY0aVBHUlBkcjFBWkgzT3JUMEtQNFdLVnRMM0FVZmJ4RENyQ19zcVJMX1VqdVIyU2ZLZmpqSzNyelhuMnAxNUc3bER5cnRKOEpYWU5jdlZfS2UtNWtMQjFYQ2RCMWgxSmNvdmw0UUJ3R2pVVHpHaEFYQ09wRA?oc=5",
+     "yayinci": "Vietnam Economic Times"
+    },
+    {
+     "tarih": "2026-10-30 11:21",
+     "baslik": "Azerbaijan's central bank lifts 2026 growth forecast to 1.3%, still short of IMF view",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMDBkeVVMZTkzQXRSWUFTTDhjNHN4UC1sN1p2WDdSR0x5Y2ZZSUIwY09vNU9NVmprb255bk1GTWgzd3BLZnB2MjRpMWdJdVAyTmM1eTk5YmZDSUd5S1VzaEZiUFVLeldIbktQbThJNzVlcGZ2ZXZZM0RVcGJMYmRhMTRTYk5DVWY2Wll3dXdRZ2VDaW0yaENuVjdwMEtJTllGOTYwdld4LW55VDZzclZjUGZCa0FxeFlLZ1dPc0VlaTFjTGRoakNoRE1USjRFdzBsb0M4?oc=5",
+     "yayinci": "IntelliNews"
+    },
+    {
+     "tarih": "2026-10-30 04:21",
+     "baslik": "Impact of El Nino in India yet to materialise: IMF",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcnhmSU5iOExnTVJlWFRtcm9HSjFmekxwTWkwLTZGZkpZLW5HNDhkeVJlc1J6UUVxVUtsV3B1UGlsLWFIRGd6STJZUHpLNWRnd0NOQlp0WHBaSVVMT0Q3MWQxMk00UElaeUJMOW5kak1zYWZqcHg4V0FfWVkwazcwR1RxdndKbVZjSGszSV9mVVlvWm5RWnJzNHRYLWh3RG40bmZHajBTdTVXNUtKUV9EMDRiRzNrOGRuQTBON0Q5eS1iX1Z0NXM0X0c0c01zd9IBzgFBVV95cUxOcnhmSU5iOExnTVJlWFRtcm9HSjFmekxwTWkwLTZGZkpZLW5HNDhkeVJlc1J6UUVxVUtsV3B1UGlsLWFIRGd6STJZUHpLNWRnd0NOQlp0WHBaSVVMT0Q3MWQxMk00UElaeUJMOW5kak1zYWZqcHg4V0FfWVkwazcwR1RxdndKbVZjSGszSV9mVVlvWm5RWnJzNHRYLWh3RG40bmZHajBTdTVXNUtKUV9EMDRiRzNrOGRuQTBON0Q5eS1iX1Z0NXM0X0c0c01zdw?oc=5",
+     "yayinci": "BusinessLine"
+    },
+    {
+     "tarih": "2026-10-29 19:39",
+     "baslik": "India remains growth engine; Super El Nino impact yet to materialise: IMF",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONzIzTF9yQWhlV3dqSlhpQ3JhbnViTW1XUFQzNWFFY2syRkhfbWx2bklyLV9qQXp0dlJwT1VkM3pmaUhuWWx6eXBrWW1TUXlya3pjVTNDZV85aXZWeHdPcVBFRXJjT3FmakY4U3BFOURyd0pDenRYMFJ2Tmltd1plU1Yza1FxVS15a2NZOGxXZHRrVk9XVll4MW03NUFvVmFSekwyYlFDMUZTSlVaR3dVajJSU3NtdzNfSjBuNnBQcVpjdTZKTEFIWlJJQnQ2dEQxRFRPRtIB2gFBVV95cUxPcEI4dDdXRTZxUGdEekswZHMybU1ORzdwLVlFNUdQV0tyRHZtRjF0Q3llbk1xdEluZ3ZzenMzYVZnTkNGSjVSdVhxT3F5UVhDVDFqSDhUOFNYNVRVbFQ1OTk5OFU1M1gyNzdtNU12eTB6R1hPYVV3ZXdTYjNNNlZCVWIzbmFPMmFzZW9KR2c0R0JPS1BXU3BYV25uR080ZXRkOUZmVFd6UnFmcGVJUDBfbGtjMlRoT21RNlp1WHppcnZGVEZVSUhLbjBEdW5acHF4NzU1M2tZS1hnUQ?oc=5",
+     "yayinci": "Business Standard"
+    },
+    {
+     "tarih": "2026-10-29 17:45",
+     "baslik": "IMF flags Super El Niño risks for India, says growth impact yet to materialise",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUZZOFZzODlKd0xlaXBiYnM4Q3NhaHhxQlMtUFF6WTNaaFhMbGd6ZTV3WnIxQzJkaDlTMXBXb2RDUW5Bb1BCTnM3Q1ZNLXBnQW1MZlRTVTBuRlZTR3F1MHpEXzUxclBoMWtkWXE0YmdRWFhoVnhBSEF3bG1qWWJLWV9rMmFLdnhzc2xYY0lLUGREeG9Kd0V1YW1Kc2dDb285aUJ4N0h2TERnSXEwUHQwNHZROHpxbzZWU2NNdTFZZlFua0tf0gHKAUFVX3lxTE52UmdHXzBjWEpfR3JIUG9GZzNrcUhwSUJEMGRLQjZ1aFJOT0R3QzQ4OUs2elo0SkVxUWlYeUhMemlVN2R3RERHTzFHZl9XWVRhczNFRVdRR1R1ZHlZN1dXbzA5ZndmdDVHNnp3OXVIdm9lM0hVa05RZWdsWUJ4V2NaWFd4OURlMkpuWGc4RlE0Ti1UeEFWd1k3M3Jmck9kRGlpTjJxVUdCUDlaUzR4UHNiWE1UNVZvTkFQN2U4SThPNHNuc2RoQUR0YkE?oc=5",
+     "yayinci": "ET Now"
+    },
+    {
+     "tarih": "2026-10-29 17:36",
+     "baslik": "IMF flags Super El Niño risks to India’s growth, says impact yet to materialise",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOam9WbUpnRExvV3BwZUxNSGs5WDF3RFh6dUVubXJSNXg2VUY2akJqXzFvVWwzSEtIX0NiRVZqV0pjeGl6UVpjYlN4aGtVNWJPTkotRnQ4eGNpMFFmUjhVN2pFaE9FN211bzRndlpmeXMzOFF2VXVLT0pjb1AtUWJiVUFVNXZNblRYT18zeUcwekRsci1kZ3NUYzVSdDJkNDdiZ3BGVGpFYUNNdUl2Tlp2ZXVtQl8xNkk0Q0FvcUhZdkZUSmJGc040d1VpZ1lKVnZDSkdLU3FoUDZrNi1nWldHdWpEVDM2R0tNRkHSAe8BQVVfeXFMTUI0cG9td0JtckZRVDU2Q2tpTW9iN1duM0MtOGtPaGtpQ0R4b1R0aGYxQVEwOVA1ckwzRVpCc2syeXFQX1ZPMDVxazRpejVsaUl1QnZpV3RxNTd0UnVuM0tsWHVmZ1B2ZmtqLTMxRXhBNUpReGZuT0FacS1qSlNza3cxcWdRTE9PdUZmODR2OVVNbm5rQnJHSkw3VlFqVHhqYTFaWHFIRXphWHhLbloxV1I0SzZ3VGpmVDJ6OUFQcU5lMHB2aXBSQXJRZlBqMDdTNmpicVpvYWJGRW50SzdscFpidnBMUWttdk52LXpLYkE?oc=5",
+     "yayinci": "The Economic Times"
+    }
+   ]
+  },
+  {
+   "kurum": "Citi",
+   "haber": 101,
+   "ton": 0.129,
+   "guvercin": 7,
+   "sahin": 6,
+   "gorus": {
+    "sp500": {
+     "yukselis": 5,
+     "dusus": 2
+    },
+    "btc": {
+     "yukselis": 15,
+     "dusus": 3
+    },
+    "nasdaq100": {
+     "yukselis": 1,
+     "dusus": 1
+    },
+    "altin": {
+     "yukselis": 3,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 8,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 14:53",
+     "baslik": "Citi explains what ’hawk’ and ’dove’ really mean as ECB faces leadership change",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.investing.com/news/stock-market-news/citi-explains-what-hawk-and-dove-really-mean-as-ecb-faces-leadership-change-4989285",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-31 10:03",
+     "baslik": "Citi upgrades Hyundai Mobis to buy on 4Q outlook",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.investing.com/news/stock-market-news/citi-upgrades-hyundai-mobis-to-buy-on-4q-outlook-93CH-4989214",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-29 22:33",
+     "baslik": "Citi Cuts Brent Forecasts as U.S.-Iran MoU Points to Strait of Hormuz Flow Normalization",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU1tQ1dtUFdyRTVQMmt4V0NUUEMwT19PTnVIcE5xd1ZaSjNrWDYzay1uejNFNUhaX0dOaWNxQUx0X3ZZNlZrR2ZXdHdiUnluYm4tYlhaeU4wUFRnRnVPb0FzS3lMWnY5UXNwbWtDdENCOWF6eHV4Sl96RDQtNVRxQ2lRUmZhOGFRSjRQYm1mN3NnTnVfaFRXU2VfT25XVGd6Sk5fdnd6TW5ablpPZHV5b1ZPd1Vjd0VTbWc?oc=5",
+     "yayinci": "EnergyNow.com"
+    },
+    {
+     "tarih": "2026-10-29 14:41",
+     "baslik": "Citigroup reiterates higher S&P 500 target despite AI-driven market volatility",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {
+      "sp500": "yukselis"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVJDekhvR0huNEdvMVlCTEl3M1dfc3ZySE5vdXhnQUEtVEVRMzlxTXQ0bDk4M3FuZkxKZ2cwRkFzYng5TElIRlJjbVVPdi1KblJ5cFlNek83U0lVYWlsVW9fb0J0SEU2WDlVb25VQWRQSFA0QnBobVpScW9RbHM2MW1UN0VKSXFYOG9CWnJzX1Y?oc=5",
+     "yayinci": "Traders Union"
+    },
+    {
+     "tarih": "2026-10-29 03:38",
+     "baslik": "Even a dovish BOJ may struggle to push Dollar-Yen beyond 160: Citi",
+     "net": 0.0,
+     "faiz": "guvercin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVJnR1BHc0dvUTFJVUs3N0w5Z2FjTmkyVmtOb1RkTzBLZVUyRlB5M2pfN3ZJeXN4ZUozZDdxR1MtWW5OODNRX3NWaUw3Q0JjazVTN0V4V2RTM2YtSWRaWk1GWk1ydVdYWF9QbjNQVW5fNVFJZ3h6dWtNS0pRZjB5dG02cTlLcnBsbTZDemhkUUxQbXhZR3ZZSXZOZmJIWFVCT3AtS0QzMVFnZl9y?oc=5",
+     "yayinci": "CNBC"
+    },
+    {
+     "tarih": "2026-10-28 21:29",
+     "baslik": "Citi To Launch Bitcoin Custody and Banking Services This Year",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTFNUkpXMmhOX2p2dWk1UHYtVlNSUWdJc29MMTZLbHhfRkM1Y3VWdWo1R0RqbFJsSkFHT01kMEpFcnFMLWFERlJLVFhIX1pGNFpUU1FnRjg4NDNhVHVBRFhyNUM4eVhvZndRVmtfUnQ4Y0pqelNNVTBuWjYxZ2N6d0l5eUFrbWxDVFNWMnBKLV9ZQlpLdjNzUlVVY3V1eEgyTW9jU0VR?oc=5",
+     "yayinci": "CoinMarketCap"
+    }
+   ]
+  },
+  {
+   "kurum": "Standard Chartered",
+   "haber": 72,
+   "ton": 0.176,
+   "guvercin": 0,
+   "sahin": 3,
+   "gorus": {
+    "btc": {
+     "yukselis": 3,
+     "dusus": 1
+    },
+    "altin": {
+     "yukselis": 2,
+     "dusus": 2
+    }
+   },
+   "hedef_sayisi": 5,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 08:36",
+     "baslik": "Standard Chartered Says Binance Hack Could Accelerate Shift to DEXs as Crypto Prices Slide",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFdJeXQxb2Y1QndnSDlGbTV4RkJUdUhhQ2w3R1JZZnhYTHJvSFpQS1ZOOXYtTEFpczQ4QjlYeVIwUk5ZSnhXSUhkbDh6aHdqQmU4QWpkb1ZZVUJyOE5od21xTzVMUzlRZ25WcTNWMTV4SjRxei1EOFZIVzFQcTRIeVduYmlRV0xaQVBGNUtyWURwdXBpZXBGZ3RDRTRlN3R6a2tDNEd3MnczZVVIX2ZlTWN0UkxZZTRYblpZVFYxSE1BYTNMV2c?oc=5",
+     "yayinci": "CoinCodex"
+    },
+    {
+     "tarih": "2026-10-30 17:30",
+     "baslik": "Standard Chartered Says Crypto’s ‘Negative Price Action Still Has Some Way to Go’ Following $6.3B Binance Hack",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlNiVFY4V3dHUTRRRG5zWmtPcUU2bllLNld3Sk9LV3dELUZQQjNWM3pFOFVCNTB4VWVzSDZOMUNIRTJiMjVsWGVuRXN1a0pwMlQ2dDZYU1RZdTN2YnljakNPZlVqT1RrbWpIX0lQZVJ2aUxyNkZTTGdkWXhEc3R3WFBSS2lDRERCSTZrQzJDOExZTkh3SWp1cWxzd0VJRFZqeF9hOTNqa25oaVlGcERmbTNoRzBIN3kyYnAzUEpMVVBtazZoVW5pVFlhMG5DUFJNTFE?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-30 17:00",
+     "baslik": "Standard Chartered sees new winner after Binance hack",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZDVFTnF0QTFYQkl3MEVZV1dRcFNkNEZNXzlEeFhRTDlWekgxT21KcDJsZDhpRzBndEpOOWZpcW9tenRnUlZaSERZa1dlUTE2OEhDRmFCdEhyTFdhdXVReXFpMk12cjR1aVBpTmVVd19PMDdOVlJ3eVdzb0QyaXRwaUtjOUdid1FyWVdBNEZQWGpLX1BzbFdEd3lB?oc=5",
+     "yayinci": "TheStreet"
+    },
+    {
+     "tarih": "2026-10-30 13:42",
+     "baslik": "Standard Chartered Warns: “Bitcoin and Altcoin Decline May Continue After Binance Crisis, This Altcoin Could Be the Winner!”",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {
+      "btc": "dusus"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OSU5DY0VSNU5jMmVDb3l0T0N3Q1YxTUxackc0V2doODJlREd2SjFYaVpPeXdPUE1Jd2pMcGhTU1BMQ0FYQkRrVTZHUEttSUprampjM1FsWUs?oc=5",
+     "yayinci": "Cryptonews.net"
+    },
+    {
+     "tarih": "2026-10-30 13:23",
+     "baslik": "Uniswap Price Outlook as Standard Chartered Forecasts $6.3B Binance Hack is Bullish for UNI",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWNydDUxcDAzTU53U2hEcFByRVNRTkhjUkswNEVtTHI3WlBCQWktYklrVnQzRUxJVnVuaEhHbFBOMUl2Zk92RTItdFJBekotU3RIdWc5ZkgwOXVxQWpwbGZSRHBzcTZRNW8wZFhmTGV1UnE4bXZsV2RORWxRdjJuWTVoNmJIZXBsMXlQd2ZXZ1NFdHpGbUsyZnFWTHpCdUR4OVhkRE5JdmowUUtxRFZYQnF3RGpRdTRVZ2NvTg?oc=5",
+     "yayinci": "CoinGape"
+    },
+    {
+     "tarih": "2026-10-30 11:00",
+     "baslik": "Binance hack could shift crypto trading to DEX, Standard Chartered sees Uniswap at $100",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU19qdWk0OXBMSkg0Qk9PNFV6aFNHcDNNeVdmdGpEdjBOVzdIck5aUWRrRk9ySmNjZzFQVUcyeUdpZXZseHJiazN0WlltZkNmdDZEWUlxS2xpRUhLeGRtYXFYS2E1bV9yYlFKSW0ydVkzSkE2QzFtenRaSWVuUFZBVFNCcFgwYjZuZ2tmckhDZGRBeFUxX1RSNF9obndFeDF4Vy1vXzdLWW1vT25vcUJnV1VUcFl0cUxDVXlWT25DTTktMEVEOEtJbGRhSQ?oc=5",
+     "yayinci": "디지털투데이"
+    }
+   ]
+  },
+  {
+   "kurum": "RBC Capital Markets",
+   "haber": 67,
+   "ton": 0.179,
+   "guvercin": 0,
+   "sahin": 0,
+   "gorus": {
+    "altin": {
+     "yukselis": 1,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 2,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 16:50",
+     "baslik": "ServiceNow's Forecast Cuts Both Ways as RBC Trims Its Target but Keeps the Faith",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOelBndzBqSUJzREhtWExkdDFaVkg4YVR0am5WZkcxR3UyOFVRTFRZVGZBaHhlZjhrOEFDNU9vM0Z3alNYajdpb3hTZTNkd0Z2dzVVNjItMEh0LVM4VGFHQzI2dFZoSjRId0d6UU95TEZNNFFrN0FxN1B1YnZLV2ZTd19QQV85aURSSDVBMVFfZk5uRklwbDhsdDVja2ROeFRFTDliZWhQX3MzeFlkOGR0SkIxRkVSLWt2S2ZLeWxTNU03RGtNWVlsUGdhVmw1bjFibUpXOWpHWTZsNk0wQW9ZcnBVdHVHMG8?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-30 16:54",
+     "baslik": "Eli Lilly's GLP-1 Penetration, Volume Seen in Early Stages, RBC Capital Markets Says",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUZWaklNeXhMRDFXY2VPRXVJdXhLSU1zdjR0TmZ3Z0pUTmRyMmdRNWc2TjNYN04xRGVKc1JmOU5jLUJBdzBzYmFfU2tiZHV6SU5SQW9nbHZ0S2YwX3FCWjFfbV9VZWQ1OEFRbnN5NXp4UHh1NVU4OUNJeU93bi1GTy1maUpnM2JvZjhwTUk1dHhkZmhidEJHM1B2d1ItTjlLUHM3T0RSa3JCWEwxNHlrN3NvTXIxREFkM2ZDS29OQldfTXY2bDljZ0FXM3FXOEZS?oc=5",
+     "yayinci": "www.marketscreener.com"
+    },
+    {
+     "tarih": "2026-10-30 15:30",
+     "baslik": "Shell gets RBC and UBS target rises but ratings stay unchanged",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzRLclRKYkhJQlFLMlQtVm5ZdUpGOW5YbmJEbDFBR2F3aVZnU1ktbXloZk1PV01jTnNsX3R6dWpCRzhsUHJZb0htR0JtTzVyTUtGbl9nWGNveEtZdnlRb2hReTdNdmtDeVVmM0F6dnlaSnYwdlQyZUJNNzU2TWMwRUkyVHhuUTQwdGk2cDZHWXppU1pCdldNVDMyY0tIQ01HWnBSNTVmOXpCVTVRRHFVQnZkazVNTTJfb3RYTUdya0RrNE1CYVJpR3ZTNG11QQ?oc=5",
+     "yayinci": "Proactive financial news"
+    },
+    {
+     "tarih": "2026-10-30 14:16",
+     "baslik": "Caterpillar price target lowered to $722 from $897 at RBC Capital",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaV82Wjd1b1RQc2J1V2E3MFNoMDBxTEllWGREYUFrOE1CRHowS1FhVlNicG5WMEpONGZxd0FnRmRIZS1oRkxGM1NEdlZkYkdWaUc5aEZrdHdvUlNmc3Q3Z1o5bjRuekRSYUIzVjlabzFxOXp2OEJTNHRYd1RUVUllN0JDVUZoTzREbmNkNm9Xb1N2RzltTUVMaEg0OTIxamFEY3FkcGVkSUlsX1BHaXdtaXo3Yw?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-29 20:33",
+     "baslik": "Royal Bank Of Canada Issues Pessimistic Forecast for IDEX (NYSE:IEX) Stock Price",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWEw1bk92aGFYUlpING5yc3V4Y1ZlMFppRFJsS1VGZVBrLXNtQ0ZnUkdRblQxYkprUHFmY1dCSzJuMTBtbldWVmM1RDBwaXpQYTZDYkpPVnZNN3hyOHdJc2tSZWZ3b2RSVlI3bHYyZ3FTRUFzeFZ3ZE90RFFJRUtfb0ZSVDhLOHNfd0tnY0FGSzQ0OUIyX1hVRG5qYTdaMlpxemg4bVJ0blg1YmJzaU4wN3huWnZzbTVVMlQ1UFpLaG5JZmJab3RDU1NxbUMzRlRnNkFKTlRNaw?oc=5",
+     "yayinci": "MarketBeat"
+    },
+    {
+     "tarih": "2026-10-29 16:23",
+     "baslik": "Estee Lauder's Fiscal Q1 Results Expected to Meet Consensus, RBC Says",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzlVVngzUHNiUUpYQ2k0NGZQbEY3TG9nVzZULWFWS1M2MnFGeUp4NVc3TnFMTmVGek9KT3UydmdvWV9hTUZ2MnFhYlE0cUdKR0FkOVBnS3ViSmhiYjBSRDJyQk04MlNCRmYwQTN6UjRzQTYybno5SDN2bXhSQnNPbXhIWGRCcGYzWXBXRDJSaDdUbVZZZkFR?oc=5",
+     "yayinci": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "kurum": "Commerzbank",
+   "haber": 62,
+   "ton": -0.027,
+   "guvercin": 2,
+   "sahin": 3,
+   "gorus": {
+    "altin": {
+     "yukselis": 0,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-30 10:18",
+     "baslik": "Commerzbank Says Treasury Yields Up as Technology Stocks Lead Broader Sell-Off, Brent Oil Gains",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWx4NGVyQkNCUmhaVVU2c0FseXZVTXRDVjA1REc1T1BiSEppYldnX0lTdVVScVlBNHVrRmNhcENQSmZJOXlZUHhFbzU0dlJGUmJabUZjbGkyV0dweVVoaVFJQlM5dUc0RXQ5SUpFMG9OcGZuNWZDRGotT29NTy0yT0RMSWE2RmJFVHp3R012dndKN1NNbVEwXzZOU2d5S1puZVo4?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-30 09:57",
+     "baslik": "Euro faces mixed prospects as ECB assesses energy shock – Commerzbank",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXk4bUs0WkV4c0pMQ05fNTBBSkFvRUd6UjJOeEZTd3k0ZHVqNzBZTFBib3JoTklPdUoyWlRoeVNaM0tUamxPaWZWd2Z6b0ViRHhYM3ZLNnFBRW9WZ1R1S3VVRmN6TklMYXFUR3lJMEU1X2ladWx3YWlRTGlnVDNiRzR3OTQ4c0NfR2JfS3RHT3ZwQXNrSm5xTTZaS0NnQ1RKV19CZE9YbW1CakdrdnZiUDcyQTVFNGFpNkxXTzd5Ulc5STg0?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 09:33",
+     "baslik": "Euro: Outlook remains mixed amid ECB deliberations on energy shock – Commerzbank",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZEJIenFEekY2NnNOb0x2cXM3SERSYU9CTzkyaTBYdUdWaVdiX0xsU0cyVklPOWNZMXhyRVNLd0FWT283NGdvSjUydDhELVJONXZzY1NyYzVtUnpNUVFzUEhUalRuN2Z3cnRDQnNXY3VwZjVkbThfUXRQUXFCeF8wY3NuNlZ5RHFVV1dacUNsVnRZd1VjYUt4NDZrei1DZE5vN1FDR29kYXNlOWJyRHNlbUJyd254a09seFZZWXBxeTBfNWZP?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 08:38",
+     "baslik": "Japanese Yen: Is the BoJ signalling an inflation milestone ahead of December’s decision? – Commerzbank",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNTB6NExqekVIZWxybUs3TDVFX1hDc3llVUF6S0d3Q2VTbWxFeDhPOXZyOFJNclhEdnFSTU1vNUpvQXk0VE9KU2VRSXdVY1FqMGhiLWZqdFlySUhuM1RGZW1lN1N1cWV6dTl4eGRza2VITWM4RlZkS2w2SVBmSkdVZXZ6VF9MY1B3V050MkhxdFh4VjkxTm1yOC12X25mTDZVT2txS2ZGajR6Sk9UaUFnRHdpM044R1lhWFE0Q1lQVGE1cHVEU2FWYmVNc3hlMmNCRktCcjFTX2FIbmVMR1hXbVI4dDI?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 08:13",
+     "baslik": "Japanese Yen: BoJ flags inflation milestone as December decision approaches – Commerzbank",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeG5IbGgzSDZiRDZnZFBkSnlYVzFQdlZyWDR0MGg0c0xpWmxHSkoxOFBqRU1icWNQZVZ1UC1RRVZUSmF0VVV1WnIzX1ZleThQUWRhNGpDV3hnbjE2NmlWZHNrZEdoNkFYS29sVGdXYVR1cU1ULTBpMWNxNjIzbkF5YldwcWtyVWRTYmtRazlYZWxvME96VHNfQzFsR096dkdoenR5WlBVejcyOGJLY2lycEN6YzlVYUhnQ2g4OU5XUmJaLTNTNnEzTHB4eU8wNXZFWkhLcDZTLS1YRERsZ1BoS1pscDg?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 07:53",
+     "baslik": "Euro: Mixed outlook as ECB weighs energy shock – Commerzbank",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQThsYmNyblhDbktYNTdYLUtERHlmMnE2QjMtQVNCSG5HckpCdlZJc1loSXZlN1RsaksxZ1ZCRzE1VldCS0dGLVJETDV4dG12TXpaNW5JbU1pallWbzV6Q3RqSTV4Z2FEZ1Fack95TXVaaUIxUlRadXl4dzNKSndhTHl6a1F6cllZYzhHc1AzVVZnZURSdkNad1VobFAzZW5jQ2c?oc=5",
+     "yayinci": "FXStreet"
+    }
+   ]
+  },
+  {
+   "kurum": "ARK Invest",
+   "haber": 61,
+   "ton": 0.087,
+   "guvercin": 0,
+   "sahin": 0,
+   "gorus": {
+    "btc": {
+     "yukselis": 0,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 1,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 05:05",
+     "baslik": "Cathie Wood Loads Up On TEM, ILMN And Biotech Stocks — But Pares Stake In This Pharma Giant That Had A Blowout Q3",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3V6MWs0S3A3Qnh6OFdhMWVhUVNYbnRSeERWcEwyUzFPcllUanFVejRJZ0lxU0Z3R00weTZ4UnBxcWJYQU1hZnJVbE01anRtOHA0aFBrcndlQVlRRGNOS3FVcmFmZUh1U0tNVFpyV1NhS3ZvVUM4S2JUam9mWEh2U3VSQzRlc1NsTmYxNjlCUGE?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-30 15:45",
+     "baslik": "Cathie Wood’s Latest AMD Move Means Absolutely Nothing",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmt6MUc5VnU2S2Jvakw0STNyYUpFWkg5NlVqaC1ZZnJuVGdYbDFnbThOT3k0eExxWk5GdUd6NGlDNUFpUlpsZkFTVG5QQm5vWTZ3ZDhYNXlTWDl2SUdjbHdhS2w1U0RzTkFLUC15VV82OUJvRjVMRC11UHVIQ21LYzM1UFhIWWs5NHpOZlR4TlZlTk8tdnVNNWtid3Aydw?oc=5",
+     "yayinci": "24/7 Wall St."
+    },
+    {
+     "tarih": "2026-10-30 06:01",
+     "baslik": "Cathie Wood’s ARK Invest Loads Up On Joby Aviation Stock Ahead Of Florida Air Taxi Flight",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDlWRkoyUFF4cTRNNi0xTUVvWUhkaXJiVGd0NXNZcGJMb2tvY2RybzZzZm1HQV8xZnp2NGp4YVZBekQ5ai1ydHI3SmJhSndkLWRUbFRVVXIyWkM3UHc4WXJkUkZCV3l1d3VFdTlJSGFxX1RtOWY5WG5wN0l1QjdLTkFsQTg0TC1PdW1ETFhnN0V5NFk0MERCNA?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-29 15:25",
+     "baslik": "ARK Invest Makes Biggest Robinhood Stock Purchase in 6 Months as HOOD Falls 23%",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnpBaXU0UmRrRGxWRWxvYkMxUUx1OS1xRjRqd29FRGVDNmp5RTFMTjdUenYyTWZLRjF4NnNEOVhCUmVmVkZsb205bnVJdWF0a1ZXUllZREFJRGdSQUEtM2NzX3JZYi1HTGdDdUsyV3RwRGhlcTE5YzZidTJoVnVZWDVjUjU5c1pvODF4azMyekxHN1M1TjNtZU5EMnZTVHhsR2dpdHRmQllGSXI5RVVELUpZc0xTZw?oc=5",
+     "yayinci": "CoinCodex"
+    },
+    {
+     "tarih": "2026-10-29 12:09",
+     "baslik": "Cathie Wood Pours $9.1 Million into Robinhood as Crypto Revenue Crashing 55% Triggers HOOD Stock Sell-Off",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMHB2S2hrZEhJRmVneHIxWXVwWVFyY1ktVVdXOEZETTRJV1N0RjdhVFhlV0NleVJvbGgySkZVTDRISVViMURyaDlQNTdFUnhidFFaenRKV3h4VUF6SjJ1Tng0NXpDY1prR0Rtb3B5Ri1udVN1cTA2eGpBWlVYTmVlbG5ra1VPQ1k3NWFMYk9wM0VlWFFTb0t3SEFqb2FmMGkwbHB6bWhDb2VmZDhCNjcxdk1IMDZPcktiNERFR1F0ZG5hSFU1eE4tdThVTEhMdw?oc=5",
+     "yayinci": "TipRanks"
+    },
+    {
+     "tarih": "2026-10-29 11:25",
+     "baslik": "Cathie Wood's ARK Buys $9.1 Million of Robinhood Stock After Post-Earnings Selloff",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySDJiQ2N4OHE3bzd2MG01NWRNSG9FMEE0SXZEQlVMLWhBUDRLWDE1eXpMUmNaMkFkYllXenVTck1ZV0ItVExBTWFwLS1mMnF2S2NnZ18zX1ZPTXBhcF9HeU9zSG9ndVFKeEtmaUYwQlFsckFGNUE?oc=5",
+     "yayinci": "BigGo Finance"
+    }
+   ]
+  },
+  {
+   "kurum": "HSBC",
+   "haber": 61,
+   "ton": 0.169,
+   "guvercin": 0,
+   "sahin": 2,
+   "gorus": {
+    "altin": {
+     "yukselis": 0,
+     "dusus": 2
+    },
+    "sp500": {
+     "yukselis": 6,
+     "dusus": 0
+    }
+   },
+   "hedef_sayisi": 4,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-31 14:40",
+     "baslik": "Uber tests how tokenization can put idle cash to work with HSBC, Franklin Templeton",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.coindesk.com/business/2026/10/31/uber-tests-how-tokenization-can-put-idle-cash-to-work-with-hsbc-franklin-templeton",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-30 06:11",
+     "baslik": "HSBC upgrades Malaysia's GDP growth forecast to 5.5% for 2026",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT3RfeklBRHE3Tlh1c20zOENWUUJCRHN3NWxuaDduYmRrRzJodXNYcTdBaW9oWVpOOHVFMkFBUXhVUW5KdmJHczFyUUl2UDJZUElTeGhFYTVpYjlubERxX0VzdUV1QzkyaW9Xa3pCX0VCRGQtTzVZMXVVTUJnc2xPYWtxT2tzWXN1blRXRjdEZjNhdw?oc=5",
+     "yayinci": "Traders Union"
+    },
+    {
+     "tarih": "2026-10-29 16:01",
+     "baslik": "FedEx stock upgraded to buy by HSBC on stronger operations outlook",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ29sWTNIMmVfR2dNYVR5Z3EyanBNZDJ4UFBVSDJ0VmZxUmkwY09MUnJPbDZMVk5hM1hiNUN2SGZyWnp5dkVva3V2YkRjNi0wZTd0V2dNOGtYQ21fUkx3bTNRVTIzSzJqR0tOVDhfSVlFZUktbnM5a0VBc3lETVd3VEtwUEgwOTRPLWV2QnZHbkg3LWd3UzdRYzJ0MEh4aEpnR2xEZEV0d0EwZ2laenViNTkyeFRaOG1QeE9lVWZhRW8weTRSY0E?oc=5",
+     "yayinci": "Investing.com Canada"
+    },
+    {
+     "tarih": "2026-10-29 15:57",
+     "baslik": "FedEx stock upgraded to buy by HSBC on stronger operations outlook By Investing.com",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcV9jTFNvcjZKMkxHMHBlS2dnbFYtb3RfNzNaaUcweW5waUJwOXJLamJkN0g2SWJ6Z2dCUmZoblUtZ3d0ZHRpT1I5VGwxbVY1a1VXWmNRMmdFVV82MEt1TlBZcnRSYmg4blVCdHVXcDdRNHB4OHR6ZnVYSkhWRmFoYXI0UUlCZFVZdlFhN0pCRS1SYXhhb2dzSExyS3Y3VHV1YThtTkpJR1B6dWpSOHVENDhKVUlTOXNNQkpFdTFQeXRKN3VuUGc?oc=5",
+     "yayinci": "Investing.com India"
+    },
+    {
+     "tarih": "2026-10-29 07:01",
+     "baslik": "HSBC Holdings plc (0005.HK) stock price, news, quote and history",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xbV9RWnUwWW5mbmgzWlBfSGpOSW0wTzFrWHlEbmNoN0dIWndILUs5QWNYSy0zQUcwczFEQkpDTlotQzEwMFM2azREV09wU3RRcXJqVkVB?oc=5",
+     "yayinci": "Yahoo Finance Australia"
+    },
+    {
+     "tarih": "2026-10-28 12:00",
+     "baslik": "HSBC gets RBC target cut as Citi flags Hong Kong deposit risks",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWnNWcmx5NTFvd3NBRjdIS3pEb0NQa2ZKV1FiRHVrWFlxTGxYMXMyWndvOW9wYmFCd1ZSOUVGSGZPREhFZUFYcWtkVlN4ZnhSY3lPbF9ick1UVE81WmlIV2tlalNvMlhhamxlaVNaNE5CY1RZeG90UC10SEp3dlhWTWVRNF95T2pMa3NFb2RjVUd6QW44UGFzM1VDVGNoelpSYU1POXZ6X3lrWjlnVWc2NXRyQVY3QVVVRjZ2Qm5meURoUE9BUVh5NUc3RWc2UQ?oc=5",
+     "yayinci": "Proactive financial news"
+    }
+   ]
+  },
+  {
+   "kurum": "TD Securities",
+   "haber": 49,
+   "ton": -0.085,
+   "guvercin": 0,
+   "sahin": 6,
+   "gorus": {
+    "altin": {
+     "yukselis": 3,
+     "dusus": 0
+    },
+    "btc": {
+     "yukselis": 5,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 4,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-30 22:02",
+     "baslik": "United States: Inflation Remains Sticky as Demand Underpins Price Pressures – TD Securities",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDYxLUZoekpRMzdVVlNvOFVhbjdfblF0b2NmTzdEOHVpWVU3YWtKVmNpYmRiTmZhMDZRRHZUVlpTZ0M3SlJKUHY4Rjg1cnhNRFRQZXB1OXEyQzFuTDgxeC1PZDdPVWVuTUp6QjVnczRFMEdta2N5dEhSeldLT1lrcFBBWXlObGpmc3hYRHNPbjJtVU9CMjc4SnBKNWM3RndJTG94NVREVlRXNmw1dlpjZHZYZ3RqUkFFOF8wb2t0RnhuVW94?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 21:19",
+     "baslik": "United States: Sticky inflation underpinned by demand – TD Securities",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaWdGdlM2Ujg2LU9lR0dNdlJqYmxjMzM2WXhCTjV5RlZ6N0dWSEZkNFBRUGxldnRad3dzc25SOFJYSVFZcjJRRG90WHZvMG9oS21JU0J5Si1uN1F6MWpCQWlCRXY2bDdadmQyRl9Id1hiM2dzUWl2UWFqZHp3Tk9SNjdZWVJheFBmSDBUNll1RFVabWJUdlg1Q0JJVlZNSG5LY3lsaW1sak9BNVY0aHhFbWdwRjNzdFk0VldlZlZEcEJSdw?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 21:19",
+     "baslik": "United States: Why is demand keeping inflation sticky? – TD Securities",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnFoX2ZPcXdpNHlEb2JkOFdCRVJiVWdvTGFNS050em5TYlVPRmtsTllVZHlHTXNGQmNCN0QySlQ5Y3Bqc1c2QnRWNFU1TkpGcFUyRVZmSkE2WHJnNXEtR2xBTVV5ZmdVTEE5TWVXVHhPczlYTjFOMDdWaXhBbHlEbHlueHMyLWJSdU1tRFo2eTNHQkVpYS1RZmM1cGdxNFNhTkM1bVJneDcxaVJQM0ozOWdMZV9wQ0k0UUV2TkZ6ZUw2c2Ft?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 15:02",
+     "baslik": "Japanese Yen: Steady BoJ hikes gain support from inflation risks – TD Securities",
+     "net": -0.5,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObG1zTGdtQm01Qnl5WFRSS0xHaGlGMDU3elB2LTdUV2pHTGtsdTlEb1gzd0RzQ0ZNb0VMMjRzal9YUjZNQ2c0NWh3b2tGZGNIOGg4Z1FEQWhBYy1scklLck56bzN5eDRmZWdMRXFaSVllOXZjNDk0NVgtcFlIQTJEWTFOMFJ0VU14TUxXZVgtNEZENXRXN2tmTjd5Vld3U0dKa3VpUlNORkR4bWpqQmV3Vlh2SlAtQXJlUW5Ga2N2cEVKUW10SzRUR2dNa29GWWNDRFE?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 14:43",
+     "baslik": "Japanese Yen: Are inflation risks underpinning steady BoJ rate hikes? – TD Securities",
+     "net": -1.0,
+     "faiz": "sahin",
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQzA2YVZOSDJQWUN5c0FIZGs4Wmt5SDFCMUF6RkNzYmFJTDBRcmV6eHAwUTBNd2hLbU12bDNnZ3hjbzdfNWhFNFo0eXFiY2pvRlJkTEhVMjVCWXdTc1Nwb1d0c3pCMEVVRVpQYW1DM18zUzVNR01DSFNMRW1lUloyZ2xzSTJxMG5uSWwtRHMxcWdwSnNwWndaNUNibkNlMktYNk1EanNteVVvVXQwUkVZTVNabzZqdzR6TzJmOGRjZDBuREtCOGt1M0Vvd3Uxc1VzbUE?oc=5",
+     "yayinci": "www.tmgm.com"
+    },
+    {
+     "tarih": "2026-10-30 14:13",
+     "baslik": "Wall Street analysts urge investors to buy crypto stocks after $6.3 billion Binance hack",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.coindesk.com/markets/2026/10/30/wall-street-analysts-urge-investors-to-buy-crypto-stocks-on-weakness-after-usd6-3-billion-binance-hack",
+     "yayinci": ""
+    }
+   ]
+  },
+  {
+   "kurum": "Wells Fargo",
+   "haber": 30,
+   "ton": -0.156,
+   "guvercin": 0,
+   "sahin": 2,
+   "gorus": {
+    "sp500": {
+     "yukselis": 0,
+     "dusus": 7
+    },
+    "altin": {
+     "yukselis": 0,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 3,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-29 12:15",
+     "baslik": "Wells Fargo Sees Fewer Concerns In eBay’s 2027 Outlook, Barclays Says Shares Are In A ‘Sweet Spot’",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3lSVy1INzhHY3JXR1hLUXhLa3diNnY5ajc3b0tIVE9ERVdaVXdEM3A5UVNKcFY0aWJJNl9NbWdOQnZYb1VsZEdROV90NVNIMS11a2FVSW53VVdESjUxSFROcWR4NTJlTW1ucV91blNWWm43SEtBOUVYNWF4VVAwNWI5bHlZai1KM2V6VUU0OHlKaWxLdFpJaVowUXU?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-10-27 08:20",
+     "baslik": "Wells Fargo says positioning rotation over, time to pick stocks",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFUyMF82ajdqZVRJU3JMWG9pOW1VN2ZiVVRtMjJzTUhFRzk3OWhJS3Q2NkJ0d3BmRnR5YWNGai1UQVpfczVXaFYzOTNGNzVkaEU0WHF3Uk81SHh1QWh6NzF0MnpzMnk3SU9MMEs1SEZFZGpLTjc3M2U2TkhyeDVwejFzWWFXamZ2b3NBS2JRcEpEVWlFR3c2Smx2V0YzbW83ZEVycG5fUkZHaW11YWFIZ1NFcXBIeWtmMGtkOUVkTQ?oc=5",
+     "yayinci": "StreetInsider"
+    },
+    {
+     "tarih": "2026-10-26 16:15",
+     "baslik": "Morgan Stanley cuts target for Wells Fargo stock from USD 102 to USD 101",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTFBdDJESXlEdmZ4R2ptS1c0NGVzUkdwMmVzTkNyUHRYZWZrcW1Zc2pFblVMcG1lZFIyXy1naWNfQ2YzMEtiWk41M3hjR05KM3pNSEVCMzhrYlZySU5lVUtMNERFZlFXc25GRzB3bndUMHdqUWxDUW1jaHljRnUweEZyVm04VlFNQTJ6VmFiMTVhT1JFNFVfejVrVWxVQ3V1Q3VlZVVoV0RWYlQ2aU9BQWt0clBnS3VkbVhrdEN4OTdfWHJoaXUyOVVUeHNNbjkz?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-24 14:06",
+     "baslik": "Wells Fargo, Cisco, Marvell among latest firms objecting to OKXICE's tokenized stock plan",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.coindesk.com/business/2026/10/24/wells-fargo-cisco-marvell-among-latest-firms-objecting-to-okxice-s-tokenized-stock-plan",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-21 14:04",
+     "baslik": "Wells Fargo stock: Morgan Stanley upgrades Wells Fargo stock with USD 102 target",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR25xV19tVkRneTc0VEdvZ2VsZ3NpRzRQSUFaT3hzalhMMU9aQkpicEdhLUlIc21YZHZNX0pMdEZTOUgyQXRTNWxCcHVvVVpGSDFQeUFfdWpSWXlxSDN6c1hvcExiQ0hXX0t4RzM4aVl4ak1YSUdsb0NGSW5SRDZFNkJoYlhrMVRQRUFlckN2ak02VVB6Vk8wRjQyWUdOZXY3ME5lWkIzZ1diT2d3TmREeGZ1NEJFcTZ5Rmx2Zkh0NGtHWmZjV2Z1dE5wcXlYZlJKeVl1Y0JrSEpuQQ?oc=5",
+     "yayinci": "ad-hoc-news.de"
+    },
+    {
+     "tarih": "2026-10-20 20:35",
+     "baslik": "Wells Fargo says S&P 500 buy signal emerges as investors turn excessively bearish By Investing.com",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {
+      "sp500": "dusus"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUl9vc1lzblMzc1R0LXg2SXdIMVU0aVBteFdPQ3FucWRrUFFJNDl1QTdjSmk0SFFmM2ZDeFp6T3N3ZEIyY0hPUFlqM1JtUkExQkhLNXVLUmhfS3BJSXo5ZVNfUUZ3RXdhcjNlTjJzc09TcXRfZWpKRmVhOW5VemV3SUZ0TDMyUld3WHR1QlFQeWR2ZmxGOVNIVzRkcmxudkRFYmg2NTQ0WXpLanRMQ2FDZmRTM1pIS0F2OGFtdHU0SmlRUG1YbmtSNTNoRUk1UFc3a3dr?oc=5",
+     "yayinci": "Investing.com"
+    }
+   ]
+  },
+  {
+   "kurum": "Bridgewater",
+   "haber": 6,
+   "ton": -0.5,
+   "guvercin": 0,
+   "sahin": 0,
+   "gorus": {
+    "btc": {
+     "yukselis": 1,
+     "dusus": 0
+    },
+    "sp500": {
+     "yukselis": 0,
+     "dusus": 1
+    }
+   },
+   "hedef_sayisi": 2,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-24 08:23",
+     "baslik": "AI Stocks Have Lost Over $1 Trillion.The AI Bubble Warning Bell Is Ringing Louder. What Are the IMF, Ray Dalio and Wall Street Experts Seeing, and How Badly Could India Be Hit?",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZmxvU2ZGbmg4UWh6MEFRSk5ocXlyUFlWUkNNWkZtMU9rYTNOWXp2RG4tNzMyekVXRDdURGJHVjQxdFBRVVl1ZEFadmtTVW41Sm5yNmpmU0ZZejVVbnNaWDdVdVFCYWJacU44MU00MVk2UzdGV2dWd2lXaEpMNUl0d0FwZ0hIVEVLcU80cnU1amVYODgzejc3OEs0UThzQlRUNHVHczNxUHp0UnFYMTFVdFJ5ZExSUVhlM1RYaDVVcEREZDE1ckxuZnVRamkyVzhQbVktSjA3bnJxQVpBYkJ1b2tOQ3lzUHRaTGFLZ085b09fYzNKWmJyZ1BVMXhYajZ0OHdvckhWdEJ4Vko3dEkweGJDZjhhUTA4WGFVbm9NbUZTX2tNR0t4VER2azNMY1da?oc=5",
+     "yayinci": "Inventiva"
+    },
+    {
+     "tarih": "2026-10-13 07:00",
+     "baslik": "Ray Dalio Warns Slump in Treasuries Market Has ‘Long Way to Go’",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnltcWR3Q1MwQUFpck9OQ3lVZm5SUnZzbld3c3FRMXpsemplOURpYTdpUDBQdHJpNzltdDIyTzhtWXB4R19OOVBGVXV2RE8tLXdVU1NjZ0dVQ2g1SVRfNFhwbFpfMGM2OTVWRjFzdlhZNV9Va2N0Mk1mYjl2SzVMNXU1S1pXbWJqcHZ1cndPZ0Z0TlNYSE1FR2FaS3VzYUhSU1A0RERTdDNfd1BqdzlFb0xn?oc=5",
+     "yayinci": "Bloomberg.com"
+    },
+    {
+     "tarih": "2026-10-08 07:00",
+     "baslik": "Ray Dalio warns the stock market's cushion against rising bond yields is shrinking",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHZ2RmTEVIR040SlByRGJBSHI2bU5LYV9GSjMxYjd0b2Rla2tadmJ4c0hqT2RtR2J3bEx6WE1ZZS13UW1BVE9UcHlLMktUQmJPX3NlUnhZTEZNWnhQUHJjT0J1QW1RSm1kd19PeTk2YTFpdlHSAXhBVV95cUxPOExNdndXTlBHTWozRXlmeUY1OEFLaU53MDBsR3RyWVY1YXVvVkNWRm85V0hXa3RWeVE1LU1jZXUyUDBUcnpaMTl5Nm9aTTN2ZUlyUHNBazBNT0RzQW1oMlFJQUJQaTRYMlVNZ0NBRmtCemEtU1J6NC0?oc=5",
+     "yayinci": "CNBC"
+    },
+    {
+     "tarih": "2026-08-24 07:00",
+     "baslik": "Crypto, Bitcoin price rally: What history, Ray Dalio, Kalshi predict",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {
+      "btc": "yukselis"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHA3cldhbno4SWoxQS13aXEtQmg2Z0xKSTJmekduQkNpNzRnX19ybWpqWTU2cmttdVFWMTB6ckFCanZ5N0lCR3BaR1ozSkhiYUktdHRMeEItVFZ3Y2lwT1JSbWNTZDMwR3RqZ3oyVURXNU1iZmJDcUV5SXFqSS1QOFg0SkxfRC14cmZjTEI4ZE5TdFNuWEdOWUZCXzFFaC1JRzN6aDFuUUhoZW9Pa2F1cjN4YWxNdzZNOVE?oc=5",
+     "yayinci": "Fast Company"
+    },
+    {
+     "tarih": "2026-08-24 07:00",
+     "baslik": "Bitcoin Price Prediction: Dalio Debt Warning And $100,000",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVFRdFVoN3BsLWlTNTlINVd3OG9kVjZuZ1dHXzgtUUdudkUzZE5WZG05SWlFWkJGLU5QTDZWWlAtcERuenR6R0JUSnJuaF9JRzdWQm9LU0R6QllHMzZ6R1BRZU8ydUJaNFJzNWlRZk0weEpQZUhYd3pZYUpnYllXRl9CNjh4WFEzTFFZZjdiSTJseGpCbVVXcWlpb3VxQzJ5WFpsbFJvRW5QTFVpb3Y5Xy00MHNUakpt?oc=5",
+     "yayinci": "Forbes"
+    },
+    {
+     "tarih": "2026-08-17 07:00",
+     "baslik": "Where Will The S&P 500 Go Next? Evercore Sees 9,000, While Ray Dalio Warns Of AI Bubble Risks",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {
+      "sp500": "dusus"
+     },
+     "baglanti": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjFtUTFZVExwQkhOZ2F1RGNVUmtOSDlXaVRoZlZ3U0JfZ3VZTEVFSjlzMFpoYTVTSzNvVVcyRzg1RUJGOGFGUlJZRDdUN0V3c0V2QVY0RnZFeEJFVzN3WGktb05Db2gyQVBCSlg1SGx5SHoteGU3Ym5jbDVWejR3T09jWlBkVmtLSzAza2tPQ0dMM1NF?oc=5",
+     "yayinci": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "kurum": "OECD",
+   "haber": 6,
+   "ton": 0.0,
+   "guvercin": 0,
+   "sahin": 0,
+   "gorus": {},
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-22 07:00",
+     "baslik": "Goldman Sachs Forecasts AI Could Displace Up to 9% of U.S. Workers",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YTlRRaTZfVzM4Ti1sQjZiZzN5N29UYktwcDZvWDVIZzV3VjQ3dG93ekdrbVpsUC1jWWFsbjctQml6ZllQNzRFOGhzTkNLUG1seFJRcENSRQ?oc=5",
+     "yayinci": "OECD AI Policy Observatory"
+    },
+    {
+     "tarih": "2026-10-17 02:33",
+     "baslik": "Global oil demand to rise sharply in 2027, led by India, non-OECD Asia: OPECGlobal oil demand to rise sharply in 2027, led by India, non-OECD Asia: OPEC",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTFduczNDb2RhVkJPN0xIbEQwN0dQT3dzTVB0V0MyRGlEUlZnTU9MLXlnZW9IYmtIdTBXWUY3V3N2ZjNERmV3RmVCSG9SajF6bGI2ejVidmRYNUthdFludlRfUVNqTDNpejFFcEdNU0lMQmJURmo3cl9DN0FWQTEybUw4ZkxZMVRpY2N0UjFlcGZ1VlVJdXhtcVc1UEhTSzBnUkJoVEtyaTRGWm1IQ3o4dm5TQWJ3NHVfc3lLNXd5MjdoOG1JNHNQNkRfa0tZay14d3FkTEVhbDVUODh3QmYtZnJlNllwcS1xSU1xRjVrOTh6Sm8tRGIwVnBuNXpyN0FybzN1VEJsTDZJV1RNX0tmbHJaeGxBSU85?oc=5",
+     "yayinci": "Malaysia Sun"
+    },
+    {
+     "tarih": "2026-09-24 07:00",
+     "baslik": "OECD hikes Spain's 2026 inflation forecast to 3.7% as energy shock bites",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUhVSTFhaE1rYzFGN25BdERyaFB6a0h2VFlWVmVhWXdfTGc4LXoxVG84Nm81Tjc2QnNDbGtaSjBLZHNZSjIwdU9CSloxUnhQVlBwV1ZBQ1hRTjdRSE9QX1pPVlFHbXFFal93N3FCeURFcGVKeXRwbTB1ZGZCNVVOOGlnZzdHZw?oc=5",
+     "yayinci": "Sur in English"
+    },
+    {
+     "tarih": "2026-09-23 07:00",
+     "baslik": "OECD calls for UK to cut interest rates next year",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0JjS29jaVNra0JqN0dGdVdlc2lrVG9HeXFtbzlaZTBpNkVOdzNzTTBKVUdRRHg0WEtJc0ozbTlMMFFMSlhwdV9fODVoa2x2Y3JGVC1tdlpkTUFNd2FScHJTRzA1WlRrS2FZSHI1R3NtQTZzY0VST0tDQWhZbWJJSzBFOFlBOGJ2bUUtY2dBcGR2NmpLRGxYYTdQNFBEaHNnU1E?oc=5",
+     "yayinci": "The Telegraph"
+    },
+    {
+     "tarih": "2026-09-23 07:00",
+     "baslik": "Fed May Not Be Done Hiking, Says OECD — Projects Rates Staying Elevated Through 2027 As Inflation Persists",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNkVhdlJPUHpUYU5WRFVuVl9hanZCNkJPNG9fZEtZa25sS0l5OUhxb1NUSnB2THpTX05rdDFOd2s5cVFfTEdkRHMzaV9ReS1JdENjaElJcDFiblJLTzZpVGpkTV9oTTRCc3YtX3Y3SlJOdktpVDVBTUNJLWJUMV9UU0VGV3Z4X0lQdUd4V0MyZnNNdw?oc=5",
+     "yayinci": "Yahoo Finance"
+    },
+    {
+     "tarih": "2026-09-08 07:00",
+     "baslik": "Consumer Prices, OECD - Updated: 8 September 2026",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSUtVVkxOTUxXeHo3ellocTZJcVhOZk5fanNBSFhuNUJtTC1TbzNFeWV4bEI0V1RPRHZGNTZvS1JvT3BOa3FLU0VfcEo3VUZmV2JsNkY1YWN4MnNUbUF0M1lTaUNBbkFUUllHaG5nbXdIWG52eTg3b3M1VklsM014aTRJY0E1ODBsU0plTXdWQjlYYURIQXhoSFBGM1BCMTRoeWVsb1FFX0RjaXhYRmpscXFIUC1GcThm?oc=5",
+     "yayinci": "OECD"
+    }
+   ]
+  },
+  {
+   "kurum": "World Bank",
+   "haber": 4,
+   "ton": -0.25,
+   "guvercin": 0,
+   "sahin": 0,
+   "gorus": {},
+   "hedef_sayisi": 0,
+   "isabet": {
+    "sonuclanan": 0,
+    "ort_hata": null,
+    "yon_isabet": null
+   },
+   "son": [
+    {
+     "tarih": "2026-10-27 16:15",
+     "baslik": "World Bank's Banga: Availability of capital 'not really an issue' as AI demand drives up borrowing costs",
+     "net": 0.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.cnbc.com/2026/10/27/world-bank-president-ajay-banga.html",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-24 15:45",
+     "baslik": "World Bank Sees 3 . 8 % Growth as Poverty Traps 120 Million Pakistanis",
+     "net": 1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.lhrtimes.com/2026/10/24/world-bank-sees-3-8-growth-as-poverty-traps-120-million-pakistanis/",
+     "yayinci": "lhrtimes.com"
+    },
+    {
+     "tarih": "2026-10-13 13:09",
+     "baslik": "World Bank jobs council urges 'crisis-era' employment support measures as IMF warns of AI ‘tsunami’",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://www.cnbc.com/2026/10/12/imf-world-bank-ai-jobs-inflation-.html",
+     "yayinci": ""
+    },
+    {
+     "tarih": "2026-10-11 07:00",
+     "baslik": "World Bank in crisis aid talks with dozens of nations amid global shocks",
+     "net": -1.0,
+     "faiz": null,
+     "gorus": {},
+     "baglanti": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlJhTXE0V29LRmtUNThjNGtQcE1UWnhuejVLNnNVYjhWVzhnanpiZm5qUXo1bHcxOEhnLXhEeFhkRkxHVjdyZXBHYmVpNGx4YTdhTF8zbFBJQ2d4Wmw1YWVNRWNLeXRydXRzem1VeUIzWFdxQU5TR09qVVpYSUFqdUFKX3dZaEgtSFg5WE11RGJUVkFBY0lZZENkU0FEcXNLa0s0Z0o1ZWJ4Q0tIaUtTM2pWa3PSAbABQVVfeXFMTVR5cWZ2WmRIcXVZVmRPUFZTOENiZlBYV3kxcm1BOVdwV1hKcnA3QU02WFBTNHAwZlVaNnNqM0FXblI1YThrYlBZMFNCQjd4enl1WWt3UUE4TGVjdEpBbXBxZHVKTTk1UTV5X3pQSWhGMnBhT0lDbEloVTR0VGJXOWowWll1SlNrc2ZHOGJFQmxmaWZpOEt3c1lvLUcyN2J5RldZeFhOcEs3U2w3UDBOaXM?oc=5",
+     "yayinci": "The News International"
+    }
+   ]
+  }
+ ],
+ "hedefler": [
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-05-13",
+   "baslik": "S&P 500 2027 ortası hedefi 8.300",
+   "varlik": "sp500",
+   "hedef": 8300.0,
+   "hedef_tarih": "2027-06-30",
+   "kaynak": "https://www.newsquawk.com/headlines/morgan-stanley-raises-its-sp-500-year-end-target-to-8000-prev-7800-and-its-2027-mid-year-target-to-8300",
+   "elle": true,
+   "o_gunku_fiyat": 7444.25,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 9.5
+  },
+  {
+   "kurum": "HSBC",
+   "tarih": "2026-07-09",
+   "baslik": "Altın 2027 sonu hedefi 5.025",
+   "varlik": "altin",
+   "hedef": 5025.0,
+   "hedef_tarih": "2027-12-31",
+   "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/",
+   "elle": true,
+   "o_gunku_fiyat": 4140.8,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.88
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-07-29",
+   "baslik": "Gold Price Forecast: UBS Sees Gold Rebounding To $5,200 By Mid-2027",
+   "varlik": "altin",
+   "hedef": 5200.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 4036.3,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 33.37
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-08-04",
+   "baslik": "America's Citigroup forecasts gold price to reach $4,500 in 4Q",
+   "varlik": "altin",
+   "hedef": 4500.0,
+   "hedef_tarih": "2027-08-04",
+   "o_gunku_fiyat": 4152.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 15.42
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-08-07",
+   "baslik": "Gold to reach $5,000 in first half of 2027, UBS says",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 4399.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "JPMorgan",
+   "tarih": "2026-08-08",
+   "baslik": "Jamie Dimon's JPMorgan Sees Gold Reaching $5,000 an Ounce by Q4, a Bullish Case for Investors Seeking a Hedge",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-08-08",
+   "o_gunku_fiyat": 4399.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "JPMorgan",
+   "tarih": "2026-08-10",
+   "baslik": "JPMorgan Lifts S&P 500 Target to 8,000 in Second Upgrade in Two Months",
+   "varlik": "sp500",
+   "hedef": 8000.0,
+   "hedef_tarih": "2027-08-10",
+   "o_gunku_fiyat": 7753.11,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 5.54
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-08-14",
+   "baslik": "Citi Keeps S&P 500 Target at 8,100 as Earnings Outlook Strengthens",
+   "varlik": "sp500",
+   "hedef": 8100.0,
+   "hedef_tarih": "2027-08-14",
+   "o_gunku_fiyat": 7785.76,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 6.86
+  },
+  {
+   "kurum": "Bridgewater",
+   "tarih": "2026-08-17",
+   "baslik": "Where Will The S&P 500 Go Next? Evercore Sees 9,000, While Ray Dalio Warns Of AI Bubble Risks",
+   "varlik": "sp500",
+   "hedef": 9000.0,
+   "hedef_tarih": "2027-08-17",
+   "o_gunku_fiyat": 7745.06,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 18.73
+  },
+  {
+   "kurum": "Wells Fargo",
+   "tarih": "2026-08-18",
+   "baslik": "Wells Fargo reiterates positive outlook for precious metals, still sees gold at $4,900 in 2026",
+   "varlik": "altin",
+   "hedef": 4900.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 4420.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 25.68
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-08-18",
+   "baslik": "Gold Price Forecast: Gold Tops $4,430 as UBS Sees $5,000 Ahead",
+   "varlik": "altin",
+   "hedef": 4430.0,
+   "hedef_tarih": "2027-08-18",
+   "o_gunku_fiyat": 4420.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 13.62
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-08-19",
+   "baslik": "Gold’s rally isn’t over, says UBS — what’s behind its $5,400 target?",
+   "varlik": "altin",
+   "hedef": 5400.0,
+   "hedef_tarih": "2027-08-19",
+   "o_gunku_fiyat": 4545.3,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 38.5
+  },
+  {
+   "kurum": "Wells Fargo",
+   "tarih": "2026-08-20",
+   "baslik": "Altın 2027 sonu hedefi 5.400-5.600 (orta nokta)",
+   "varlik": "altin",
+   "hedef": 5500.0,
+   "hedef_tarih": "2027-12-31",
+   "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/",
+   "elle": true,
+   "o_gunku_fiyat": 4571.4,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 41.07
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-08-20",
+   "baslik": "Altın 2026 son çeyrek taban senaryo 4.450",
+   "varlik": "altin",
+   "hedef": 4450.0,
+   "hedef_tarih": "2026-12-31",
+   "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/",
+   "elle": true,
+   "o_gunku_fiyat": 4571.4,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 14.13
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-08-21",
+   "baslik": "Morgan Stanley Research Report Analysis: Gold Hits $4,450 Target Ahead of Schedule, Central Bank Buying Provides Underl…",
+   "varlik": "altin",
+   "hedef": 4450.0,
+   "hedef_tarih": "2027-08-21",
+   "o_gunku_fiyat": 4680.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 14.13
+  },
+  {
+   "kurum": "Standard Chartered",
+   "tarih": "2026-08-21",
+   "baslik": "Standard Chartered Says Bitcoin Will Hit $100K in 2026 — But It Has Missed 3 Straight Year-End BTC Calls",
+   "varlik": "btc",
+   "hedef": 100000.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 78335.19,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 29.19
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-08-21",
+   "baslik": "UBS Lifts S&P 500 Target to 8,100, Sees Bull Market Extending Into 2027",
+   "varlik": "sp500",
+   "hedef": 8100.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 7674.37,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 6.86
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-08-21",
+   "baslik": "S&P 500 2027 ortası hedefi 8.400 (UBS GWM)",
+   "varlik": "sp500",
+   "hedef": 8400.0,
+   "hedef_tarih": "2027-06-30",
+   "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual",
+   "elle": true,
+   "o_gunku_fiyat": 7674.37,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 10.82
+  },
+  {
+   "kurum": "Standard Chartered",
+   "tarih": "2026-08-22",
+   "baslik": "Bitcoin Price Prediction: Standard Chartered Eyes $126,000",
+   "varlik": "btc",
+   "hedef": 126000.0,
+   "hedef_tarih": "2027-08-22",
+   "o_gunku_fiyat": 77083.41,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 62.78
+  },
+  {
+   "kurum": "BlackRock",
+   "tarih": "2026-08-23",
+   "baslik": "Bitcoin Price Prediction: BlackRock ETF Wave Eyes $80,000",
+   "varlik": "btc",
+   "hedef": 80000.0,
+   "hedef_tarih": "2027-08-23",
+   "o_gunku_fiyat": 77755.27,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 3.35
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-08-23",
+   "baslik": "Gold Price Forecast: Why Morgan Stanley Sees Gold Surpassing $5,000 by 2027",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 4680.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Bridgewater",
+   "tarih": "2026-08-24",
+   "baslik": "Bitcoin Price Prediction: Dalio Debt Warning And $100,000",
+   "varlik": "btc",
+   "hedef": 100000.0,
+   "hedef_tarih": "2027-08-24",
+   "o_gunku_fiyat": 78964.48,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 29.19
+  },
+  {
+   "kurum": "JPMorgan",
+   "tarih": "2026-08-24",
+   "baslik": "Citi lifts near-term gold target to $4,800, JPMorgan flags $5k",
+   "varlik": "altin",
+   "hedef": 4800.0,
+   "hedef_tarih": "2027-08-24",
+   "o_gunku_fiyat": 4697.8,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 23.11
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-08-24",
+   "baslik": "Citi lifts near-term gold target to $4,800, JPMorgan flags $5k",
+   "varlik": "altin",
+   "hedef": 4800.0,
+   "hedef_tarih": "2027-08-24",
+   "o_gunku_fiyat": 4697.8,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 23.11
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-08-24",
+   "baslik": "Altın 6-12 ay hedefi 5.000",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-08-24",
+   "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/",
+   "elle": true,
+   "o_gunku_fiyat": 4697.8,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Bank of America",
+   "tarih": "2026-08-27",
+   "baslik": "S&P 500 Surges Past 7,700 as BofA Strategist Holds Firm on Wall Street's Lowest 7,100 Target",
+   "varlik": "sp500",
+   "hedef": 7700.0,
+   "hedef_tarih": "2027-08-27",
+   "o_gunku_fiyat": 7730.99,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 1.58
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-08-30",
+   "baslik": "Gold Crosses $4,600: What Could Push Prices Past Goldman’s $4,900 Target?",
+   "varlik": "altin",
+   "hedef": 4600.0,
+   "hedef_tarih": "2027-08-30",
+   "o_gunku_fiyat": 4529.9,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 17.98
+  },
+  {
+   "kurum": "RBC Capital Markets",
+   "tarih": "2026-09-01",
+   "baslik": "Gold Price Forecast, Prediction: RBC Leans Toward $4,929 By Year-End, $5,296 In 2027",
+   "varlik": "altin",
+   "hedef": 4929.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 4396.4,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 26.42
+  },
+  {
+   "kurum": "TD Securities",
+   "tarih": "2026-09-02",
+   "baslik": "TD Cowen Cuts Year-End Bitcoin Price Target to $97,500",
+   "varlik": "btc",
+   "hedef": 97500.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 77300.48,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 25.96
+  },
+  {
+   "kurum": "HSBC",
+   "tarih": "2026-09-08",
+   "baslik": "HSBC Lifts S&P 500 Year-End Target to 8,100 on Earnings Boom",
+   "varlik": "sp500",
+   "hedef": 8100.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 7673.52,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 6.86
+  },
+  {
+   "kurum": "Barclays",
+   "tarih": "2026-09-09",
+   "baslik": "Barclays lifts S&P 500 year-end target to 7,950 after standout tech earnings season",
+   "varlik": "sp500",
+   "hedef": 7950.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 7636.36,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 4.88
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-09",
+   "baslik": "Gold Reclaims US$4,400 as Goldman Sachs Sees US$4,900 Ahead",
+   "varlik": "altin",
+   "hedef": 4400.0,
+   "hedef_tarih": "2027-09-09",
+   "o_gunku_fiyat": 4460.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 12.85
+  },
+  {
+   "kurum": "Barclays",
+   "tarih": "2026-09-09",
+   "baslik": "S&P 500 2027 sonu hedefi 8.800",
+   "varlik": "sp500",
+   "hedef": 8800.0,
+   "hedef_tarih": "2027-12-31",
+   "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual",
+   "elle": true,
+   "o_gunku_fiyat": 7636.36,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 16.09
+  },
+  {
+   "kurum": "RBC Capital Markets",
+   "tarih": "2026-09-10",
+   "baslik": "Gold Price Rally: RBC Forecasts Gold at Just Under $5,000 in 2026!",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 4407.3,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-11",
+   "baslik": "Goldman Sachs sees gold at $4,900 by end-2026 - ارقام : اخبار ومعلومات سوق الأسهم السعودي",
+   "varlik": "altin",
+   "hedef": 4900.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 4408.9,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 25.68
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-09-13",
+   "baslik": "Gold Price Forecast, Prediction: UBS Sees $4,600 In 2026, $5,400 In 2027",
+   "varlik": "altin",
+   "hedef": 4600.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 4408.9,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 17.98
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-09-14",
+   "baslik": "The S&P 500 at 7400 or 8000? Bank of America, Goldman Sachs, and Morgan Stanley Differ on Outlook",
+   "varlik": "sp500",
+   "hedef": 7400.0,
+   "hedef_tarih": "2027-09-14",
+   "o_gunku_fiyat": 7619.98,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": -2.38
+  },
+  {
+   "kurum": "Bank of America",
+   "tarih": "2026-09-14",
+   "baslik": "The S&P 500 at 7400 or 8000? Bank of America, Goldman Sachs, and Morgan Stanley Differ on Outlook",
+   "varlik": "sp500",
+   "hedef": 7400.0,
+   "hedef_tarih": "2027-09-14",
+   "o_gunku_fiyat": 7619.98,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": -2.38
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-14",
+   "baslik": "The S&P 500 at 7400 or 8000? Bank of America, Goldman Sachs, and Morgan Stanley Differ on Outlook",
+   "varlik": "sp500",
+   "hedef": 7400.0,
+   "hedef_tarih": "2027-09-14",
+   "o_gunku_fiyat": 7619.98,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": -2.38
+  },
+  {
+   "kurum": "Bank of America",
+   "tarih": "2026-09-14",
+   "baslik": "BofA's S&P 500 Forecast Signals Minimal Gains Ahead: 7,800 Target Reflects Just 2% Upside",
+   "varlik": "sp500",
+   "hedef": 7800.0,
+   "hedef_tarih": "2027-09-14",
+   "o_gunku_fiyat": 7619.98,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 2.9
+  },
+  {
+   "kurum": "Wells Fargo",
+   "tarih": "2026-09-15",
+   "baslik": "Wells Fargo Cuts S&P 500 Target to 7,700 on Late-Cycle Valuation Fears and Tech Risks",
+   "varlik": "sp500",
+   "hedef": 7700.0,
+   "hedef_tarih": "2027-09-15",
+   "o_gunku_fiyat": 7585.73,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 1.58
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-17",
+   "baslik": "Goldman keeps $5,400 gold forecast intact despite Fed hike",
+   "varlik": "altin",
+   "hedef": 5400.0,
+   "hedef_tarih": "2027-09-17",
+   "o_gunku_fiyat": 4399.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 38.5
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-18",
+   "baslik": "Goldman Sachs pushes back on US earnings bubble fears: profit growth will slow, not collapse; S&P 500 target 8,700",
+   "varlik": "sp500",
+   "hedef": 8700.0,
+   "hedef_tarih": "2027-09-18",
+   "o_gunku_fiyat": 7650.5,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 14.77
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-18",
+   "baslik": "Altın 2027 sonu hedefi 5.400 (2026 sonu 4.650)",
+   "varlik": "altin",
+   "hedef": 5400.0,
+   "hedef_tarih": "2027-12-31",
+   "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/",
+   "elle": true,
+   "o_gunku_fiyat": 4424.9,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 38.5
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-21",
+   "baslik": "Bernstein Trims 2030 Gold Target to $5,600 as Goldman Stands Pat and Chinese Buyers Step In",
+   "varlik": "altin",
+   "hedef": 5600.0,
+   "hedef_tarih": "2030-12-31",
+   "o_gunku_fiyat": 4383.9,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 43.63
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-09-23",
+   "baslik": "ICYMI: Goldman trims end-2026 gold forecast to $4,650 but holds $5,400 target for 2027",
+   "varlik": "altin",
+   "hedef": 4650.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 4318.4,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 19.26
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-09-30",
+   "baslik": "Morgan Stanley's Gower sees $4,000 as a strong floor for gold, cites three supports",
+   "varlik": "altin",
+   "hedef": 4000.0,
+   "hedef_tarih": "2027-09-30",
+   "o_gunku_fiyat": 4186.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 2.59
+  },
+  {
+   "kurum": "HSBC",
+   "tarih": "2026-10-01",
+   "baslik": "HSBC Cuts Gold Price Targets; Bullion Faces Potential Retest of $4,000 Level in Near Term",
+   "varlik": "altin",
+   "hedef": 4000.0,
+   "hedef_tarih": "2027-10-01",
+   "o_gunku_fiyat": 4202.3,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 2.59
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-10-01",
+   "baslik": "Citi Raises 12-Month Bitcoin Price Target to $113K and ETH to $3K",
+   "varlik": "btc",
+   "hedef": 113000.0,
+   "hedef_tarih": "2027-10-01",
+   "o_gunku_fiyat": 84853.1,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 45.99
+  },
+  {
+   "kurum": "Bank of America",
+   "tarih": "2026-10-01",
+   "baslik": "Bank of America’s $5,000 gold forecast comes with a warning",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-10-01",
+   "o_gunku_fiyat": 4202.3,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-10-01",
+   "baslik": "Bitcoin Price Tests $85,000 as Citi Raises Target to $113K",
+   "varlik": "btc",
+   "hedef": 85000.0,
+   "hedef_tarih": "2027-10-01",
+   "o_gunku_fiyat": 84853.1,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 9.81
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-10-02",
+   "baslik": "Citi Targets $113K Bitcoin as Peter Brandt Eyes $600K—but Warns of October Plunge",
+   "varlik": "btc",
+   "hedef": 600000.0,
+   "hedef_tarih": "2027-10-02",
+   "o_gunku_fiyat": 84497.21,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 675.14
+  },
+  {
+   "kurum": "Standard Chartered",
+   "tarih": "2026-10-07",
+   "baslik": "Standard Chartered Bullish on Taiwan Stock Market AI Earnings Momentum; Sees Gold at $5,000",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-10-07",
+   "o_gunku_fiyat": 4140.7,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-10-08",
+   "baslik": "Morgan Stanley Forecasts Gold to Average $5,050 in 2027",
+   "varlik": "altin",
+   "hedef": 5050.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 4157.0,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 29.52
+  },
+  {
+   "kurum": "TD Securities",
+   "tarih": "2026-10-08",
+   "baslik": "TD Cowen raises Bitcoin price target to $280,000 by 2029",
+   "varlik": "btc",
+   "hedef": 280000.0,
+   "hedef_tarih": "2029-12-31",
+   "o_gunku_fiyat": 81676.34,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 261.73
+  },
+  {
+   "kurum": "TD Securities",
+   "tarih": "2026-10-09",
+   "baslik": "Strategy Faces ‘Dilution Drag’ as TD Cowen Raises Bitcoin Forecast to $109,000",
+   "varlik": "btc",
+   "hedef": 109000.0,
+   "hedef_tarih": "2027-10-09",
+   "o_gunku_fiyat": 82546.32,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 40.82
+  },
+  {
+   "kurum": "Goldman Sachs",
+   "tarih": "2026-10-19",
+   "baslik": "S&P 500 2027 sonu hedefi 8.700",
+   "varlik": "sp500",
+   "hedef": 8700.0,
+   "hedef_tarih": "2027-12-31",
+   "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual",
+   "elle": true,
+   "o_gunku_fiyat": 7690.73,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 14.77
+  },
+  {
+   "kurum": "JPMorgan",
+   "tarih": "2026-10-20",
+   "baslik": "JPMorgan: Bitcoin Base Case Targets $215K in 10 Years",
+   "varlik": "btc",
+   "hedef": 215000.0,
+   "hedef_tarih": "2036-10-20",
+   "o_gunku_fiyat": 82941.0,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 177.76
+  },
+  {
+   "kurum": "HSBC",
+   "tarih": "2026-10-20",
+   "baslik": "Gold Price Forecast: HSBC Backs Long-Term Demand As BofA Sees $5,000",
+   "varlik": "altin",
+   "hedef": 5000.0,
+   "hedef_tarih": "2027-10-20",
+   "o_gunku_fiyat": 4142.6,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 28.24
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-10-20",
+   "baslik": "Morgan Stanley's Mike Wilson Says Market Correction Nearly Over, Sees S&P 500 Hitting 8,500",
+   "varlik": "sp500",
+   "hedef": 8500.0,
+   "hedef_tarih": "2027-10-20",
+   "o_gunku_fiyat": 7712.57,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 12.14
+  },
+  {
+   "kurum": "UBS",
+   "tarih": "2026-10-22",
+   "baslik": "UBS portfolio manager: S&P 500 could hit 9,500 by June 2027 on AI, longevity, energy boom",
+   "varlik": "sp500",
+   "hedef": 9500.0,
+   "hedef_tarih": "2027-12-31",
+   "o_gunku_fiyat": 7663.43,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 25.33
+  },
+  {
+   "kurum": "ARK Invest",
+   "tarih": "2026-10-24",
+   "baslik": "Cathie Wood Cut Bitcoin Target by $300K, Warns Stablecoins Stealing Bitcoin Market Share",
+   "varlik": "btc",
+   "hedef": 300000.0,
+   "hedef_tarih": "2027-10-24",
+   "o_gunku_fiyat": 80790.84,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 287.57
+  },
+  {
+   "kurum": "Morgan Stanley",
+   "tarih": "2026-10-26",
+   "baslik": "ROADMAP: Morgan Stanley sees three catalysts ending the correction to ~7150, then S&P 500 to 8,000",
+   "varlik": "sp500",
+   "hedef": 8000.0,
+   "hedef_tarih": "2027-10-26",
+   "o_gunku_fiyat": 7676.77,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 7580.07,
+   "hedefe_uzaklik": 5.54
+  },
+  {
+   "kurum": "TD Securities",
+   "tarih": "2026-10-26",
+   "baslik": "Gold faces $4,000 test of bullish outlook – TD Securities",
+   "varlik": "altin",
+   "hedef": 4000.0,
+   "hedef_tarih": "2027-10-26",
+   "o_gunku_fiyat": 4038.4,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 3898.9,
+   "hedefe_uzaklik": 2.59
+  },
+  {
+   "kurum": "Standard Chartered",
+   "tarih": "2026-10-27",
+   "baslik": "Bitcoin $150,000 target fades as Citi, Standard Chartered and Bernstein cut forecasts",
+   "varlik": "btc",
+   "hedef": 150000.0,
+   "hedef_tarih": "2027-10-27",
+   "o_gunku_fiyat": 80805.08,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": 93.79
+  },
+  {
+   "kurum": "Citi",
+   "tarih": "2026-10-28",
+   "baslik": "Bitcoin (BTC) Price Prediction: Citi's $53K Bear Case vs. $88,940 Resistance — Where Does BTC Head Next?",
+   "varlik": "btc",
+   "hedef": 53000.0,
+   "hedef_tarih": "2027-10-28",
+   "o_gunku_fiyat": 81267.59,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": -31.53
+  },
+  {
+   "kurum": "Standard Chartered",
+   "tarih": "2026-10-29",
+   "baslik": "Standard Chartered Warns Bitcoin Faces $50K Drop Before Year-End Rally",
+   "varlik": "btc",
+   "hedef": 50000.0,
+   "hedef_tarih": "2026-12-31",
+   "o_gunku_fiyat": 77775.11,
+   "durum": "bekliyor",
+   "simdiki_fiyat": 77404.95,
+   "hedefe_uzaklik": -35.4
+  }
+ ],
+ "fed_karnesi": {
+  "durum": "veri_yok"
+ }
+}
