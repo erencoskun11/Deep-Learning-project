@@ -1,0 +1,2569 @@
+{
+ "uretim": "2026-10-24T15:29:23Z",
+ "yontem": "as-of",
+ "donemler": {
+  "2023_ekim": {
+   "ad": "2023 Eylül sonundan Ekim 2023",
+   "kayitlar": [
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-10-27",
+     "baz_fiyat": 14715.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1234,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.015,
+      "analog_ortalama": 3.06,
+      "etki": 0.56
+     },
+     "yukselis_olasiligi": 0.67,
+     "taban_olasilik": 0.626,
+     "ortanca": 1.93,
+     "aralik50": [
+      -1.28,
+      4.44
+     ],
+     "aralik90": [
+      -5.83,
+      8.18
+     ],
+     "iklim_ortanca": 1.37,
+     "iklim_aralik90": [
+      -6.39,
+      7.62
+     ],
+     "gercek": -3.63,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 5.56,
+     "pinball": 1.193,
+     "pinball_iklim": 1.073,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-12-29",
+     "baz_fiyat": 14715.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1226,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": 0.0098,
+      "analog_ortalama": 1.33,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.688,
+     "taban_olasilik": 0.688,
+     "ortanca": 3.75,
+     "aralik50": [
+      -1.71,
+      8.41
+     ],
+     "aralik90": [
+      -10.07,
+      15.53
+     ],
+     "iklim_ortanca": 3.75,
+     "iklim_aralik90": [
+      -10.07,
+      15.53
+     ],
+     "gercek": 14.34,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 10.59,
+     "pinball": 2.698,
+     "pinball_iklim": 2.698,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-03-28",
+     "baz_fiyat": 14715.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1213,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0097,
+      "analog_ortalama": 6.17,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.739,
+     "taban_olasilik": 0.739,
+     "ortanca": 7.55,
+     "aralik50": [
+      -0.79,
+      13.61
+     ],
+     "aralik90": [
+      -13.57,
+      25.24
+     ],
+     "iklim_ortanca": 7.55,
+     "iklim_aralik90": [
+      -13.57,
+      25.24
+     ],
+     "gercek": 24.05,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 16.5,
+     "pinball": 4.378,
+     "pinball_iklim": 4.378,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-09-27",
+     "baz_fiyat": 14715.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1186,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0309,
+      "analog_ortalama": 20.31,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.821,
+     "taban_olasilik": 0.821,
+     "ortanca": 13.1,
+     "aralik50": [
+      3.64,
+      25.84
+     ],
+     "aralik90": [
+      -16.5,
+      46.57
+     ],
+     "iklim_ortanca": 13.1,
+     "iklim_aralik90": [
+      -16.5,
+      46.57
+     ],
+     "gercek": 35.97,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 22.88,
+     "pinball": 5.034,
+     "pinball_iklim": 5.034,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-10-27",
+     "baz_fiyat": 1866.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 939,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0026,
+      "analog_ortalama": -1.94,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 0.46,
+     "aralik50": [
+      -1.43,
+      2.46
+     ],
+     "aralik90": [
+      -4.2,
+      5.54
+     ],
+     "iklim_ortanca": 0.46,
+     "iklim_aralik90": [
+      -4.2,
+      5.54
+     ],
+     "gercek": 7.1,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 6.63,
+     "pinball": 2.065,
+     "pinball_iklim": 2.065,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-12-29",
+     "baz_fiyat": 1866.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 931,
+     "sok": {
+      "son_30_gun": -5.42,
+      "harman": 0.5,
+      "sok_ortanca": 2.73
+     },
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0292,
+      "analog_ortalama": -0.11,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.609,
+     "taban_olasilik": 0.609,
+     "ortanca": 2.07,
+     "aralik50": [
+      -1.79,
+      6.13
+     ],
+     "aralik90": [
+      -8.04,
+      13.81
+     ],
+     "iklim_ortanca": 1.41,
+     "iklim_aralik90": [
+      -6.17,
+      11.53
+     ],
+     "gercek": 11.02,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 8.95,
+     "pinball": 2.025,
+     "pinball_iklim": 2.425,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-03-28",
+     "baz_fiyat": 1866.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 918,
+     "sok": {
+      "son_30_gun": -5.42,
+      "harman": 0.35,
+      "sok_ortanca": 5.25
+     },
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0744,
+      "analog_ortalama": -5.32,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.684,
+     "taban_olasilik": 0.684,
+     "ortanca": 3.92,
+     "aralik50": [
+      -1.54,
+      10.02
+     ],
+     "aralik90": [
+      -9.24,
+      19.84
+     ],
+     "iklim_ortanca": 3.21,
+     "iklim_aralik90": [
+      -8.17,
+      18.48
+     ],
+     "gercek": 18.83,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 14.9,
+     "pinball": 3.691,
+     "pinball_iklim": 4.197,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-09-27",
+     "baz_fiyat": 1866.1,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 891,
+     "sok": {
+      "son_30_gun": -5.42,
+      "harman": 0.2,
+      "sok_ortanca": 9.25
+     },
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0269,
+      "analog_ortalama": -1.89,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.914,
+     "taban_olasilik": 0.714,
+     "ortanca": 6.53,
+     "aralik50": [
+      -0.53,
+      15.42
+     ],
+     "aralik90": [
+      -9.5,
+      31.12
+     ],
+     "iklim_ortanca": 5.85,
+     "iklim_aralik90": [
+      -9.12,
+      30.02
+     ],
+     "gercek": 42.98,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 36.45,
+     "pinball": 12.116,
+     "pinball_iklim": 12.519,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-10-29",
+     "baz_fiyat": 26911.72,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 206,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0278,
+      "analog_ortalama": -7.72,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.566,
+     "taban_olasilik": 0.566,
+     "ortanca": 2.3,
+     "aralik50": [
+      -5.08,
+      15.02
+     ],
+     "aralik90": [
+      -16.49,
+      39.28
+     ],
+     "iklim_ortanca": 2.3,
+     "iklim_aralik90": [
+      -16.49,
+      39.28
+     ],
+     "gercek": 28.34,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 26.04,
+     "pinball": 5.519,
+     "pinball_iklim": 5.519,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2023-12-29",
+     "baz_fiyat": 26911.72,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 198,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0145,
+      "analog_ortalama": 36.76,
+      "etki": -14.56
+     },
+     "yukselis_olasiligi": 0.445,
+     "taban_olasilik": 0.614,
+     "ortanca": -5.33,
+     "aralik50": [
+      -23.32,
+      27.06
+     ],
+     "aralik90": [
+      -41.47,
+      97.89
+     ],
+     "iklim_ortanca": 9.23,
+     "iklim_aralik90": [
+      -26.91,
+      112.45
+     ],
+     "gercek": 56.44,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 61.76,
+     "pinball": 12.879,
+     "pinball_iklim": 9.759,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-03-29",
+     "baz_fiyat": 26911.72,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 185,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": 0.049,
+      "analog_ortalama": 78.77,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.645,
+     "taban_olasilik": 0.645,
+     "ortanca": 21.85,
+     "aralik50": [
+      -9.84,
+      79.88
+     ],
+     "aralik90": [
+      -34.63,
+      297.37
+     ],
+     "iklim_ortanca": 21.85,
+     "iklim_aralik90": [
+      -34.63,
+      297.37
+     ],
+     "gercek": 159.71,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 137.86,
+     "pinball": 30.273,
+     "pinball_iklim": 30.273,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2023-09-29",
+     "hedef_tarih": "2024-09-28",
+     "baz_fiyat": 26911.72,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 158,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.2051,
+      "analog_ortalama": 380.06,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.908,
+     "taban_olasilik": 0.708,
+     "ortanca": 48.62,
+     "aralik50": [
+      -7.99,
+      219.02
+     ],
+     "aralik90": [
+      -39.02,
+      744.53
+     ],
+     "iklim_ortanca": 48.62,
+     "iklim_aralik90": [
+      -39.02,
+      744.53
+     ],
+     "gercek": 144.83,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 96.21,
+     "pinball": 27.653,
+     "pinball_iklim": 27.653,
+     "iklim_aralik90_icinde": true
+    }
+   ],
+   "ozet_aylik": {
+    "n": 3,
+    "yon_dogru": 2,
+    "hep_yukselir_dogru": 2,
+    "aralik50": 0,
+    "aralik90": 2,
+    "iklim_aralik90": 2,
+    "ortanca_hata_ort": 12.74,
+    "beceri": -0.014
+   },
+   "ozet_tum": {
+    "n": 12,
+    "yon_dogru": 10,
+    "hep_yukselir_dogru": 11,
+    "aralik50": 1,
+    "aralik90": 10,
+    "iklim_aralik90": 9,
+    "ortanca_hata_ort": 37.03,
+    "beceri": -0.018
+   },
+   "ozet_varlik": {
+    "nasdaq100": {
+     "n": 4,
+     "yon_dogru": 3,
+     "hep_yukselir_dogru": 3,
+     "aralik50": 0,
+     "aralik90": 4,
+     "iklim_aralik90": 4,
+     "ortanca_hata_ort": 13.88,
+     "beceri": -0.009
+    },
+    "altin": {
+     "n": 4,
+     "yon_dogru": 4,
+     "hep_yukselir_dogru": 4,
+     "aralik50": 0,
+     "aralik90": 2,
+     "iklim_aralik90": 1,
+     "ortanca_hata_ort": 16.73,
+     "beceri": 0.062
+    },
+    "btc": {
+     "n": 4,
+     "yon_dogru": 3,
+     "hep_yukselir_dogru": 4,
+     "aralik50": 1,
+     "aralik90": 4,
+     "iklim_aralik90": 4,
+     "ortanca_hata_ort": 80.47,
+     "beceri": -0.043
+    }
+   }
+  },
+  "2024_subat_nisan": {
+   "ad": "2024 Şubat, Mart, Nisan",
+   "kayitlar": [
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-03-01",
+     "baz_fiyat": 17137.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1252,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0141,
+      "analog_ortalama": -1.84,
+      "etki": -0.97
+     },
+     "yukselis_olasiligi": 0.54,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.24,
+     "aralik50": [
+      -2.6,
+      2.47
+     ],
+     "aralik90": [
+      -6.63,
+      5.78
+     ],
+     "iklim_ortanca": 1.21,
+     "iklim_aralik90": [
+      -5.66,
+      6.75
+     ],
+     "gercek": 6.8,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 6.56,
+     "pinball": 1.985,
+     "pinball_iklim": 1.5,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-02-29",
+     "hedef_tarih": "2024-03-28",
+     "baz_fiyat": 18043.85,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1256,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0134,
+      "analog_ortalama": 3.58,
+      "etki": 0.73
+     },
+     "yukselis_olasiligi": 0.687,
+     "taban_olasilik": 0.626,
+     "ortanca": 2.0,
+     "aralik50": [
+      -0.97,
+      4.31
+     ],
+     "aralik90": [
+      -5.17,
+      7.77
+     ],
+     "iklim_ortanca": 1.27,
+     "iklim_aralik90": [
+      -5.9,
+      7.04
+     ],
+     "gercek": 1.17,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 0.83,
+     "pinball": 0.483,
+     "pinball_iklim": 0.431,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-03-28",
+     "hedef_tarih": "2024-04-26",
+     "baz_fiyat": 18254.69,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1260,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0134,
+      "analog_ortalama": -0.07,
+      "etki": -0.43
+     },
+     "yukselis_olasiligi": 0.592,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.92,
+     "aralik50": [
+      -2.25,
+      3.39
+     ],
+     "aralik90": [
+      -6.72,
+      7.08
+     ],
+     "iklim_ortanca": 1.35,
+     "iklim_aralik90": [
+      -6.29,
+      7.51
+     ],
+     "gercek": -2.94,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 3.86,
+     "pinball": 0.827,
+     "pinball_iklim": 0.919,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-05-01",
+     "baz_fiyat": 17137.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1243,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": 0.0083,
+      "analog_ortalama": -0.59,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.686,
+     "taban_olasilik": 0.686,
+     "ortanca": 3.29,
+     "aralik50": [
+      -1.52,
+      7.41
+     ],
+     "aralik90": [
+      -8.89,
+      13.75
+     ],
+     "iklim_ortanca": 3.29,
+     "iklim_aralik90": [
+      -8.89,
+      13.75
+     ],
+     "gercek": 1.06,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 2.24,
+     "pinball": 0.891,
+     "pinball_iklim": 0.891,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-07-31",
+     "baz_fiyat": 17137.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1230,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0108,
+      "analog_ortalama": 2.13,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.742,
+     "taban_olasilik": 0.742,
+     "ortanca": 6.75,
+     "aralik50": [
+      -0.63,
+      12.01
+     ],
+     "aralik90": [
+      -12.01,
+      22.32
+     ],
+     "iklim_ortanca": 6.75,
+     "iklim_aralik90": [
+      -12.01,
+      22.32
+     ],
+     "gercek": 12.98,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 6.24,
+     "pinball": 1.641,
+     "pinball_iklim": 1.641,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2025-01-30",
+     "baz_fiyat": 17137.24,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1204,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0311,
+      "analog_ortalama": 6.58,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.823,
+     "taban_olasilik": 0.823,
+     "ortanca": 11.73,
+     "aralik50": [
+      3.38,
+      22.79
+     ],
+     "aralik90": [
+      -14.57,
+      41.22
+     ],
+     "iklim_ortanca": 11.73,
+     "iklim_aralik90": [
+      -14.57,
+      41.22
+     ],
+     "gercek": 25.51,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 13.77,
+     "pinball": 3.089,
+     "pinball_iklim": 3.089,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-03-01",
+     "baz_fiyat": 2048.4,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 957,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0027,
+      "analog_ortalama": -0.07,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 0.59,
+     "aralik50": [
+      -1.83,
+      3.13
+     ],
+     "aralik90": [
+      -5.38,
+      7.06
+     ],
+     "iklim_ortanca": 0.59,
+     "iklim_aralik90": [
+      -5.38,
+      7.06
+     ],
+     "gercek": 2.31,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 1.72,
+     "pinball": 0.527,
+     "pinball_iklim": 0.527,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-02-29",
+     "hedef_tarih": "2024-03-28",
+     "baz_fiyat": 2054.7,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 961,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0027,
+      "analog_ortalama": 2.22,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 0.56,
+     "aralik50": [
+      -1.75,
+      2.99
+     ],
+     "aralik90": [
+      -5.15,
+      6.75
+     ],
+     "iklim_ortanca": 0.56,
+     "iklim_aralik90": [
+      -5.15,
+      6.75
+     ],
+     "gercek": 7.92,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 7.36,
+     "pinball": 2.153,
+     "pinball_iklim": 2.153,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-03-28",
+     "hedef_tarih": "2024-04-26",
+     "baz_fiyat": 2217.4,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 965,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0026,
+      "analog_ortalama": -0.57,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 0.5,
+     "aralik50": [
+      -1.54,
+      2.63
+     ],
+     "aralik90": [
+      -4.52,
+      5.94
+     ],
+     "iklim_ortanca": 0.5,
+     "iklim_aralik90": [
+      -4.52,
+      5.94
+     ],
+     "gercek": 5.85,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 5.36,
+     "pinball": 1.351,
+     "pinball_iklim": 1.351,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-05-01",
+     "baz_fiyat": 2048.4,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 948,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.029,
+      "analog_ortalama": -0.43,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.609,
+     "taban_olasilik": 0.609,
+     "ortanca": 1.79,
+     "aralik50": [
+      -2.35,
+      6.48
+     ],
+     "aralik90": [
+      -7.85,
+      14.57
+     ],
+     "iklim_ortanca": 1.79,
+     "iklim_aralik90": [
+      -7.85,
+      14.57
+     ],
+     "gercek": 12.82,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 11.03,
+     "pinball": 2.662,
+     "pinball_iklim": 2.662,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-07-31",
+     "baz_fiyat": 2048.4,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 935,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0741,
+      "analog_ortalama": 1.82,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.684,
+     "taban_olasilik": 0.684,
+     "ortanca": 4.04,
+     "aralik50": [
+      -1.78,
+      10.33
+     ],
+     "aralik90": [
+      -10.33,
+      23.11
+     ],
+     "iklim_ortanca": 4.04,
+     "iklim_aralik90": [
+      -10.33,
+      23.11
+     ],
+     "gercek": 18.46,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 14.42,
+     "pinball": 3.331,
+     "pinball_iklim": 3.331,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2025-01-30",
+     "baz_fiyat": 2048.4,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 909,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0263,
+      "analog_ortalama": 10.65,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.918,
+     "taban_olasilik": 0.718,
+     "ortanca": 7.6,
+     "aralik50": [
+      -1.28,
+      18.84
+     ],
+     "aralik90": [
+      -11.49,
+      38.32
+     ],
+     "iklim_ortanca": 7.6,
+     "iklim_aralik90": [
+      -11.49,
+      38.32
+     ],
+     "gercek": 37.81,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 30.22,
+     "pinball": 7.548,
+     "pinball_iklim": 7.548,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-03-01",
+     "baz_fiyat": 42582.61,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 224,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0295,
+      "analog_ortalama": -7.72,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.567,
+     "taban_olasilik": 0.567,
+     "ortanca": 2.54,
+     "aralik50": [
+      -5.57,
+      16.39
+     ],
+     "aralik90": [
+      -18.09,
+      43.09
+     ],
+     "iklim_ortanca": 2.54,
+     "iklim_aralik90": [
+      -18.09,
+      43.09
+     ],
+     "gercek": 46.63,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 44.1,
+     "pinball": 12.131,
+     "pinball_iklim": 12.131,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-02-29",
+     "hedef_tarih": "2024-03-30",
+     "baz_fiyat": 61198.38,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 228,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0293,
+      "analog_ortalama": -7.72,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.567,
+     "taban_olasilik": 0.567,
+     "ortanca": 2.61,
+     "aralik50": [
+      -5.73,
+      16.85
+     ],
+     "aralik90": [
+      -18.6,
+      44.3
+     ],
+     "iklim_ortanca": 2.61,
+     "iklim_aralik90": [
+      -18.6,
+      44.3
+     ],
+     "gercek": 13.8,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 11.2,
+     "pinball": 2.712,
+     "pinball_iklim": 2.712,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2024-03-28",
+     "hedef_tarih": "2024-04-27",
+     "baz_fiyat": 70744.95,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 232,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0291,
+      "analog_ortalama": -7.72,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.567,
+     "taban_olasilik": 0.567,
+     "ortanca": 3.16,
+     "aralik50": [
+      -6.95,
+      20.45
+     ],
+     "aralik90": [
+      -22.58,
+      53.76
+     ],
+     "iklim_ortanca": 3.16,
+     "iklim_aralik90": [
+      -22.58,
+      53.76
+     ],
+     "gercek": -10.36,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 13.52,
+     "pinball": 3.773,
+     "pinball_iklim": 3.773,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-05-01",
+     "baz_fiyat": 42582.61,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 215,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0068,
+      "analog_ortalama": 36.76,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.615,
+     "taban_olasilik": 0.615,
+     "ortanca": 10.16,
+     "aralik50": [
+      -9.53,
+      45.98
+     ],
+     "aralik90": [
+      -29.26,
+      122.44
+     ],
+     "iklim_ortanca": 10.16,
+     "iklim_aralik90": [
+      -29.26,
+      122.44
+     ],
+     "gercek": 36.8,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 26.65,
+     "pinball": 6.555,
+     "pinball_iklim": 6.555,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2024-07-31",
+     "baz_fiyat": 42582.61,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 202,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": 0.0322,
+      "analog_ortalama": 78.77,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.657,
+     "taban_olasilik": 0.657,
+     "ortanca": 24.48,
+     "aralik50": [
+      -10.28,
+      78.68
+     ],
+     "aralik90": [
+      -36.82,
+      315.05
+     ],
+     "iklim_ortanca": 24.48,
+     "iklim_aralik90": [
+      -36.82,
+      315.05
+     ],
+     "gercek": 51.75,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 27.27,
+     "pinball": 11.058,
+     "pinball_iklim": 11.058,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2024-01-31",
+     "hedef_tarih": "2025-01-30",
+     "baz_fiyat": 42582.61,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 176,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.1687,
+      "analog_ortalama": 380.06,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.922,
+     "taban_olasilik": 0.722,
+     "ortanca": 56.96,
+     "aralik50": [
+      -6.55,
+      210.61
+     ],
+     "aralik90": [
+      -40.07,
+      772.46
+     ],
+     "iklim_ortanca": 56.96,
+     "iklim_aralik90": [
+      -40.07,
+      772.46
+     ],
+     "gercek": 145.96,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 89.0,
+     "pinball": 26.98,
+     "pinball_iklim": 26.98,
+     "iklim_aralik90_icinde": true
+    }
+   ],
+   "ozet_aylik": {
+    "n": 9,
+    "yon_dogru": 7,
+    "hep_yukselir_dogru": 7,
+    "aralik50": 3,
+    "aralik90": 6,
+    "iklim_aralik90": 6,
+    "ortanca_hata_ort": 10.5,
+    "beceri": -0.017
+   },
+   "ozet_tum": {
+    "n": 18,
+    "yon_dogru": 16,
+    "hep_yukselir_dogru": 16,
+    "aralik50": 7,
+    "aralik90": 15,
+    "iklim_aralik90": 15,
+    "ortanca_hata_ort": 17.52,
+    "beceri": -0.005
+   },
+   "ozet_varlik": {
+    "nasdaq100": {
+     "n": 6,
+     "yon_dogru": 5,
+     "hep_yukselir_dogru": 5,
+     "aralik50": 2,
+     "aralik90": 5,
+     "iklim_aralik90": 5,
+     "ortanca_hata_ort": 5.58,
+     "beceri": -0.053
+    },
+    "altin": {
+     "n": 6,
+     "yon_dogru": 6,
+     "hep_yukselir_dogru": 6,
+     "aralik50": 1,
+     "aralik90": 5,
+     "iklim_aralik90": 5,
+     "ortanca_hata_ort": 11.69,
+     "beceri": 0.0
+    },
+    "btc": {
+     "n": 6,
+     "yon_dogru": 5,
+     "hep_yukselir_dogru": 5,
+     "aralik50": 4,
+     "aralik90": 5,
+     "iklim_aralik90": 5,
+     "ortanca_hata_ort": 35.29,
+     "beceri": 0.0
+    }
+   }
+  },
+  "2026_ilk_yari": {
+   "ad": "2026 ilk 6 ay",
+   "kayitlar": [
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-01-30",
+     "baz_fiyat": 25249.85,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1352,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0126,
+      "analog_ortalama": 0.79,
+      "etki": -0.24
+     },
+     "yukselis_olasiligi": 0.609,
+     "taban_olasilik": 0.626,
+     "ortanca": 1.32,
+     "aralik50": [
+      -2.34,
+      4.19
+     ],
+     "aralik90": [
+      -7.53,
+      8.46
+     ],
+     "iklim_ortanca": 1.56,
+     "iklim_aralik90": [
+      -7.29,
+      8.7
+     ],
+     "gercek": 1.2,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 0.13,
+     "pinball": 0.533,
+     "pinball_iklim": 0.55,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-01-30",
+     "hedef_tarih": "2026-02-27",
+     "baz_fiyat": 25552.39,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1356,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0126,
+      "analog_ortalama": -1.62,
+      "etki": -0.93
+     },
+     "yukselis_olasiligi": 0.555,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.48,
+     "aralik50": [
+      -2.82,
+      3.05
+     ],
+     "aralik90": [
+      -7.49,
+      6.9
+     ],
+     "iklim_ortanca": 1.41,
+     "iklim_aralik90": [
+      -6.56,
+      7.83
+     ],
+     "gercek": -2.32,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 2.8,
+     "pinball": 0.671,
+     "pinball_iklim": 0.798,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-02-27",
+     "hedef_tarih": "2026-03-27",
+     "baz_fiyat": 24960.04,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1360,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0129,
+      "analog_ortalama": -2.8,
+      "etki": -1.26
+     },
+     "yukselis_olasiligi": 0.521,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.03,
+     "aralik50": [
+      -2.99,
+      2.39
+     ],
+     "aralik90": [
+      -7.27,
+      5.9
+     ],
+     "iklim_ortanca": 1.29,
+     "iklim_aralik90": [
+      -6.01,
+      7.16
+     ],
+     "gercek": -7.32,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 7.35,
+     "pinball": 1.807,
+     "pinball_iklim": 2.437,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-03-31",
+     "hedef_tarih": "2026-04-30",
+     "baz_fiyat": 23740.19,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1365,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0136,
+      "analog_ortalama": 2.3,
+      "etki": 0.23
+     },
+     "yukselis_olasiligi": 0.641,
+     "taban_olasilik": 0.626,
+     "ortanca": 1.79,
+     "aralik50": [
+      -1.87,
+      4.65
+     ],
+     "aralik90": [
+      -7.05,
+      8.91
+     ],
+     "iklim_ortanca": 1.56,
+     "iklim_aralik90": [
+      -7.28,
+      8.68
+     ],
+     "gercek": 15.64,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 13.84,
+     "pinball": 5.259,
+     "pinball_iklim": 5.374,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-04-30",
+     "hedef_tarih": "2026-05-29",
+     "baz_fiyat": 27452.12,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1369,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0136,
+      "analog_ortalama": -1.72,
+      "etki": -1.09
+     },
+     "yukselis_olasiligi": 0.557,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.61,
+     "aralik50": [
+      -3.37,
+      3.72
+     ],
+     "aralik90": [
+      -9.01,
+      8.36
+     ],
+     "iklim_ortanca": 1.7,
+     "iklim_aralik90": [
+      -7.92,
+      9.45
+     ],
+     "gercek": 10.49,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 9.89,
+     "pinball": 3.133,
+     "pinball_iklim": 2.588,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-05-29",
+     "hedef_tarih": "2026-06-26",
+     "baz_fiyat": 30333.18,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1373,
+     "sok": null,
+     "benzer": {
+      "gecti": true,
+      "iyilesme": 0.0123,
+      "analog_ortalama": -0.97,
+      "etki": -0.85
+     },
+     "yukselis_olasiligi": 0.57,
+     "taban_olasilik": 0.626,
+     "ortanca": 0.78,
+     "aralik50": [
+      -3.04,
+      3.75
+     ],
+     "aralik90": [
+      -8.43,
+      8.2
+     ],
+     "iklim_ortanca": 1.63,
+     "iklim_aralik90": [
+      -7.58,
+      9.05
+     ],
+     "gercek": -4.01,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 4.78,
+     "pinball": 1.025,
+     "pinball_iklim": 1.207,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-04-01",
+     "baz_fiyat": 25249.85,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1343,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": 0.0057,
+      "analog_ortalama": -0.36,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.686,
+     "taban_olasilik": 0.686,
+     "ortanca": 4.24,
+     "aralik50": [
+      -1.96,
+      9.54
+     ],
+     "aralik90": [
+      -11.45,
+      17.7
+     ],
+     "iklim_ortanca": 4.24,
+     "iklim_aralik90": [
+      -11.45,
+      17.7
+     ],
+     "gercek": -4.87,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 9.11,
+     "pinball": 2.008,
+     "pinball_iklim": 2.008,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-07-01",
+     "baz_fiyat": 25249.85,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1330,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0113,
+      "analog_ortalama": 7.29,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.743,
+     "taban_olasilik": 0.743,
+     "ortanca": 8.7,
+     "aralik50": [
+      -0.77,
+      15.54
+     ],
+     "aralik90": [
+      -15.42,
+      28.72
+     ],
+     "iklim_ortanca": 8.7,
+     "iklim_aralik90": [
+      -15.42,
+      28.72
+     ],
+     "gercek": 18.06,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 9.35,
+     "pinball": 2.388,
+     "pinball_iklim": 2.388,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "nasdaq100",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-12-31",
+     "baz_fiyat": 25249.85,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1304,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0305,
+      "analog_ortalama": 9.43,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.826,
+     "taban_olasilik": 0.826,
+     "ortanca": 15.75,
+     "aralik50": [
+      4.56,
+      30.06
+     ],
+     "aralik90": [
+      -18.54,
+      52.91
+     ],
+     "iklim_ortanca": 15.75,
+     "iklim_aralik90": [
+      -18.54,
+      52.91
+     ],
+     "gercek": null
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-01-30",
+     "baz_fiyat": 4341.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1057,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0023,
+      "analog_ortalama": 1.37,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.11,
+     "aralik50": [
+      -3.45,
+      5.91
+     ],
+     "aralik90": [
+      -10.16,
+      13.33
+     ],
+     "iklim_ortanca": 1.11,
+     "iklim_aralik90": [
+      -10.16,
+      13.33
+     ],
+     "gercek": 9.31,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 8.19,
+     "pinball": 1.834,
+     "pinball_iklim": 1.834,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-01-30",
+     "hedef_tarih": "2026-02-27",
+     "baz_fiyat": 4745.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1061,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0023,
+      "analog_ortalama": 1.81,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.38,
+     "aralik50": [
+      -4.29,
+      7.35
+     ],
+     "aralik90": [
+      -12.63,
+      16.58
+     ],
+     "iklim_ortanca": 1.38,
+     "iklim_aralik90": [
+      -12.63,
+      16.58
+     ],
+     "gercek": 10.6,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 9.21,
+     "pinball": 2.071,
+     "pinball_iklim": 2.071,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-02-27",
+     "hedef_tarih": "2026-03-27",
+     "baz_fiyat": 5247.9,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1065,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0022,
+      "analog_ortalama": 0.53,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.54,
+     "aralik50": [
+      -4.78,
+      8.18
+     ],
+     "aralik90": [
+      -14.06,
+      18.45
+     ],
+     "iklim_ortanca": 1.54,
+     "iklim_aralik90": [
+      -14.06,
+      18.45
+     ],
+     "gercek": -14.39,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 15.93,
+     "pinball": 4.141,
+     "pinball_iklim": 4.141,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-03-31",
+     "hedef_tarih": "2026-04-30",
+     "baz_fiyat": 4647.6,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1070,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0022,
+      "analog_ortalama": -0.18,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.76,
+     "aralik50": [
+      -5.48,
+      9.37
+     ],
+     "aralik90": [
+      -16.11,
+      21.14
+     ],
+     "iklim_ortanca": 1.76,
+     "iklim_aralik90": [
+      -16.11,
+      21.14
+     ],
+     "gercek": -0.39,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 2.15,
+     "pinball": 1.363,
+     "pinball_iklim": 1.363,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-04-30",
+     "hedef_tarih": "2026-05-29",
+     "baz_fiyat": 4629.6,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1074,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0021,
+      "analog_ortalama": 0.69,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.72,
+     "aralik50": [
+      -5.35,
+      9.16
+     ],
+     "aralik90": [
+      -15.74,
+      20.66
+     ],
+     "iklim_ortanca": 1.72,
+     "iklim_aralik90": [
+      -15.74,
+      20.66
+     ],
+     "gercek": -0.79,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 2.51,
+     "pinball": 1.362,
+     "pinball_iklim": 1.362,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-05-29",
+     "hedef_tarih": "2026-06-26",
+     "baz_fiyat": 4593.0,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1078,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0021,
+      "analog_ortalama": 1.1,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.554,
+     "taban_olasilik": 0.554,
+     "ortanca": 1.24,
+     "aralik50": [
+      -3.86,
+      6.61
+     ],
+     "aralik90": [
+      -11.37,
+      14.92
+     ],
+     "iklim_ortanca": 1.24,
+     "iklim_aralik90": [
+      -11.37,
+      14.92
+     ],
+     "gercek": -10.81,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 12.06,
+     "pinball": 3.015,
+     "pinball_iklim": 3.015,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-04-01",
+     "baz_fiyat": 4341.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1048,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.024,
+      "analog_ortalama": 5.74,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.609,
+     "taban_olasilik": 0.609,
+     "ortanca": 3.37,
+     "aralik50": [
+      -4.44,
+      12.24
+     ],
+     "aralik90": [
+      -14.81,
+      27.5
+     ],
+     "iklim_ortanca": 3.37,
+     "iklim_aralik90": [
+      -14.81,
+      27.5
+     ],
+     "gercek": 10.87,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 7.5,
+     "pinball": 1.89,
+     "pinball_iklim": 1.89,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-07-01",
+     "baz_fiyat": 4341.1,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1035,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0651,
+      "analog_ortalama": 5.8,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.686,
+     "taban_olasilik": 0.686,
+     "ortanca": 7.71,
+     "aralik50": [
+      -3.35,
+      19.45
+     ],
+     "aralik90": [
+      -19.47,
+      43.61
+     ],
+     "iklim_ortanca": 7.71,
+     "iklim_aralik90": [
+      -19.47,
+      43.61
+     ],
+     "gercek": -5.96,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 13.67,
+     "pinball": 3.294,
+     "pinball_iklim": 3.294,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "altin",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-12-31",
+     "baz_fiyat": 4341.1,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 1009,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0225,
+      "analog_ortalama": 9.07,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.926,
+     "taban_olasilik": 0.726,
+     "ortanca": 15.23,
+     "aralik50": [
+      -1.63,
+      36.03
+     ],
+     "aralik90": [
+      -21.3,
+      72.55
+     ],
+     "iklim_ortanca": 15.23,
+     "iklim_aralik90": [
+      -21.3,
+      72.55
+     ],
+     "gercek": null
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-01-30",
+     "baz_fiyat": 87508.83,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 324,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.023,
+      "analog_ortalama": 10.13,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.567,
+     "taban_olasilik": 0.567,
+     "ortanca": 2.31,
+     "aralik50": [
+      -5.08,
+      14.94
+     ],
+     "aralik90": [
+      -16.49,
+      39.28
+     ],
+     "iklim_ortanca": 2.31,
+     "iklim_aralik90": [
+      -16.49,
+      39.28
+     ],
+     "gercek": -3.86,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 6.17,
+     "pinball": 2.137,
+     "pinball_iklim": 2.137,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-01-30",
+     "hedef_tarih": "2026-03-01",
+     "baz_fiyat": 84128.66,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 328,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0228,
+      "analog_ortalama": 7.59,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.57,
+     "taban_olasilik": 0.57,
+     "ortanca": 2.15,
+     "aralik50": [
+      -4.78,
+      13.74
+     ],
+     "aralik90": [
+      -15.25,
+      36.62
+     ],
+     "iklim_ortanca": 2.15,
+     "iklim_aralik90": [
+      -15.25,
+      36.62
+     ],
+     "gercek": -21.86,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 24.02,
+     "pinball": 8.139,
+     "pinball_iklim": 8.139,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-02-27",
+     "hedef_tarih": "2026-03-29",
+     "baz_fiyat": 65881.8,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 332,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0221,
+      "analog_ortalama": -4.46,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.566,
+     "taban_olasilik": 0.566,
+     "ortanca": 3.01,
+     "aralik50": [
+      -7.43,
+      20.2
+     ],
+     "aralik90": [
+      -22.95,
+      54.32
+     ],
+     "iklim_ortanca": 3.01,
+     "iklim_aralik90": [
+      -22.95,
+      54.32
+     ],
+     "gercek": 0.11,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 2.9,
+     "pinball": 2.563,
+     "pinball_iklim": 2.563,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-03-31",
+     "hedef_tarih": "2026-04-30",
+     "baz_fiyat": 68233.31,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 337,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0217,
+      "analog_ortalama": -4.46,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.564,
+     "taban_olasilik": 0.564,
+     "ortanca": 3.2,
+     "aralik50": [
+      -8.02,
+      21.89
+     ],
+     "aralik90": [
+      -25.15,
+      58.82
+     ],
+     "iklim_ortanca": 3.2,
+     "iklim_aralik90": [
+      -25.15,
+      58.82
+     ],
+     "gercek": 11.83,
+     "yon_dogru": true,
+     "hep_yukselir_dogru": true,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 8.63,
+     "pinball": 3.164,
+     "pinball_iklim": 3.164,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-04-30",
+     "hedef_tarih": "2026-05-30",
+     "baz_fiyat": 76304.32,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 341,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0215,
+      "analog_ortalama": -4.46,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.565,
+     "taban_olasilik": 0.565,
+     "ortanca": 2.04,
+     "aralik50": [
+      -5.01,
+      13.87
+     ],
+     "aralik90": [
+      -16.0,
+      37.42
+     ],
+     "iklim_ortanca": 2.04,
+     "iklim_aralik90": [
+      -16.0,
+      37.42
+     ],
+     "gercek": -3.34,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": true,
+     "aralik90_icinde": true,
+     "ortanca_hata": 5.38,
+     "pinball": 1.997,
+     "pinball_iklim": 1.997,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 1,
+     "tahmin_tarihi": "2026-05-29",
+     "hedef_tarih": "2026-06-28",
+     "baz_fiyat": 73372.52,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 345,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0213,
+      "analog_ortalama": -4.46,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.567,
+     "taban_olasilik": 0.567,
+     "ortanca": 1.98,
+     "aralik50": [
+      -4.81,
+      13.29
+     ],
+     "aralik90": [
+      -15.5,
+      36.29
+     ],
+     "iklim_ortanca": 1.98,
+     "iklim_aralik90": [
+      -15.5,
+      36.29
+     ],
+     "gercek": -18.86,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": false,
+     "ortanca_hata": 20.85,
+     "pinball": 6.503,
+     "pinball_iklim": 6.503,
+     "iklim_aralik90_icinde": false
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 3,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-04-01",
+     "baz_fiyat": 87508.83,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 315,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0164,
+      "analog_ortalama": 8.32,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.615,
+     "taban_olasilik": 0.615,
+     "ortanca": 9.26,
+     "aralik50": [
+      -8.69,
+      41.92
+     ],
+     "aralik90": [
+      -26.67,
+      111.62
+     ],
+     "iklim_ortanca": 9.26,
+     "iklim_aralik90": [
+      -26.67,
+      111.62
+     ],
+     "gercek": -22.2,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 31.46,
+     "pinball": 8.796,
+     "pinball_iklim": 8.796,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 6,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-07-01",
+     "baz_fiyat": 87508.83,
+     "yon_modeli": "taban",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 302,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.0205,
+      "analog_ortalama": 79.03,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.661,
+     "taban_olasilik": 0.661,
+     "ortanca": 22.76,
+     "aralik50": [
+      -9.31,
+      76.08
+     ],
+     "aralik90": [
+      -33.54,
+      286.61
+     ],
+     "iklim_ortanca": 22.76,
+     "iklim_aralik90": [
+      -33.54,
+      286.61
+     ],
+     "gercek": -31.43,
+     "yon_dogru": false,
+     "hep_yukselir_dogru": false,
+     "aralik50_icinde": false,
+     "aralik90_icinde": true,
+     "ortanca_hata": 54.19,
+     "pinball": 15.907,
+     "pinball_iklim": 15.907,
+     "iklim_aralik90_icinde": true
+    },
+    {
+     "varlik": "btc",
+     "ufuk_ay": 12,
+     "tahmin_tarihi": "2025-12-31",
+     "hedef_tarih": "2026-12-31",
+     "baz_fiyat": 87508.83,
+     "yon_modeli": "lojistik",
+     "fan_modeli": "iklim",
+     "secim_ornegi": 276,
+     "sok": null,
+     "benzer": {
+      "gecti": false,
+      "iyilesme": -0.1117,
+      "analog_ortalama": 129.88,
+      "etki": 0.0
+     },
+     "yukselis_olasiligi": 0.943,
+     "taban_olasilik": 0.743,
+     "ortanca": 65.76,
+     "aralik50": [
+      -1.13,
+      184.61
+     ],
+     "aralik90": [
+      -36.08,
+      678.06
+     ],
+     "iklim_ortanca": 65.76,
+     "iklim_aralik90": [
+      -36.08,
+      678.06
+     ],
+     "gercek": null
+    }
+   ],
+   "ozet_aylik": {
+    "n": 18,
+    "yon_dogru": 7,
+    "hep_yukselir_dogru": 7,
+    "aralik50": 8,
+    "aralik90": 12,
+    "iklim_aralik90": 12,
+    "ortanca_hata_ort": 8.71,
+    "beceri": 0.01
+   },
+   "ozet_tum": {
+    "n": 24,
+    "yon_dogru": 9,
+    "hep_yukselir_dogru": 9,
+    "aralik50": 9,
+    "aralik90": 18,
+    "iklim_aralik90": 18,
+    "ortanca_hata_ort": 11.75,
+    "beceri": 0.006
+   },
+   "ozet_varlik": {
+    "nasdaq100": {
+     "n": 8,
+     "yon_dogru": 4,
+     "hep_yukselir_dogru": 4,
+     "aralik50": 2,
+     "aralik90": 5,
+     "iklim_aralik90": 5,
+     "ortanca_hata_ort": 7.16,
+     "beceri": 0.03
+    },
+    "altin": {
+     "n": 8,
+     "yon_dogru": 3,
+     "hep_yukselir_dogru": 3,
+     "aralik50": 3,
+     "aralik90": 7,
+     "iklim_aralik90": 7,
+     "ortanca_hata_ort": 8.9,
+     "beceri": 0.0
+    },
+    "btc": {
+     "n": 8,
+     "yon_dogru": 2,
+     "hep_yukselir_dogru": 2,
+     "aralik50": 4,
+     "aralik90": 6,
+     "iklim_aralik90": 6,
+     "ortanca_hata_ort": 19.2,
+     "beceri": 0.0
+    }
+   }
+  }
+ },
+ "genel": {
+  "n": 54,
+  "yon_dogru": 35,
+  "hep_yukselir_dogru": 36,
+  "aralik50": 17,
+  "aralik90": 43,
+  "iklim_aralik90": 42,
+  "ortanca_hata_ort": 19.29,
+  "beceri": -0.007
+ }
+}
