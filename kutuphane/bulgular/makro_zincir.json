@@ -1,0 +1,1838 @@
+{
+ "uretim": "2026-10-31T21:29:47Z",
+ "suruculer": [
+  "dolar",
+  "enf",
+  "faiz_kisa",
+  "likidite",
+  "petrol",
+  "vix",
+  "y10"
+ ],
+ "zincirler": [
+  {
+   "anahtar": "petrol_enf",
+   "x": "petrol",
+   "y": "enf",
+   "aciklama": "Petrol pahalanınca enflasyon gecikmeyle yükselir mi?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": 0.174,
+      "n": 485,
+      "n_bagimsiz": 161,
+      "esik": 0.158,
+      "anlamli": true,
+      "yari1": 0.124,
+      "yari2": 0.211,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": 0.396,
+      "n": 482,
+      "n_bagimsiz": 160,
+      "esik": 0.158,
+      "anlamli": true,
+      "yari1": 0.424,
+      "yari2": 0.383,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": 0.057,
+      "n": 479,
+      "n_bagimsiz": 79,
+      "esik": 0.225,
+      "anlamli": false,
+      "yari1": -0.001,
+      "yari2": 0.108,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": 0.001,
+      "n": 473,
+      "n_bagimsiz": 39,
+      "esik": 0.32,
+      "anlamli": false,
+      "yari1": 0.234,
+      "yari2": -0.185,
+      "tutarli": false
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 3,
+     "korelasyon": 0.396,
+     "n": 482,
+     "n_bagimsiz": 160,
+     "esik": 0.158,
+     "anlamli": true,
+     "yari1": 0.424,
+     "yari2": 0.383,
+     "tutarli": true
+    },
+    "gucu": "guclu"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 54,
+     "esik": 19.9,
+     "nasdaq100_3a": {
+      "n": 54,
+      "ortalama": 4.03,
+      "pozitif": 0.741,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 53,
+      "ortalama": 7.3,
+      "pozitif": 0.736,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 52,
+      "ortalama": 10.03,
+      "pozitif": 0.712,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 54,
+      "ortalama": 2.11,
+      "pozitif": 0.648,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 53,
+      "ortalama": 4.35,
+      "pozitif": 0.736,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 52,
+      "ortalama": 4.79,
+      "pozitif": 0.692,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 37,
+      "ortalama": 1.38,
+      "pozitif": 0.514,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 36,
+      "ortalama": 4.01,
+      "pozitif": 0.528,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 35,
+      "ortalama": 10.82,
+      "pozitif": 0.771,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 17,
+      "ortalama": 17.96,
+      "pozitif": 0.588,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 16,
+      "ortalama": 49.15,
+      "pozitif": 0.562,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 15,
+      "ortalama": 150.4,
+      "pozitif": 0.467,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 54,
+     "esik": -10.16,
+     "nasdaq100_3a": {
+      "n": 54,
+      "ortalama": 4.56,
+      "pozitif": 0.704,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 54,
+      "ortalama": 9.53,
+      "pozitif": 0.778,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 53,
+      "ortalama": 23.55,
+      "pozitif": 0.906,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 54,
+      "ortalama": 2.96,
+      "pozitif": 0.722,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 54,
+      "ortalama": 5.77,
+      "pozitif": 0.722,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 53,
+      "ortalama": 13.6,
+      "pozitif": 0.83,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 34,
+      "ortalama": 4.79,
+      "pozitif": 0.588,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 34,
+      "ortalama": 8.83,
+      "pozitif": 0.765,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 33,
+      "ortalama": 15.33,
+      "pozitif": 0.848,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 20,
+      "ortalama": 15.81,
+      "pozitif": 0.55,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 20,
+      "ortalama": 59.6,
+      "pozitif": 0.7,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 19,
+      "ortalama": 115.26,
+      "pozitif": 0.789,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    }
+   },
+   "simdi": {
+    "deger": -4.16,
+    "yuzdelik": 37,
+    "ay": "2026-10"
+   }
+  },
+  {
+   "anahtar": "enf_faiz",
+   "x": "enf",
+   "y": "faiz_kisa",
+   "aciklama": "Enflasyon yükselince Fed (kısa faiz) gecikmeyle sıkılaştırır mı?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": 0.147,
+      "n": 797,
+      "n_bagimsiz": 265,
+      "esik": 0.123,
+      "anlamli": true,
+      "yari1": 0.074,
+      "yari2": 0.143,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": 0.088,
+      "n": 795,
+      "n_bagimsiz": 265,
+      "esik": 0.123,
+      "anlamli": false,
+      "yari1": 0.039,
+      "yari2": 0.087,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": 0.115,
+      "n": 792,
+      "n_bagimsiz": 132,
+      "esik": 0.174,
+      "anlamli": false,
+      "yari1": -0.178,
+      "yari2": 0.147,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": 0.05,
+      "n": 787,
+      "n_bagimsiz": 65,
+      "esik": 0.248,
+      "anlamli": false,
+      "yari1": -0.059,
+      "yari2": 0.061,
+      "tutarli": false
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 0,
+     "korelasyon": 0.147,
+     "n": 797,
+     "n_bagimsiz": 265,
+     "esik": 0.123,
+     "anlamli": true,
+     "yari1": 0.074,
+     "yari2": 0.143,
+     "tutarli": true
+    },
+    "gucu": "guclu"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 136,
+     "esik": 0.95,
+     "nasdaq100_3a": {
+      "n": 33,
+      "ortalama": 0.46,
+      "pozitif": 0.606,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 32,
+      "ortalama": 2.21,
+      "pozitif": 0.562,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 32,
+      "ortalama": 5.33,
+      "pozitif": 0.625,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 106,
+      "ortalama": 0.78,
+      "pozitif": 0.566,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 105,
+      "ortalama": 1.36,
+      "pozitif": 0.514,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 105,
+      "ortalama": 3.06,
+      "pozitif": 0.543,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 26,
+      "ortalama": 2.58,
+      "pozitif": 0.615,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 25,
+      "ortalama": 5.82,
+      "pozitif": 0.68,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 25,
+      "ortalama": 10.85,
+      "pozitif": 0.8,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 11,
+      "ortalama": 9.85,
+      "pozitif": 0.545,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 10,
+      "ortalama": 16.32,
+      "pozitif": 0.5,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 10,
+      "ortalama": 133.06,
+      "pozitif": 0.5,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 129,
+     "esik": -0.93,
+     "nasdaq100_3a": {
+      "n": 32,
+      "ortalama": 5.48,
+      "pozitif": 0.75,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 32,
+      "ortalama": 9.5,
+      "pozitif": 0.781,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 32,
+      "ortalama": 19.39,
+      "pozitif": 0.875,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 106,
+      "ortalama": 1.43,
+      "pozitif": 0.642,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 106,
+      "ortalama": 4.0,
+      "pozitif": 0.698,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 106,
+      "ortalama": 7.56,
+      "pozitif": 0.698,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 25,
+      "ortalama": 2.71,
+      "pozitif": 0.6,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 25,
+      "ortalama": 5.32,
+      "pozitif": 0.76,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 25,
+      "ortalama": 16.38,
+      "pozitif": 0.8,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 10,
+      "ortalama": 34.55,
+      "pozitif": 0.9,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 10,
+      "ortalama": 96.57,
+      "pozitif": 0.9,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 10,
+      "ortalama": 153.07,
+      "pozitif": 1.0,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    }
+   },
+   "simdi": {
+    "deger": 0.82,
+    "yuzdelik": 73,
+    "ay": "2026-09"
+   }
+  },
+  {
+   "anahtar": "faiz_likidite",
+   "x": "faiz_kisa",
+   "y": "likidite",
+   "aciklama": "Faiz artınca likidite gecikmeyle daralır mı?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": -0.134,
+      "n": 277,
+      "n_bagimsiz": 92,
+      "esik": 0.209,
+      "anlamli": false,
+      "yari1": null,
+      "yari2": -0.134,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": -0.161,
+      "n": 274,
+      "n_bagimsiz": 91,
+      "esik": 0.21,
+      "anlamli": false,
+      "yari1": null,
+      "yari2": -0.161,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": -0.208,
+      "n": 271,
+      "n_bagimsiz": 45,
+      "esik": 0.298,
+      "anlamli": false,
+      "yari1": null,
+      "yari2": -0.208,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": -0.145,
+      "n": 265,
+      "n_bagimsiz": 22,
+      "esik": 0.426,
+      "anlamli": false,
+      "yari1": null,
+      "yari2": -0.145,
+      "tutarli": false
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 6,
+     "korelasyon": -0.208,
+     "n": 271,
+     "n_bagimsiz": 45,
+     "esik": 0.298,
+     "anlamli": false,
+     "yari1": null,
+     "yari2": -0.208,
+     "tutarli": false
+    },
+    "gucu": "yok"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 78,
+     "esik": 0.5,
+     "nasdaq100_3a": {
+      "n": 34,
+      "ortalama": 2.78,
+      "pozitif": 0.647,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 34,
+      "ortalama": 6.82,
+      "pozitif": 0.735,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 34,
+      "ortalama": 12.55,
+      "pozitif": 0.853,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 78,
+      "ortalama": 0.57,
+      "pozitif": 0.538,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 78,
+      "ortalama": 2.44,
+      "pozitif": 0.654,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 78,
+      "ortalama": 6.79,
+      "pozitif": 0.718,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 20,
+      "ortalama": 2.87,
+      "pozitif": 0.55,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 20,
+      "ortalama": 5.83,
+      "pozitif": 0.7,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 20,
+      "ortalama": 15.93,
+      "pozitif": 0.95,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 10,
+      "ortalama": 0.32,
+      "pozitif": 0.4,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 10,
+      "ortalama": 46.34,
+      "pozitif": 0.5,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 10,
+      "ortalama": 53.95,
+      "pozitif": 0.8,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 73,
+     "esik": -0.42,
+     "nasdaq100_3a": {
+      "n": 43,
+      "ortalama": 4.12,
+      "pozitif": 0.651,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 43,
+      "ortalama": 8.05,
+      "pozitif": 0.628,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 42,
+      "ortalama": 17.36,
+      "pozitif": 0.762,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 73,
+      "ortalama": 3.09,
+      "pozitif": 0.644,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 73,
+      "ortalama": 5.66,
+      "pozitif": 0.671,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 72,
+      "ortalama": 11.31,
+      "pozitif": 0.806,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 22,
+      "ortalama": 6.03,
+      "pozitif": 0.636,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 22,
+      "ortalama": 8.98,
+      "pozitif": 0.818,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 21,
+      "ortalama": 18.4,
+      "pozitif": 0.857,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 9,
+      "ortalama": 10.93,
+      "pozitif": 0.556,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 9,
+      "ortalama": 48.73,
+      "pozitif": 0.667,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 8,
+      "ortalama": 156.03,
+      "pozitif": 0.75,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    }
+   },
+   "simdi": {
+    "deger": 0.39,
+    "yuzdelik": 71,
+    "ay": "2026-10"
+   }
+  },
+  {
+   "anahtar": "faiz_dolar",
+   "x": "faiz_kisa",
+   "y": "dolar",
+   "aciklama": "Faiz artınca dolar güçlenir mi?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": 0.149,
+      "n": 667,
+      "n_bagimsiz": 222,
+      "esik": 0.134,
+      "anlamli": true,
+      "yari1": 0.173,
+      "yari2": 0.136,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": -0.025,
+      "n": 664,
+      "n_bagimsiz": 221,
+      "esik": 0.135,
+      "anlamli": false,
+      "yari1": -0.018,
+      "yari2": -0.027,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": 0.077,
+      "n": 661,
+      "n_bagimsiz": 110,
+      "esik": 0.191,
+      "anlamli": false,
+      "yari1": 0.114,
+      "yari2": 0.049,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": 0.009,
+      "n": 655,
+      "n_bagimsiz": 54,
+      "esik": 0.272,
+      "anlamli": false,
+      "yari1": 0.013,
+      "yari2": -0.001,
+      "tutarli": false
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 0,
+     "korelasyon": 0.149,
+     "n": 667,
+     "n_bagimsiz": 222,
+     "esik": 0.134,
+     "anlamli": true,
+     "yari1": 0.173,
+     "yari2": 0.136,
+     "tutarli": true
+    },
+    "gucu": "guclu"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 78,
+     "esik": 0.5,
+     "nasdaq100_3a": {
+      "n": 34,
+      "ortalama": 2.78,
+      "pozitif": 0.647,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 34,
+      "ortalama": 6.82,
+      "pozitif": 0.735,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 34,
+      "ortalama": 12.55,
+      "pozitif": 0.853,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 78,
+      "ortalama": 0.57,
+      "pozitif": 0.538,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 78,
+      "ortalama": 2.44,
+      "pozitif": 0.654,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 78,
+      "ortalama": 6.79,
+      "pozitif": 0.718,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 20,
+      "ortalama": 2.87,
+      "pozitif": 0.55,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 20,
+      "ortalama": 5.83,
+      "pozitif": 0.7,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 20,
+      "ortalama": 15.93,
+      "pozitif": 0.95,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 10,
+      "ortalama": 0.32,
+      "pozitif": 0.4,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 10,
+      "ortalama": 46.34,
+      "pozitif": 0.5,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 10,
+      "ortalama": 53.95,
+      "pozitif": 0.8,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 73,
+     "esik": -0.42,
+     "nasdaq100_3a": {
+      "n": 43,
+      "ortalama": 4.12,
+      "pozitif": 0.651,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 43,
+      "ortalama": 8.05,
+      "pozitif": 0.628,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 42,
+      "ortalama": 17.36,
+      "pozitif": 0.762,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 73,
+      "ortalama": 3.09,
+      "pozitif": 0.644,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 73,
+      "ortalama": 5.66,
+      "pozitif": 0.671,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 72,
+      "ortalama": 11.31,
+      "pozitif": 0.806,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 22,
+      "ortalama": 6.03,
+      "pozitif": 0.636,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 22,
+      "ortalama": 8.98,
+      "pozitif": 0.818,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 21,
+      "ortalama": 18.4,
+      "pozitif": 0.857,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 9,
+      "ortalama": 10.93,
+      "pozitif": 0.556,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 9,
+      "ortalama": 48.73,
+      "pozitif": 0.667,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 8,
+      "ortalama": 156.03,
+      "pozitif": 0.75,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    }
+   },
+   "simdi": {
+    "deger": 0.39,
+    "yuzdelik": 71,
+    "ay": "2026-10"
+   }
+  },
+  {
+   "anahtar": "dolar_petrol",
+   "x": "dolar",
+   "y": "petrol",
+   "aciklama": "Dolar güçlenince petrol (dolarla fiyatlanan emtia) baskılanır mı?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": -0.18,
+      "n": 487,
+      "n_bagimsiz": 162,
+      "esik": 0.157,
+      "anlamli": true,
+      "yari1": -0.227,
+      "yari2": -0.166,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": -0.032,
+      "n": 484,
+      "n_bagimsiz": 161,
+      "esik": 0.158,
+      "anlamli": false,
+      "yari1": 0.083,
+      "yari2": -0.073,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": -0.098,
+      "n": 481,
+      "n_bagimsiz": 80,
+      "esik": 0.224,
+      "anlamli": false,
+      "yari1": -0.091,
+      "yari2": -0.112,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": -0.047,
+      "n": 475,
+      "n_bagimsiz": 39,
+      "esik": 0.32,
+      "anlamli": false,
+      "yari1": -0.101,
+      "yari2": -0.03,
+      "tutarli": true
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 0,
+     "korelasyon": -0.18,
+     "n": 487,
+     "n_bagimsiz": 162,
+     "esik": 0.157,
+     "anlamli": true,
+     "yari1": -0.227,
+     "yari2": -0.166,
+     "tutarli": true
+    },
+    "gucu": "guclu"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 71,
+     "esik": 4.09,
+     "nasdaq100_3a": {
+      "n": 51,
+      "ortalama": 0.75,
+      "pozitif": 0.549,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 51,
+      "ortalama": 4.32,
+      "pozitif": 0.667,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 51,
+      "ortalama": 13.49,
+      "pozitif": 0.784,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 71,
+      "ortalama": 1.3,
+      "pozitif": 0.563,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 71,
+      "ortalama": 3.2,
+      "pozitif": 0.648,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 71,
+      "ortalama": 9.02,
+      "pozitif": 0.704,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 31,
+      "ortalama": 4.38,
+      "pozitif": 0.677,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 31,
+      "ortalama": 6.53,
+      "pozitif": 0.645,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 31,
+      "ortalama": 16.76,
+      "pozitif": 0.742,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 16,
+      "ortalama": -5.09,
+      "pozitif": 0.375,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 16,
+      "ortalama": 18.16,
+      "pozitif": 0.5,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 16,
+      "ortalama": 140.12,
+      "pozitif": 0.688,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 67,
+     "esik": -4.54,
+     "nasdaq100_3a": {
+      "n": 52,
+      "ortalama": 7.1,
+      "pozitif": 0.769,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 52,
+      "ortalama": 10.13,
+      "pozitif": 0.769,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 52,
+      "ortalama": 20.92,
+      "pozitif": 0.846,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 67,
+      "ortalama": 3.56,
+      "pozitif": 0.716,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 67,
+      "ortalama": 5.51,
+      "pozitif": 0.746,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 67,
+      "ortalama": 9.55,
+      "pozitif": 0.791,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 29,
+      "ortalama": 3.67,
+      "pozitif": 0.621,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 29,
+      "ortalama": 8.25,
+      "pozitif": 0.759,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 29,
+      "ortalama": 12.18,
+      "pozitif": 0.828,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     }
+    }
+   },
+   "simdi": {
+    "deger": 3.87,
+    "yuzdelik": 74,
+    "ay": "2026-10"
+   }
+  },
+  {
+   "anahtar": "faiz_vix",
+   "x": "faiz_kisa",
+   "y": "vix",
+   "aciklama": "Sıkılaşma dönemlerinde korku endeksi yükselir mi?",
+   "durum": "ok",
+   "iliski": {
+    "gecikmeler": [
+     {
+      "gecikme_ay": 0,
+      "korelasyon": -0.058,
+      "n": 439,
+      "n_bagimsiz": 146,
+      "esik": 0.166,
+      "anlamli": false,
+      "yari1": -0.184,
+      "yari2": -0.063,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 3,
+      "korelasyon": 0.042,
+      "n": 436,
+      "n_bagimsiz": 145,
+      "esik": 0.166,
+      "anlamli": false,
+      "yari1": 0.327,
+      "yari2": 0.018,
+      "tutarli": true
+     },
+     {
+      "gecikme_ay": 6,
+      "korelasyon": 0.002,
+      "n": 433,
+      "n_bagimsiz": 72,
+      "esik": 0.236,
+      "anlamli": false,
+      "yari1": 0.361,
+      "yari2": -0.039,
+      "tutarli": false
+     },
+     {
+      "gecikme_ay": 12,
+      "korelasyon": 0.053,
+      "n": 427,
+      "n_bagimsiz": 35,
+      "esik": 0.338,
+      "anlamli": false,
+      "yari1": 0.019,
+      "yari2": 0.061,
+      "tutarli": true
+     }
+    ],
+    "en_iyi": {
+     "gecikme_ay": 0,
+     "korelasyon": -0.058,
+     "n": 439,
+     "n_bagimsiz": 146,
+     "esik": 0.166,
+     "anlamli": false,
+     "yari1": -0.184,
+     "yari2": -0.063,
+     "tutarli": true
+    },
+    "gucu": "zayif"
+   },
+   "varlik_etkisi": {
+    "yukari": {
+     "olay": 78,
+     "esik": 0.5,
+     "nasdaq100_3a": {
+      "n": 34,
+      "ortalama": 2.78,
+      "pozitif": 0.647,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 34,
+      "ortalama": 6.82,
+      "pozitif": 0.735,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 34,
+      "ortalama": 12.55,
+      "pozitif": 0.853,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 78,
+      "ortalama": 0.57,
+      "pozitif": 0.538,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 78,
+      "ortalama": 2.44,
+      "pozitif": 0.654,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 78,
+      "ortalama": 6.79,
+      "pozitif": 0.718,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 20,
+      "ortalama": 2.87,
+      "pozitif": 0.55,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 20,
+      "ortalama": 5.83,
+      "pozitif": 0.7,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 20,
+      "ortalama": 15.93,
+      "pozitif": 0.95,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 10,
+      "ortalama": 0.32,
+      "pozitif": 0.4,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 10,
+      "ortalama": 46.34,
+      "pozitif": 0.5,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 10,
+      "ortalama": 53.95,
+      "pozitif": 0.8,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    },
+    "asagi": {
+     "olay": 73,
+     "esik": -0.42,
+     "nasdaq100_3a": {
+      "n": 43,
+      "ortalama": 4.12,
+      "pozitif": 0.651,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 43,
+      "ortalama": 8.05,
+      "pozitif": 0.628,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 42,
+      "ortalama": 17.36,
+      "pozitif": 0.762,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 73,
+      "ortalama": 3.09,
+      "pozitif": 0.644,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 73,
+      "ortalama": 5.66,
+      "pozitif": 0.671,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 72,
+      "ortalama": 11.31,
+      "pozitif": 0.806,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 22,
+      "ortalama": 6.03,
+      "pozitif": 0.636,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 22,
+      "ortalama": 8.98,
+      "pozitif": 0.818,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 21,
+      "ortalama": 18.4,
+      "pozitif": 0.857,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     },
+     "btc_3a": {
+      "n": 9,
+      "ortalama": 10.93,
+      "pozitif": 0.556,
+      "normal": 19.99,
+      "normal_pozitif": 0.594
+     },
+     "btc_6a": {
+      "n": 9,
+      "ortalama": 48.73,
+      "pozitif": 0.667,
+      "normal": 49.35,
+      "normal_pozitif": 0.65
+     },
+     "btc_12a": {
+      "n": 8,
+      "ortalama": 156.03,
+      "pozitif": 0.75,
+      "normal": 136.1,
+      "normal_pozitif": 0.709
+     }
+    }
+   },
+   "simdi": {
+    "deger": 0.39,
+    "yuzdelik": 71,
+    "ay": "2026-10"
+   }
+  }
+ ],
+ "bilesikler": {
+  "zincir_enf_baski": {
+   "aciklama": "petrol 6 aylık değişim + enflasyon ivmesi",
+   "simdi": -0.11,
+   "olaylar": {
+    "yukari": {
+     "olay": 9,
+     "esik": 1.0,
+     "nasdaq100_3a": {
+      "n": 9,
+      "ortalama": 4.58,
+      "pozitif": 0.667,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 9,
+      "ortalama": 12.78,
+      "pozitif": 0.556,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 8,
+      "ortalama": 16.77,
+      "pozitif": 0.5,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 9,
+      "ortalama": -1.25,
+      "pozitif": 0.556,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 9,
+      "ortalama": 0.88,
+      "pozitif": 0.667,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 8,
+      "ortalama": 3.84,
+      "pozitif": 0.5,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     }
+    },
+    "asagi": {
+     "olay": 6,
+     "esik": -1.0
+    }
+   }
+  },
+  "zincir_sikilasma": {
+   "aciklama": "kısa faiz + 10Y faiz 6 aylık değişim",
+   "simdi": 0.5,
+   "olaylar": {
+    "yukari": {
+     "olay": 37,
+     "esik": 1.0,
+     "nasdaq100_3a": {
+      "n": 9,
+      "ortalama": 0.94,
+      "pozitif": 0.556,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 9,
+      "ortalama": 6.69,
+      "pozitif": 0.667,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 9,
+      "ortalama": 26.67,
+      "pozitif": 0.889,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 37,
+      "ortalama": -0.53,
+      "pozitif": 0.541,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 37,
+      "ortalama": 0.63,
+      "pozitif": 0.541,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 37,
+      "ortalama": 4.97,
+      "pozitif": 0.649,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     }
+    },
+    "asagi": {
+     "olay": 34,
+     "esik": -1.0,
+     "nasdaq100_3a": {
+      "n": 13,
+      "ortalama": 1.09,
+      "pozitif": 0.615,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 13,
+      "ortalama": 0.95,
+      "pozitif": 0.462,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 13,
+      "ortalama": 15.14,
+      "pozitif": 0.692,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 34,
+      "ortalama": 2.37,
+      "pozitif": 0.588,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 34,
+      "ortalama": 5.15,
+      "pozitif": 0.706,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 34,
+      "ortalama": 13.54,
+      "pozitif": 0.824,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 8,
+      "ortalama": 7.08,
+      "pozitif": 0.875,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 8,
+      "ortalama": 7.03,
+      "pozitif": 0.75,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 8,
+      "ortalama": 10.21,
+      "pozitif": 0.875,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     }
+    }
+   }
+  },
+  "zincir_stres": {
+   "aciklama": "VIX seviyesi + dolar 3 aylık değişim",
+   "simdi": 0.24,
+   "olaylar": {
+    "yukari": {
+     "olay": 21,
+     "esik": 1.0,
+     "nasdaq100_3a": {
+      "n": 21,
+      "ortalama": 5.3,
+      "pozitif": 0.619,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 21,
+      "ortalama": 14.22,
+      "pozitif": 0.714,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 21,
+      "ortalama": 28.1,
+      "pozitif": 0.762,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 21,
+      "ortalama": 4.31,
+      "pozitif": 0.714,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 21,
+      "ortalama": 8.58,
+      "pozitif": 0.667,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 21,
+      "ortalama": 14.09,
+      "pozitif": 0.762,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 13,
+      "ortalama": 5.06,
+      "pozitif": 0.615,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 13,
+      "ortalama": 7.52,
+      "pozitif": 0.692,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 13,
+      "ortalama": 14.0,
+      "pozitif": 0.846,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     }
+    },
+    "asagi": {
+     "olay": 9,
+     "esik": -1.0,
+     "nasdaq100_3a": {
+      "n": 9,
+      "ortalama": 4.01,
+      "pozitif": 0.667,
+      "normal": 4.14,
+      "normal_pozitif": 0.698
+     },
+     "nasdaq100_6a": {
+      "n": 9,
+      "ortalama": 9.6,
+      "pozitif": 0.778,
+      "normal": 8.41,
+      "normal_pozitif": 0.743
+     },
+     "nasdaq100_12a": {
+      "n": 9,
+      "ortalama": 18.83,
+      "pozitif": 1.0,
+      "normal": 17.53,
+      "normal_pozitif": 0.827
+     },
+     "sp500_3a": {
+      "n": 9,
+      "ortalama": 2.24,
+      "pozitif": 0.667,
+      "normal": 2.02,
+      "normal_pozitif": 0.638
+     },
+     "sp500_6a": {
+      "n": 9,
+      "ortalama": 6.14,
+      "pozitif": 0.778,
+      "normal": 4.0,
+      "normal_pozitif": 0.669
+     },
+     "sp500_12a": {
+      "n": 9,
+      "ortalama": 11.73,
+      "pozitif": 0.889,
+      "normal": 8.19,
+      "normal_pozitif": 0.694
+     },
+     "altin_3a": {
+      "n": 8,
+      "ortalama": 3.95,
+      "pozitif": 0.625,
+      "normal": 2.96,
+      "normal_pozitif": 0.622
+     },
+     "altin_6a": {
+      "n": 8,
+      "ortalama": 3.59,
+      "pozitif": 0.625,
+      "normal": 6.1,
+      "normal_pozitif": 0.699
+     },
+     "altin_12a": {
+      "n": 8,
+      "ortalama": 7.66,
+      "pozitif": 0.75,
+      "normal": 13.08,
+      "normal_pozitif": 0.756
+     }
+    }
+   }
+  }
+ },
+ "matris": [
+  {
+   "x": "petrol",
+   "y": "enf",
+   "gecikme_ay": 3,
+   "korelasyon": 0.396,
+   "n": 482,
+   "n_bagimsiz": 160,
+   "esik": 0.158,
+   "anlamli": true,
+   "yari1": 0.424,
+   "yari2": 0.383,
+   "tutarli": true
+  },
+  {
+   "x": "y10",
+   "y": "enf",
+   "gecikme_ay": 3,
+   "korelasyon": 0.23,
+   "n": 770,
+   "n_bagimsiz": 256,
+   "esik": 0.125,
+   "anlamli": true,
+   "yari1": 0.31,
+   "yari2": 0.131,
+   "tutarli": true
+  }
+ ]
+}
