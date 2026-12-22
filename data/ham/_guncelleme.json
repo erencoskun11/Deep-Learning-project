@@ -1,0 +1,511 @@
+{
+ "zaman": "2026-10-31T20:59:36+00:00",
+ "basarili": 32,
+ "toplam": 56,
+ "sonuclar": [
+  {
+   "kaynak": "yahoo",
+   "ad": "btc",
+   "durum": "ok",
+   "satir": 4428,
+   "ilk": "2014-09-17",
+   "son": "2026-10-31",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "nasdaq100",
+   "durum": "ok",
+   "satir": 10351,
+   "ilk": "1985-10-01",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "altin_vadeli",
+   "durum": "ok",
+   "satir": 6568,
+   "ilk": "2000-08-30",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "sp500_gunluk",
+   "durum": "ok",
+   "satir": 24826,
+   "ilk": "1927-12-30",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "vix",
+   "durum": "ok",
+   "satir": 9278,
+   "ilk": "1990-01-02",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "petrol_vadeli",
+   "durum": "ok",
+   "satir": 6576,
+   "ilk": "2000-08-23",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "dolar_endeksi",
+   "durum": "ok",
+   "satir": 14176,
+   "ilk": "1971-01-04",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "faiz_10y",
+   "durum": "ok",
+   "satir": 16196,
+   "ilk": "1962-01-02",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "faiz_5y",
+   "durum": "ok",
+   "satir": 16196,
+   "ilk": "1962-01-02",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "faiz_3ay",
+   "durum": "ok",
+   "satir": 16693,
+   "ilk": "1960-01-04",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "fed_vadeli",
+   "durum": "ok",
+   "satir": 6553,
+   "ilk": "2000-09-01",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "eurusd",
+   "durum": "ok",
+   "satir": 5946,
+   "ilk": "2003-12-01",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "vxn",
+   "durum": "ok",
+   "satir": 6475,
+   "ilk": "2001-02-01",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "gvz",
+   "durum": "ok",
+   "satir": 4633,
+   "ilk": "2008-06-03",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "hyg",
+   "durum": "ok",
+   "satir": 4922,
+   "ilk": "2007-04-11",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "yahoo",
+   "ad": "lqd",
+   "durum": "ok",
+   "satir": 6104,
+   "ilk": "2002-07-30",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "fred",
+   "ad": "fed_faizi",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "The read operation timed out"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "cpi",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "The read operation timed out"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "faiz_10y_gunluk",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "reel_faiz_10y",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "faiz_2y",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "faiz_1y",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "getiri_egrisi",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "m2",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "fed_bilanco",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "tga",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "ters_repo",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "issizlik",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "kredi_spread",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "enflasyon_beklentisi_michigan",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "enflasyon_beklentisi_piyasa",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "vix_gunluk",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "petrol_gunluk",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "dolar_endeksi",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "nasdaq100",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "btc",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "sp500",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "fed_projeksiyon_medyan",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "fred",
+   "ad": "fed_projeksiyon_uzun",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "atlandi: FRED yanit vermiyor"
+  },
+  {
+   "kaynak": "github",
+   "ad": "altin.csv",
+   "durum": "ok",
+   "satir": 2325,
+   "ilk": "1833-01",
+   "son": "2026-09",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "sp500.csv",
+   "durum": "ok",
+   "satir": 1869,
+   "ilk": "1871-01-01",
+   "son": "2026-09-01",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "vix.csv",
+   "durum": "ok",
+   "satir": 9278,
+   "ilk": "1990-01-02",
+   "son": "2026-09-22",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "wti.csv",
+   "durum": "ok",
+   "satir": 489,
+   "ilk": "1986-01-15",
+   "son": "2026-09-15",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "cpi.csv",
+   "durum": "ok",
+   "satir": 1363,
+   "ilk": "1913-01-01",
+   "son": "2026-08-01",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "y10.csv",
+   "durum": "ok",
+   "satir": 881,
+   "ilk": "1953-04-01",
+   "son": "2026-08-01",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "kur.csv",
+   "durum": "ok",
+   "satir": 17306,
+   "ilk": "1971-01-01",
+   "son": "2026-09-01",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "wti_gunluk.csv",
+   "durum": "ok",
+   "satir": 9532,
+   "ilk": "1986-01-02",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "github",
+   "ad": "brent_gunluk.csv",
+   "durum": "ok",
+   "satir": 9117,
+   "ilk": "1987-05-20",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "nyfed",
+   "ad": "nyfed_soma",
+   "durum": "ok",
+   "satir": 1217,
+   "ilk": "2003-07-09",
+   "son": "2026-10-28",
+   "hata": null
+  },
+  {
+   "kaynak": "nyfed",
+   "ad": "nyfed_ters_repo",
+   "durum": "ok",
+   "satir": 3282,
+   "ilk": "2013-04-02",
+   "son": "2026-10-30",
+   "hata": null
+  },
+  {
+   "kaynak": "hazine",
+   "ad": "hazine_tga",
+   "durum": "ok",
+   "satir": 5158,
+   "ilk": "2005-10-03",
+   "son": "2026-10-29",
+   "hata": null
+  },
+  {
+   "kaynak": "ecb",
+   "ad": "ecb_m2",
+   "durum": "ok",
+   "satir": 561,
+   "ilk": "1980-01-01",
+   "son": "2026-09-01",
+   "hata": null
+  },
+  {
+   "kaynak": "ecb",
+   "ad": "ecb_bilanco",
+   "durum": "ok",
+   "satir": 1452,
+   "ilk": "1999-01-01",
+   "son": "2026-10-23",
+   "hata": null
+  },
+  {
+   "kaynak": "defillama",
+   "ad": "defillama_stablecoin",
+   "durum": "ok",
+   "satir": 3259,
+   "ilk": "2017-11-29",
+   "son": "2026-10-31",
+   "hata": null
+  },
+  {
+   "kaynak": "zimni",
+   "ad": "deribit_dvol",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+  },
+  {
+   "kaynak": "olay",
+   "ad": "olaylar.csv",
+   "durum": "ok",
+   "satir": 10,
+   "ilk": null,
+   "son": null,
+   "hata": null
+  }
+ ]
+}
