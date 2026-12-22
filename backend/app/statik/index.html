@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="ana.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head><body><main>
+<h1 data-i18n="ana.baslik"></h1><p class="alt" data-i18n="ana.alt"></p>
+<div class="durum"><span class="nokta" id="nokta"></span><span id="durum" data-i18n="ana.api_kontrol"></span></div>
+<div id="hata"></div>
+<div class="panel" style="margin-bottom:20px">
+ <div class="sat" style="justify-content:space-between"><h2 style="margin:0" id="t_baslik"></h2><div class="sekmeler" id="t_ufuk"></div></div>
+ <p class="not" id="t_faiz" style="margin:6px 0 0"></p>
+ <div class="ozet-kartlar" id="t_kartlar" style="margin:12px 0 0"></div>
+ <p class="not" style="margin:8px 0 0"><a href="/sayfa/tahmin" data-i18n="ana.t_ayrinti"></a> · <span data-i18n="tah.uyari2"></span></p>
+</div>
+<h2 data-i18n="ana.piyasa"></h2>
+<div class="ozet-kartlar" id="kartlar"></div>
+<div class="panel" style="margin-bottom:20px">
+ <div class="sat" style="justify-content:space-between"><div><b data-i18n="ana.guncelle_baslik"></b><div class="not" data-i18n="ana.guncelle_a"></div></div><button id="guncelle" class="birincil" data-i18n="ana.guncelle"></button></div>
+ <div id="adimlar" class="not"></div><div id="indirme" class="not"></div>
+</div>
+<h2 data-i18n="ana.hizmetler"></h2>
+<div class="izgara">
+<a class="kart" href="/sayfa/piyasa"><b data-i18n="nav.piyasa"></b><span data-i18n="ana.k_piyasa"></span></a>
+<a class="kart" href="/sayfa/karsilastir"><b data-i18n="nav.karsilastir"></b><span data-i18n="ana.k_karsilastir"></span></a>
+<a class="kart" href="/sayfa/tahmin"><b data-i18n="ana.k7"></b><span data-i18n="ana.k7a"></span></a>
+<a class="kart" href="/sayfa/senaryo"><b data-i18n="ana.k2"></b><span data-i18n="ana.k2a"></span></a>
+<a class="kart" href="/sayfa/donem"><b data-i18n="ana.k3"></b><span data-i18n="ana.k3a"></span></a>
+<a class="kart" href="/sayfa/kosullu"><b data-i18n="ana.k4"></b><span data-i18n="ana.k4a"></span></a>
+<a class="kart" href="/sayfa/gostergeler"><b data-i18n="ana.k1"></b><span data-i18n="ana.k1a"></span></a>
+<a class="kart" href="/sayfa/haber"><b data-i18n="ana.k9"></b><span data-i18n="ana.k9a"></span></a>
+<a class="kart pasif" href="#"><b data-i18n="ana.k6"></b><span data-i18n="ana.k6a"></span></a>
+<a class="kart pasif" href="#"><b data-i18n="ana.k8"></b><span data-i18n="ana.k8a"></span></a>
+</div>
+<h2 data-i18n="ana.araclar"></h2>
+<div class="izgara">
+<a class="kart" href="/docs"><b data-i18n="ana.docs"></b><span data-i18n="ana.docsa"></span></a>
+<a class="kart" href="http://localhost:5000" target="_blank"><b>MLflow</b><span data-i18n="ana.mlflow"></span></a>
+<a class="kart" href="http://localhost:4200" target="_blank"><b>Prefect</b><span data-i18n="ana.prefect"></span></a>
+<a class="kart" href="http://localhost:3000" target="_blank"><b>Grafana</b><span data-i18n="ana.grafana"></span></a>
+</div>
+<script>
+let TU=oku('ana_ufuk','1'),TO=null;
+async function tahminKartlari(){
+ try{TO=await api('/api/tahmin/gunluk')}catch(h){document.getElementById('t_kartlar').innerHTML=`<p class="not">${h.mesaj||''}</p>`;return}
+ tahminCiz();
+}
+function tahminCiz(){
+ if(!TO)return;
+ document.getElementById('t_baslik').textContent=t('ana.t_baslik',{n:TU});
+ document.getElementById('t_ufuk').innerHTML=['1','3','6','12'].map(u=>`<button data-u="${u}" class="${u===TU?'secili':''}">${t('tah.n_ay',{n:u})}</button>`).join('');
+ document.querySelectorAll('#t_ufuk button').forEach(b=>b.onclick=()=>{TU=b.dataset.u;yaz('ana_ufuk',TU);tahminCiz()});
+ const bk=TO.beklenti;const adM=x=>x==null?'–':Math.abs(x)<1e-9?t('bek.degismez'):x>0?t('bek.artirim',{n:Math.abs(x%1)<1e-9?Math.abs(x):sayi(Math.abs(x),1)}):t('bek.indirim',{n:Math.abs(x%1)<1e-9?Math.abs(x):sayi(Math.abs(x),1)});const f=TO.faiz_beklentisi;if(bk){document.getElementById('t_faiz').innerHTML=(t('bek.satir',{a:sayi(bk.aralik[0],2),b:sayi(bk.aralik[1],2),a26:adM(bk.adim_2026),a27:adM(bk.adim_2027),s27:sayi(bk.seviye_2027,2),m2:bk.m2_yillik==null?'–':sayi(bk.m2_yillik,1)}))+` <a href="/sayfa/beklentiler">${t('bek.link')}</a>`}else document.getElementById('t_faiz').textContent=f?t(f.beklenti==='indirim'?'tah.faiz_indirim':f.beklenti==='artis'?'tah.faiz_artis':'tah.faiz_sabit',{fed:sayi(f.fed_faizi,2),tahvil:sayi(f.faiz_1y??f.faiz_2y,2),fark:puanIsaretli(f.fark_1y??f.fark_2y),adim:f.tahmini_adim}):t('tah.faiz_yok');
+ const K=document.getElementById('t_kartlar');
+ K.innerHTML=TO.varliklar.map(v=>{const u=v.ufuklar.find(x=>String(x.ufuk_ay)===TU);if(!u)return '';const q=u.kantiller,p=u.yukselis_olasiligi,i=u.isabet;
+  const m5=u.dagilim.merkez50;const enMetin=t('tah.bant_ara',{a:yuzdeIsaretli(m5.alt,1),b:yuzdeIsaretli(m5.ust,1)});const taban=i?i.hep_yukselir_isabet:null;const rj=u.rejim;
+  return `<a class="ozet-kart" href="/sayfa/tahmin?varlik=${v.varlik}"><div class="ad"><i class="renk" style="background:${varlikRengi(v.varlik)}"></i>${v.ad}${v.vekil?' <span class="not">*</span>':''}</div>
+   <div class="not" style="margin-top:4px">${t('tah.merkez50')}</div><div class="fiyat ${yon(q['0.5'])}" style="font-size:19px">${enMetin}</div>
+   <div class="not">${t('tah.ortanca_k')} ${yuzdeIsaretli(q['0.5'],1)}${rj&&rj.uyari?' · <span class="asagi">⚠ '+t('tah.rejim_k')+'</span>':''}</div>
+   <div class="alt-sat"><span>${t('ana.t_olasilik',{p:Math.round(p*100)})}${taban!=null?' <span class="not">('+t('tah.normalde_k',{p:Math.round(taban*100)})+')</span>':''}</span><span>${t('ana.t_hedef',{f:fiyatBicim(u.hedef_fiyat['0.5'])})}</span></div></a>`}).join('')+
+  TO.eksik.map(a=>`<div class="ozet-kart" style="opacity:.6"><div class="ad">${a}</div><div class="not" style="margin-top:8px">${t('tah.veri_bekleniyor_uzun')}</div></div>`).join('');
+}
+async function kartlar(){
+ let d,tp;try{[d,tp]=await Promise.all([api('/api/piyasa/ozet'),api('/api/tahmin/ozet').catch(()=>({olasilik:{}}))])}catch(h){hataGoster('hata',h);return}
+ const K=document.getElementById('kartlar');K.innerHTML='';
+ for(const v of d.varliklar){const p=(tp.olasilik[v.anahtar]||{})['12'];
+  K.insertAdjacentHTML('beforeend',`<a class="ozet-kart" href="/sayfa/piyasa?varlik=${v.anahtar}"><div class="ad"><i class="renk" style="background:${varlikRengi(v.anahtar)}"></i>${v.ad}${v.vekil_ad?' <span class="not">*</span>':''}</div><div class="fiyat">${fiyatBicim(v.son,v.tur==='oran'?2:undefined)}${v.tur==='oran'?'%':''}</div><div>${degisimRozet(v.degisim['1a'],v.tur)} <span class="not">${t('ara.1a')}</span></div><canvas></canvas><div class="alt-sat"><span>${t('ara.1y')}: ${degisimMetin(v.degisim['1y'],v.tur)}</span><span>${p!=null?t('ana.tahmin12',{p:yuzde(p)}):v.son_tarih}</span></div></a>`);
+  cizSpark(K.lastElementChild.querySelector('canvas'),v.spark,varlikRengi(v.anahtar))}
+ if(d.varliklar.some(v=>v.vekil_ad))K.insertAdjacentHTML('beforeend',`<p class="not" style="grid-column:1/-1;margin:0">* ${t('ana.vekil_not')}</p>`);
+}
+async function durumYaz(){
+ const d=await api('/api/veri/durum').catch(()=>null);if(!d)return;
+ const b=document.getElementById('guncelle');b.disabled=d.calisiyor;
+ document.getElementById('adimlar').innerHTML=d.calisiyor?d.adimlar.map(a=>{const i=d.adimlar.indexOf(a),j=d.adimlar.indexOf(d.adim);return `<span style="margin-right:12px">${i<j?'✓':i===j?'⏳':'·'} ${t('ana.adim.'+a)}</span>`}).join(''):(d.hata?`<span class="asagi">${t('hata.baslik')} ${d.hata}</span>`:(d.son_basarili?t('ana.son_guncelleme',{z:new Date(d.son_basarili).toLocaleString(DIL==='tr'?'tr-TR':'en-US')})+' · '+t('ana.sonraki',{z:new Date(d.sonraki).toLocaleString(DIL==='tr'?'tr-TR':'en-US')}):t('ana.hic_guncellenmedi')));
+ const hata=d.indirme.filter(x=>x.durum!=='ok');
+ document.getElementById('indirme').innerHTML=d.indirme.length?t('ana.indirilen',{ok:d.indirme.length-hata.length,n:d.indirme.length})+(hata.length?' · '+t('ana.indirilemeyen')+': '+hata.map(x=>x.kaynak+'/'+x.ad).join(', '):''):'';
+ if(d.calisiyor)setTimeout(durumYaz,3000);else if(d.bitis&&ONCEKI){kartlar();tahminKartlari()}
+ ONCEKI=d.calisiyor;
+}
+let ONCEKI=false;
+HAZIR.then(async()=>{
+  try{const d=await api('/saglik');document.getElementById('nokta').classList.add('ok');document.getElementById('durum').textContent=t('ana.api_ok')+' '+d.surum}catch(h){document.getElementById('durum').textContent=t('ana.api_yok')}
+  tahminKartlari();kartlar();durumYaz();
+});
+document.addEventListener('dildegisti',()=>{if(document.getElementById('kartlar').children.length){kartlar();durumYaz();tahminCiz()}});
+document.addEventListener('temadegisti',()=>{if(document.getElementById('kartlar').children.length)kartlar()});
+document.getElementById('guncelle').onclick=async function(){document.getElementById('hata').innerHTML='';try{await api('/api/veri/guncelle',{method:'POST'});ONCEKI=true;durumYaz()}catch(h){hataGoster('hata',h)}};
+</script>
+</main></body></html>
