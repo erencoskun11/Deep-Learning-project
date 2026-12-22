@@ -1,0 +1,77 @@
+{
+ "zaman": "2026-10-31T20:59:36",
+ "sonuc": [
+  {
+   "kaynak": "haber",
+   "ad": "ton_fed",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_hisse",
+   "durum": "ok",
+   "satir": 11,
+   "ilk": "2026-10-17",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_teknoloji",
+   "durum": "ok",
+   "satir": 11,
+   "ilk": "2026-10-17",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_altin",
+   "durum": "ok",
+   "satir": 13,
+   "ilk": "2026-10-15",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_btc",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_petrol",
+   "durum": "ok",
+   "satir": 13,
+   "ilk": "2026-10-15",
+   "son": "2026-10-27",
+   "hata": null
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_likidite",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "kaynak": "haber",
+   "ad": "ton_enflasyon",
+   "durum": "hata",
+   "satir": 0,
+   "ilk": null,
+   "son": null,
+   "hata": "HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
