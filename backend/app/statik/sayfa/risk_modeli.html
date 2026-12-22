@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="rk.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+.goruntu{image-rendering:pixelated;width:180px;height:192px;border:1px solid var(--bd);border-radius:6px;background:#000;display:block}
+.goruntu.kucuk{width:120px;height:128px}
+.izgara-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.kart-g{background:var(--kart);border:1px solid var(--bd);border-radius:12px;padding:12px}
+.kart-g h3{margin:0 0 8px;font-size:15px}
+.ciftresim{display:flex;gap:6px;flex-wrap:wrap}
+.cubuk{display:flex;align-items:center;gap:6px;font-size:13px;margin:6px 0}
+.cubuk .bar{flex:1;height:10px;border-radius:5px;background:var(--grid);overflow:hidden;position:relative} .cubuk .bar i{display:block;height:100%} .cubuk .bar u{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+.ikili{display:grid;grid-template-columns:1fr 1fr;gap:12px} @media(max-width:900px){.ikili{grid-template-columns:1fr}}
+tr.secili td{font-weight:700}
+.onem i{display:inline-block;height:9px;border-radius:4px;background:var(--vurgu);vertical-align:middle}
+</style>
+</head><body><main>
+<h1 data-i18n="rk.baslik"></h1><p class="alt" data-i18n="rk.alt"></p>
+<div id="hata"></div>
+<div id="bos"></div>
+<div id="icerik" style="display:none">
+<div class="kpi-izgara" id="kpi"></div>
+<h2 data-i18n="rk.canli_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="rk.canli_not"></p><div class="izgara-g" id="canli"></div></div>
+<h2 data-i18n="rk.karsilastirma_baslik"></h2>
+<div class="panel"><p class="not" id="hedef_not"></p><div class="sar"><table id="karsilastirma"></table></div><p class="not" data-i18n="rk.karsilastirma_not"></p></div>
+<div class="ikili">
+ <div><h2 data-i18n="rk.roc_baslik"></h2><div class="panel"><div class="grafik" style="height:300px"><canvas id="roc"></canvas></div></div></div>
+ <div><h2 data-i18n="rk.kal_baslik"></h2><div class="panel"><div class="grafik" style="height:300px"><canvas id="kal"></canvas></div><p class="not" data-i18n="rk.kal_not"></p></div></div>
+</div>
+<h2 data-i18n="rk.seri_baslik"></h2>
+<div class="panel"><select id="seri_varlik"></select><div class="grafik" style="height:300px"><canvas id="seri"></canvas></div><p class="not" data-i18n="rk.seri_not"></p></div>
+<h2 data-i18n="rk.cam_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="rk.cam_not"></p><div class="izgara-g" id="cam_ort"></div><h3 data-i18n="rk.cam_ornek"></h3><div class="izgara-g" id="cam_ornek"></div></div>
+<div class="ikili">
+ <div><h2 data-i18n="rk.onem_baslik"></h2><div class="panel"><div class="sar"><table id="onem"></table></div><p class="not" data-i18n="rk.onem_not"></p></div></div>
+ <div><h2 data-i18n="rk.varlik_baslik"></h2><div class="panel"><div class="sar"><table id="varlik"></table></div></div></div>
+</div>
+<h2 data-i18n="rk.egri_baslik"></h2>
+<div class="panel"><div class="grafik" style="height:260px"><canvas id="egri"></canvas></div></div>
+<h2 data-i18n="rk.mimari_baslik"></h2>
+<div class="panel"><div class="sar"><table id="mimari"></table></div><p class="not" id="mimari_not"></p></div>
+<h2 data-i18n="rk.kat_baslik"></h2>
+<div class="panel"><div class="sar"><table id="katlar"></table></div></div>
+<div id="cagrilar"></div>
+</div>
+<h2 data-i18n="rk.egit_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="rk.egit_not"></p><button id="egit_dugme" class="birincil" data-i18n="rk.egit_dugme"></button> <span id="egit_durum" class="not"></span></div>
+<script>
+let D=null,G=[];const ANLAMLI=0.005;
+const MODELLER=['taban','lojistik','cnn','mlp_tablo','coklu'];
+const kpi=(etiket,deger,alt,sinif)=>`<div class="kpi ${sinif||''}"><small>${etiket}</small><div class="deger">${deger}</div><div class="alt">${alt||''}</div></div>`;
+const cagri=(tur,baslik,metin)=>`<div class="cagri ${tur}"><b>${baslik}</b><p>${metin}</p></div>`;
+const yz=x=>x==null?'–':yuzde(x,1);
+const sy=(x,b)=>x==null?'–':sayi(x,b==null?3:b);
+function resim(b64,cam,kucuk){const c=document.createElement('canvas');c.width=60;c.height=64;c.className='goruntu'+(kucuk?' kucuk':'');const g=c.getContext('2d'),im=g.createImageData(60,64);const a=b64?atob(b64):null,h=cam?atob(cam):null;
+ for(let i=0;i<3840;i++){const v=a?a.charCodeAt(i)*(h?0.55:1):0,s=h?h.charCodeAt(i)/255:0;im.data[4*i]=Math.min(255,v+255*s);im.data[4*i+1]=Math.min(255,v+90*s*(1-s));im.data[4*i+2]=Math.min(255,v+40*(1-s)*s);im.data[4*i+3]=255}g.putImageData(im,0,0);return c}
+function payYaz(p){return p?`<p class="not">${t('rk.pay',{s:yz(p.son_5_gun),se:yz(p.esit_dagilim_son_5_gun),h:yz(p.hacim_alani),he:yz(p.esit_dagilim_hacim)})}</p>`:''}
+function kpiCiz(){const T=D.test,c=T.coklu,n=T.cnn,l=T.lojistik,b=T.taban;
+ document.getElementById('kpi').innerHTML=kpi(t('rk.k_auc'),sy(c.auc),t('rk.k_auc_alt',{c:sy(n.auc),l:sy(l.auc)}),c.auc>Math.max(n.auc||0,l.auc||0)?'iyi':'notr')
+ +kpi(t('rk.k_ll'),sy(c.log_loss),t('rk.k_ll_alt',{b:sy(b.log_loss)}),b.log_loss-c.log_loss>ANLAMLI?'iyi':'notr')
+ +kpi(t('rk.k_bss'),yz(c.brier_beceri),t('rk.k_bss_alt'),c.brier_beceri>0?'iyi':'notr')
+ +kpi(t('rk.k_kald'),c.kaldirac==null?'–':sayi(c.kaldirac,2)+'×',t('rk.k_kald_alt',{k:yz(c.kesinlik_ust25),o:yz(c.pozitif_orani)}),c.kaldirac>1.2?'iyi':'notr')
+ +kpi(t('rk.k_veri'),D.veri.n.toLocaleString(),t('rk.k_veri_alt',{v:Object.keys(D.veri.varliklar).length,g:D.veri.gelistirme_n,s:D.veri.test_n}),'notr')}
+function canliCiz(){const K=document.getElementById('canli');K.innerHTML='';const s=Object.entries(D.canli||{}).sort((a,b)=>b[1].olasilik/b[1].taban-a[1].olasilik/a[1].taban);
+ for(const [v,c] of s){const d=document.createElement('div');d.className='kart-g';const kat=c.olasilik/c.taban;const r=kat>=1.5?css('--kotu'):kat<=0.75?css('--iyi'):css('--mut');
+  d.innerHTML=`<h3><i class="renk" style="background:${varlikRengi(v)}"></i>${t('varlik.'+v)} <span class="not">${c.tarih}</span></h3>`;const ic=document.createElement('div');ic.className='ciftresim';ic.appendChild(resim(c.piksel,null,true));ic.appendChild(resim(c.piksel,c.cam,true));d.appendChild(ic);
+  d.insertAdjacentHTML('beforeend',`<div class="cubuk"><span class="bar"><i style="width:${Math.round(c.olasilik*100)}%;background:${r}"></i><u style="left:${Math.round(c.taban*100)}%"></u></span><b>${yz(c.olasilik)}</b></div><p class="not">${t('rk.canli_satir',{t:yz(c.taban),k:sayi(kat,2),e:yuzdeIsaretli(c.esik_dusus,1)})}</p>`+payYaz(c.pay));K.appendChild(d)}}
+function karsilastirmaCiz(){const H=D.hedef;document.getElementById('hedef_not').textContent=t('rk.hedef_not',{u:H.ufuk,r:yz(H.risk_orani),n:D.veri.n,b:D.veri.baslangic,s:D.veri.bitis,tb:D.veri.test_baslangic,p:D.veri.pozitif_test,ts:D.veri.test_n});
+ const satir=m=>{const c=D.cv[m],s=D.test[m];return`<tr class="${m==='coklu'?'secili':''}"><td>${t(`rk.m_${m}`)}</td><td class="s">${sy(c.log_loss)}</td><td class="s">${sy(c.auc)}</td><td class="s">${sy(s.log_loss)}</td><td class="s">${sy(s.auc)}</td><td class="s">${sy(s.pr_auc)}</td><td class="s">${yz(s.brier_beceri)}</td><td class="s">${yz(s.kesinlik_ust25)} <span class="not">(${yz(s.kesinlik_guven[0])}–${yz(s.kesinlik_guven[1])})</span></td></tr>`};
+ document.getElementById('karsilastirma').innerHTML=`<thead><tr><th>${t('rk.model')}</th><th class="s">${t('rk.cv_ll')}</th><th class="s">${t('rk.cv_auc')}</th><th class="s">${t('rk.test_ll')}</th><th class="s">${t('rk.test_auc')}</th><th class="s">PR-AUC</th><th class="s">${t('rk.bss')}</th><th class="s">${t('rk.kesinlik')}</th></tr></thead><tbody>`+MODELLER.map(satir).join('')+'</tbody>'}
+function grafik(id,tip,veri,ek){const g=new Chart(document.getElementById(id),Object.assign({type:tip,data:veri,options:Object.assign({responsive:true,maintainAspectRatio:false,animation:false,plugins:{legend:{position:'bottom',labels:{color:css('--ink2'),boxWidth:12}},tooltip:ipucu()}},ek||{})}));G.push(g);return g}
+const eksen=(b,min,max)=>({min,max,title:{display:!!b,text:b,color:css('--mut')},grid:{color:css('--grid')},ticks:{color:css('--mut')}});
+function rocCiz(){const ds=[['coklu','--vurgu',2.5],['cnn','--vurgu2',1.5],['lojistik','--mut',1.5],['mlp_tablo','--iyi',1.2]].filter(([m])=>D.test[m].roc).map(([m,r,w])=>({label:`${t(`rk.m_${m}`)} (AUC ${sy(D.test[m].auc)})`,data:D.test[m].roc.fpr.map((x,i)=>({x,y:D.test[m].roc.tpr[i]})),borderColor:css(r),borderWidth:w,pointRadius:0,showLine:true}));
+ ds.push({label:t('rk.rastgele'),data:[{x:0,y:0},{x:1,y:1}],borderColor:css('--grid'),borderDash:[5,5],borderWidth:1,pointRadius:0,showLine:true});
+ grafik('roc','scatter',{datasets:ds},{scales:{x:eksen('FPR',0,1),y:eksen('TPR',0,1)}})}
+function kalCiz(){const k=D.test.coklu.kalibrasyon||[];const ust=Math.min(1,Math.ceil(Math.max(...k.map(x=>Math.max(x.tahmin,x.gercek)),0.3)*10)/10);
+ grafik('kal','scatter',{datasets:[{label:t('rk.m_coklu'),data:k.map(x=>({x:x.tahmin,y:x.gercek})),borderColor:css('--vurgu'),backgroundColor:css('--vurgu'),showLine:true,pointRadius:4},{label:t('rk.mukemmel'),data:[{x:0,y:0},{x:ust,y:ust}],borderColor:css('--grid'),borderDash:[5,5],pointRadius:0,showLine:true}]},{scales:{x:eksen(t('rk.tahmin'),0,ust),y:eksen(t('rk.gercek'),0,ust)}})}
+function seriCiz(){const S=document.getElementById('seri_varlik'),A=Object.keys(D.test_serisi||{});if(!A.length)return;if(!S.options.length||S.dataset.dil!==DIL){const once=S.value;S.innerHTML=A.map(v=>`<option value="${v}">${t('varlik.'+v)}</option>`).join('');S.dataset.dil=DIL;if(once)S.value=once}
+ const s=D.test_serisi[S.value||A[0]];const tb=D.hedef.taban_oran[S.value||A[0]];
+ grafik('seri','line',{labels:s.tarih,datasets:[{label:t('rk.olasilik'),data:s.olasilik,borderColor:css('--vurgu'),borderWidth:1.6,pointRadius:0,yAxisID:'y'},{label:t('rk.gerceklesen'),data:s.gercek.map((g,i)=>g?s.olasilik[i]:null),borderColor:css('--kotu'),backgroundColor:css('--kotu'),showLine:false,pointRadius:2.5,yAxisID:'y'},{label:t('rk.taban'),data:s.tarih.map(()=>tb),borderColor:css('--mut'),borderDash:[4,4],borderWidth:1,pointRadius:0,yAxisID:'y'}]},{scales:{x:{grid:{display:false},ticks:{color:css('--mut'),maxTicksLimit:8}},y:eksen(null,0,1)}})}
+function camCiz(){const C=D.grad_cam,O=document.getElementById('cam_ort');O.innerHTML='';for(const s of ['riskli','normal']){const x=C.sinif[s];if(!x)continue;const d=document.createElement('div');d.className='kart-g';d.innerHTML=`<h3>${t(`rk.s_${s}`)} <span class="not">n=${x.n}</span></h3>`;d.appendChild(resim(null,x.ortalama));d.insertAdjacentHTML('beforeend',payYaz(x.pay));O.appendChild(d)}
+ const E=document.getElementById('cam_ornek');E.innerHTML='';for(const o of C.ornekler){const d=document.createElement('div');d.className='kart-g';d.innerHTML=`<h3 style="color:${o.gercek?css('--kotu'):css('--iyi')}">${t('varlik.'+o.varlik)} <span class="not">${o.tarih}</span></h3>`;const ic=document.createElement('div');ic.className='ciftresim';ic.appendChild(resim(o.piksel,null,true));ic.appendChild(resim(o.piksel,o.cam,true));d.appendChild(ic);d.insertAdjacentHTML('beforeend',`<p class="not">${t('rk.ornek_satir',{p:yz(o.olasilik),g:t(o.gercek?'rk.s_riskli':'rk.s_normal'),d:yuzdeIsaretli(o.dusus,1)})}</p>`);E.appendChild(d)}}
+function onemCiz(){const O=Object.entries(D.ozellik_onemi);const en=Math.max(...O.map(([,v])=>v.auc_kaybi||0),0.001);
+ document.getElementById('onem').innerHTML=`<thead><tr><th>${t('rk.ozellik')}</th><th class="s">${t('rk.auc_kaybi')}</th><th></th><th class="s">${t('rk.ll_artisi')}</th></tr></thead><tbody>`+O.map(([a,v])=>`<tr><td>${t(`rk.o_${a}`)}</td><td class="s">${sy(v.auc_kaybi,4)}</td><td class="onem" style="width:30%"><i style="width:${Math.max(0,Math.round(100*(v.auc_kaybi||0)/en))}%"></i></td><td class="s">${sy(v.log_loss_artisi,4)}</td></tr>`).join('')+'</tbody>'}
+function varlikCiz(){document.getElementById('varlik').innerHTML=`<thead><tr><th>${t('rk.varlik')}</th><th class="s">n</th><th class="s">${t('rk.pozitif')}</th><th class="s">AUC</th><th class="s">${t('rk.kaldirac')}</th></tr></thead><tbody>`+Object.entries(D.test_varlik).map(([v,x])=>`<tr><td>${t('varlik.'+v)}</td><td class="s">${x.n}</td><td class="s">${yz(x.pozitif_orani)}</td><td class="s">${sy(x.auc)}</td><td class="s">${x.kaldirac==null?'–':sayi(x.kaldirac,2)+'×'}</td></tr>`).join('')+'</tbody>'}
+function egriCiz(){const e=D.egri&&D.egri.coklu;if(!e)return;grafik('egri','line',{labels:e.loss.map((_,i)=>i+1),datasets:[{label:t('rk.egitim_kaybi'),data:e.loss,borderColor:css('--vurgu'),borderWidth:2,pointRadius:2},{label:t('rk.dogrulama_kaybi'),data:e.val_loss,borderColor:css('--kotu'),borderWidth:2,pointRadius:2}]},{scales:{x:{grid:{display:false},ticks:{color:css('--mut')}},y:eksen(null)}})}
+function mimariCiz(){const M=D.mimari;document.getElementById('mimari').innerHTML=`<thead><tr><th>${t('rk.katman')}</th><th>${t('rk.tur')}</th><th class="s">${t('rk.cikis')}</th><th class="s">${t('rk.param')}</th></tr></thead><tbody>`+M.katmanlar.map(k=>`<tr><td>${k.ad}</td><td>${k.tur}</td><td class="s">${k.cikis.join('×')}</td><td class="s">${k.param.toLocaleString()}</td></tr>`).join('')+'</tbody>';
+ document.getElementById('mimari_not').textContent=t('rk.mimari_not',{c:M.toplam_param.toLocaleString(),g:M.cnn_param.toLocaleString(),m:M.mlp_tablo_param.toLocaleString(),k:D.keras,a:D.arka_uc})}
+function katCiz(){document.getElementById('katlar').innerHTML=`<thead><tr><th>${t('rk.kat')}</th><th>${t('rk.test_donemi')}</th><th class="s">${t('rk.egitim_n')}</th><th class="s">${t('rk.test_n')}</th>${MODELLER.map(m=>`<th class="s">${t(`rk.m_${m}`)}</th>`).join('')}</tr></thead><tbody>`+D.katlar.map(k=>`<tr><td>${k.kat}</td><td>${k.test_bas} → ${k.test_son}</td><td class="s">${k.egitim_n}</td><td class="s">${k.test_n}</td>${MODELLER.map(m=>`<td class="s">${sy(k.log_loss[m])}</td>`).join('')}</tr>`).join('')+'</tbody>'}
+function cagriCiz(){const T=D.test,c=T.coklu,n=T.cnn,l=T.lojistik,b=T.taban;const ust=b.log_loss-c.log_loss>ANLAMLI;const ek=Math.min(n.log_loss,l.log_loss)-c.log_loss>ANLAMLI;
+ document.getElementById('cagrilar').innerHTML=cagri(ust?'teyit':'sinir',t(ust?'rk.c_ust_b':'rk.c_alt_b'),t(ust?'rk.c_ust':'rk.c_alt',{c:sy(c.log_loss),b:sy(b.log_loss)}))+cagri(ek?'teyit':'sinir',t(ek?'rk.c_ek_b':'rk.c_ekyok_b'),t(ek?'rk.c_ek':'rk.c_ekyok',{c:sy(c.log_loss),n:sy(n.log_loss),l:sy(l.log_loss)}))+cagri('kaynak',t('rk.c_cam_b'),t('rk.c_cam'))+cagri('sinir',t('rk.c_sinir_b'),t('rk.c_sinir'))}
+function ciz(){G.forEach(g=>g.destroy());G=[];if(!D||D.veri_yok){document.getElementById('icerik').style.display='none';document.getElementById('bos').innerHTML=cagri('sinir',t('rk.bos_b'),t('rk.bos'));durumYaz(D&&D.egitim_durumu);return}
+ document.getElementById('bos').innerHTML='';document.getElementById('icerik').style.display='';kpiCiz();canliCiz();karsilastirmaCiz();rocCiz();kalCiz();seriCiz();camCiz();onemCiz();varlikCiz();egriCiz();mimariCiz();katCiz();cagriCiz();durumYaz(D.egitim_durumu)}
+function durumYaz(d){const e=document.getElementById('egit_durum');if(!d){e.textContent='';return}e.textContent=d.calisiyor?t('rk.egitiliyor',{a:d.adim||''}):d.hata?t('rk.egit_hata',{h:d.hata}):d.bitis?t('rk.egit_bitti',{b:d.bitis}):''}
+async function izle(){const d=await api('/api/risk-modeli/durum');durumYaz(d);if(d.calisiyor)setTimeout(izle,15000);else yukle()}
+document.getElementById('egit_dugme').addEventListener('click',async()=>{const r=await fetch('/api/risk-modeli/egit',{method:'POST'}).then(x=>x.json());if(!r.basladi){document.getElementById('egit_durum').textContent=t(r.neden==='keras_yok'?'rk.keras_yok':'rk.zaten');return}izle()});
+document.getElementById('seri_varlik').addEventListener('change',()=>{if(D)ciz()});
+async function yukle(){try{D=await api('/api/risk-modeli')}catch(h){hataGoster('hata',h);return}ciz();if(D.egitim_durumu&&D.egitim_durumu.calisiyor)izle()}
+HAZIR.then(yukle);document.addEventListener('dildegisti',()=>{if(D)ciz()});document.addEventListener('temadegisti',()=>{if(D)ciz()});
+</script></main></body></html>
