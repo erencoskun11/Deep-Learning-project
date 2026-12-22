@@ -1,0 +1,620 @@
+{
+ "uid": "makro-tahmin",
+ "title": "Makro Tahmin — izleme",
+ "tags": [
+  "bitirme"
+ ],
+ "timezone": "browser",
+ "schemaVersion": 39,
+ "version": 1,
+ "editable": true,
+ "time": {
+  "from": "now-90d",
+  "to": "now"
+ },
+ "refresh": "1h",
+ "panels": [
+  {
+   "id": 1,
+   "type": "stat",
+   "title": "Yön isabeti (sonuçlanan tahminler)",
+   "description": "sistem = haber, sinyal ve iddialarla ayarlı son tahmin; saf_model = ayarsız model",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT d.kaynak AS kaynak, round(avg(CASE WHEN s.dogru_mu THEN 100 ELSE 0 END)::numeric,1) AS isabet FROM tahmin_sonucu s JOIN tahmin_defteri d ON d.id = s.tahmin_id GROUP BY d.kaynak",
+     "format": "table"
+    }
+   ],
+   "options": {
+    "reduceOptions": {
+     "calcs": [
+      "lastNotNull"
+     ],
+     "values": true
+    },
+    "colorMode": "value",
+    "graphMode": "none",
+    "textMode": "value_and_name"
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "percent",
+     "decimals": 1,
+     "min": 0,
+     "max": 100,
+     "thresholds": {
+      "mode": "absolute",
+      "steps": [
+       {
+        "color": "red",
+        "value": null
+       },
+       {
+        "color": "orange",
+        "value": 50
+       },
+       {
+        "color": "green",
+        "value": 60
+       }
+      ]
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 2,
+   "type": "stat",
+   "title": "%90 aralık isabeti (sistem)",
+   "description": "Hedef ~%90",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 8,
+    "y": 0,
+    "w": 5,
+    "h": 5
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT round(avg(CASE WHEN s.bant80_icinde THEN 100 ELSE 0 END)::numeric,1) AS aralik FROM tahmin_sonucu s JOIN tahmin_defteri d ON d.id = s.tahmin_id WHERE d.kaynak = 'sistem'",
+     "format": "table"
+    }
+   ],
+   "options": {
+    "reduceOptions": {
+     "calcs": [
+      "lastNotNull"
+     ],
+     "values": true
+    },
+    "colorMode": "value",
+    "graphMode": "none",
+    "textMode": "value_and_name"
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "percent",
+     "decimals": 1,
+     "min": 0,
+     "max": 100,
+     "thresholds": {
+      "mode": "absolute",
+      "steps": [
+       {
+        "color": "red",
+        "value": null
+       },
+       {
+        "color": "orange",
+        "value": 50
+       },
+       {
+        "color": "green",
+        "value": 60
+       }
+      ]
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 3,
+   "type": "stat",
+   "title": "Sonuçlanan tahmin sayısı",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 13,
+    "y": 0,
+    "w": 4,
+    "h": 5
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT count(*) AS sayi FROM tahmin_sonucu",
+     "format": "table"
+    }
+   ],
+   "options": {
+    "reduceOptions": {
+     "calcs": [
+      "lastNotNull"
+     ],
+     "values": true
+    },
+    "colorMode": "none",
+    "graphMode": "none"
+   },
+   "fieldConfig": {
+    "defaults": {},
+    "overrides": []
+   }
+  },
+  {
+   "id": 4,
+   "type": "stat",
+   "title": "Haber arşivi",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 17,
+    "y": 0,
+    "w": 7,
+    "h": 5
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, deger AS haber FROM izleme_metrikleri WHERE ad = 'haber_arsivi' ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "reduceOptions": {
+     "calcs": [
+      "lastNotNull"
+     ],
+     "values": false
+    },
+    "colorMode": "none",
+    "graphMode": "area"
+   },
+   "fieldConfig": {
+    "defaults": {},
+    "overrides": []
+   }
+  },
+  {
+   "id": 5,
+   "type": "timeseries",
+   "title": "1 aylık ortanca tahmin (%)",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 5,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik AS metric, deger AS value FROM izleme_metrikleri WHERE ad = 'ortanca_tahmin' AND ufuk_gun = 30 ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 6,
+   "type": "timeseries",
+   "title": "1 aylık yükselme olasılığı",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 12,
+    "y": 5,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik AS metric, deger * 100 AS value FROM izleme_metrikleri WHERE ad = 'yukselis_olasiligi' AND ufuk_gun = 30 ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 7,
+   "type": "timeseries",
+   "title": "Veri yaşı (gün)",
+   "description": "Son fiyat kaç gün önceden; 4 günü geçerse veri indirme sorunlu",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 13,
+    "w": 8,
+    "h": 7
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik AS metric, deger AS value FROM izleme_metrikleri WHERE ad = 'veri_yasi_gun' ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 8,
+   "type": "timeseries",
+   "title": "Son 6 tahminde aralık dışı (rejim uyarısı)",
+   "description": "2 ve üstü: model son dönemde piyasayı kaçırıyor",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 8,
+    "y": 13,
+    "w": 8,
+    "h": 7
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik || ' ' || ufuk_gun || 'g' AS metric, deger AS value FROM izleme_metrikleri WHERE ad = 'son6_aralik_disi' ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 9,
+   "type": "timeseries",
+   "title": "Tahmine giren ek bilgi sayısı",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 16,
+    "y": 13,
+    "w": 8,
+    "h": 7
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik || ' ' || ufuk_gun || 'g' AS metric, deger AS value FROM izleme_metrikleri WHERE ad = 'secilen_sinyal_sayisi' ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 10,
+   "type": "timeseries",
+   "title": "Likidite (milyar $)",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 20,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, replace(ad, 'likidite_', '') AS metric, deger AS value FROM izleme_metrikleri WHERE ad LIKE 'likidite_%' ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 11,
+   "type": "timeseries",
+   "title": "Canlı karne (son 30 sonuçlanan)",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 12,
+    "y": 20,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT zaman AS time, varlik || ' ' || replace(ad, 'canli_', '') AS metric, deger * 100 AS value FROM izleme_metrikleri WHERE ad IN ('canli_yon_isabet', 'canli_aralik_isabet') ORDER BY 1",
+     "format": "time_series"
+    }
+   ],
+   "options": {
+    "legend": {
+     "displayMode": "list",
+     "placement": "bottom"
+    },
+    "tooltip": {
+     "mode": "multi"
+    }
+   },
+   "fieldConfig": {
+    "defaults": {
+     "custom": {
+      "lineWidth": 2,
+      "pointSize": 4,
+      "showPoints": "always"
+     }
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 12,
+   "type": "table",
+   "title": "Son tahminler",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 28,
+    "w": 24,
+    "h": 9
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT tahmin_tarihi, varlik, ufuk_gun, kaynak, round(yukselis_olasiligi::numeric * 100) AS yukselis_yuzde, round(p05::numeric, 1) AS p05, round(p50::numeric, 1) AS p50, round(p95::numeric, 1) AS p95, hedef_tarih FROM tahmin_defteri ORDER BY tahmin_tarihi DESC, varlik, ufuk_gun, kaynak LIMIT 60",
+     "format": "table"
+    }
+   ],
+   "options": {},
+   "fieldConfig": {
+    "defaults": {},
+    "overrides": []
+   }
+  },
+  {
+   "id": 13,
+   "type": "table",
+   "title": "Sonuçlanan tahminler",
+   "description": "",
+   "datasource": {
+    "uid": "projepostgres"
+   },
+   "gridPos": {
+    "x": 0,
+    "y": 37,
+    "w": 24,
+    "h": 9
+   },
+   "targets": [
+    {
+     "refId": "A",
+     "datasource": {
+      "uid": "projepostgres"
+     },
+     "rawQuery": true,
+     "editorMode": "code",
+     "rawSql": "SELECT d.tahmin_tarihi, d.varlik, d.ufuk_gun, d.kaynak, round(d.p50::numeric, 1) AS tahmin, round(s.gerceklesen_getiri::numeric, 1) AS gercek, s.dogru_mu AS yon_dogru, s.bant80_icinde AS aralikta FROM tahmin_sonucu s JOIN tahmin_defteri d ON d.id = s.tahmin_id ORDER BY d.hedef_tarih DESC LIMIT 60",
+     "format": "table"
+    }
+   ],
+   "options": {},
+   "fieldConfig": {
+    "defaults": {},
+    "overrides": []
+   }
+  }
+ ],
+ "templating": {
+  "list": []
+ },
+ "annotations": {
+  "list": []
+ }
+}

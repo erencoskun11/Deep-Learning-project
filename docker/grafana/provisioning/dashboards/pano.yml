@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: proje
+    orgId: 1
+    folder: Makro Tahmin
+    type: file
+    disableDeletion: false
+    allowUiUpdates: true
+    options:
+      path: /etc/grafana/provisioning/dashboards
