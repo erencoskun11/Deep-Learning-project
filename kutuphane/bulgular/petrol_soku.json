@@ -1,0 +1,7904 @@
+{
+ "uretim": "2026-10-31T21:24:13Z",
+ "ufuklar": [
+  "1h",
+  "1a",
+  "3a",
+  "6a"
+ ],
+ "pencereler": {
+  "hafta": [
+   10,
+   15,
+   20
+  ],
+  "ay": [
+   20,
+   30,
+   40
+  ]
+ },
+ "senaryolar": {
+  "hafta_artis_10": {
+   "olay_sayisi": 89,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 89,
+      "ortalama": 0.61,
+      "ortanca": 0.96,
+      "pozitif": 0.663,
+      "guven": [
+       0.56,
+       0.753
+      ],
+      "en_kotu": -11.09,
+      "en_iyi": 9.82,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 88,
+      "ortalama": 1.84,
+      "ortanca": 1.68,
+      "pozitif": 0.602,
+      "guven": [
+       0.498,
+       0.698
+      ],
+      "en_kotu": -25.74,
+      "en_iyi": 24.61,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 87,
+      "ortalama": 3.54,
+      "ortanca": 4.1,
+      "pozitif": 0.644,
+      "guven": [
+       0.539,
+       0.736
+      ],
+      "en_kotu": -32.14,
+      "en_iyi": 42.59,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 86,
+      "ortalama": 9.46,
+      "ortanca": 10.7,
+      "pozitif": 0.733,
+      "guven": [
+       0.631,
+       0.815
+      ],
+      "en_kotu": -47.7,
+      "en_iyi": 67.68,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 89,
+      "ortalama": 0.41,
+      "ortanca": 0.53,
+      "pozitif": 0.618,
+      "guven": [
+       0.514,
+       0.712
+      ],
+      "en_kotu": -10.62,
+      "en_iyi": 11.43,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 88,
+      "ortalama": 1.07,
+      "ortanca": 1.31,
+      "pozitif": 0.591,
+      "guven": [
+       0.486,
+       0.688
+      ],
+      "en_kotu": -25.71,
+      "en_iyi": 21.97,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 87,
+      "ortalama": 2.21,
+      "ortanca": 2.81,
+      "pozitif": 0.678,
+      "guven": [
+       0.574,
+       0.767
+      ],
+      "en_kotu": -27.79,
+      "en_iyi": 38.82,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 86,
+      "ortalama": 4.97,
+      "ortanca": 6.45,
+      "pozitif": 0.721,
+      "guven": [
+       0.618,
+       0.805
+      ],
+      "en_kotu": -32.67,
+      "en_iyi": 50.24,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 55,
+      "ortalama": 0.38,
+      "ortanca": 0.18,
+      "pozitif": 0.545,
+      "guven": [
+       0.415,
+       0.67
+      ],
+      "en_kotu": -3.74,
+      "en_iyi": 6.8,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 54,
+      "ortalama": 0.32,
+      "ortanca": 0.49,
+      "pozitif": 0.556,
+      "guven": [
+       0.424,
+       0.68
+      ],
+      "en_kotu": -18.87,
+      "en_iyi": 17.91,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 53,
+      "ortalama": 1.97,
+      "ortanca": 1.68,
+      "pozitif": 0.566,
+      "guven": [
+       0.433,
+       0.69
+      ],
+      "en_kotu": -14.13,
+      "en_iyi": 20.31,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 52,
+      "ortalama": 4.79,
+      "ortanca": 5.73,
+      "pozitif": 0.692,
+      "guven": [
+       0.557,
+       0.801
+      ],
+      "en_kotu": -15.46,
+      "en_iyi": 32.69,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 29,
+      "ortalama": 0.17,
+      "ortanca": 1.22,
+      "pozitif": 0.552,
+      "guven": [
+       0.375,
+       0.716
+      ],
+      "en_kotu": -12.66,
+      "en_iyi": 13.08,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 28,
+      "ortalama": 5.45,
+      "ortanca": 3.21,
+      "pozitif": 0.643,
+      "guven": [
+       0.458,
+       0.793
+      ],
+      "en_kotu": -28.96,
+      "en_iyi": 59.5,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 27,
+      "ortalama": 19.35,
+      "ortanca": 12.11,
+      "pozitif": 0.667,
+      "guven": [
+       0.478,
+       0.814
+      ],
+      "en_kotu": -48.49,
+      "en_iyi": 108.29,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 26,
+      "ortalama": 45.78,
+      "ortanca": 26.41,
+      "pozitif": 0.615,
+      "guven": [
+       0.425,
+       0.776
+      ],
+      "en_kotu": -55.37,
+      "en_iyi": 428.44,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "2008-09-22",
+     "petrol": 28.4,
+     "nasdaq100_1h": -10.19,
+     "nasdaq100_1a": -25.74,
+     "nasdaq100_3a": -28.62,
+     "nasdaq100_6a": -24.38,
+     "sp500_1h": -8.34,
+     "sp500_1a": -25.71,
+     "sp500_3a": -27.79,
+     "sp500_6a": -31.83,
+     "altin_1h": -1.74,
+     "altin_1a": -18.87,
+     "altin_3a": -6.38,
+     "altin_6a": 5.33
+    },
+    {
+     "tarih": "2008-11-04",
+     "petrol": 12.1,
+     "nasdaq100_1h": -11.09,
+     "nasdaq100_1a": -18.18,
+     "nasdaq100_3a": -11.81,
+     "nasdaq100_6a": 3.29,
+     "sp500_1h": -10.62,
+     "sp500_1a": -15.96,
+     "sp500_3a": -16.63,
+     "sp500_6a": -10.14,
+     "altin_1h": -3.17,
+     "altin_1a": 1.03,
+     "altin_3a": 17.99,
+     "altin_6a": 19.54
+    },
+    {
+     "tarih": "2008-12-12",
+     "petrol": 12.8,
+     "nasdaq100_1h": 0.87,
+     "nasdaq100_1a": 1.36,
+     "nasdaq100_3a": -3.16,
+     "nasdaq100_6a": 23.48,
+     "sp500_1h": 0.93,
+     "sp500_1a": 1.21,
+     "sp500_3a": -14.0,
+     "sp500_6a": 7.56,
+     "altin_1h": 2.14,
+     "altin_1a": 4.32,
+     "altin_3a": 13.54,
+     "altin_6a": 14.8
+    },
+    {
+     "tarih": "2009-01-21",
+     "petrol": 13.7,
+     "nasdaq100_1h": 4.23,
+     "nasdaq100_1a": -1.1,
+     "nasdaq100_3a": 12.65,
+     "nasdaq100_6a": 31.98,
+     "sp500_1h": 4.03,
+     "sp500_1a": -8.35,
+     "sp500_3a": 0.39,
+     "sp500_6a": 13.55,
+     "altin_1h": 4.53,
+     "altin_1a": 17.91,
+     "altin_3a": 4.97,
+     "altin_6a": 12.17
+    },
+    {
+     "tarih": "2009-03-09",
+     "petrol": 17.3,
+     "nasdaq100_1h": 9.73,
+     "nasdaq100_1a": 24.61,
+     "nasdaq100_3a": 42.59,
+     "nasdaq100_6a": 56.92,
+     "sp500_1h": 11.43,
+     "sp500_1a": 21.97,
+     "sp500_3a": 38.82,
+     "sp500_6a": 50.24,
+     "altin_1h": 0.42,
+     "altin_1a": -3.59,
+     "altin_3a": 3.7,
+     "altin_6a": 8.41
+    },
+    {
+     "tarih": "2009-05-04",
+     "petrol": 10.5,
+     "nasdaq100_1h": -2.25,
+     "nasdaq100_1a": 3.33,
+     "nasdaq100_3a": 14.02,
+     "nasdaq100_6a": 17.15,
+     "sp500_1h": 0.22,
+     "sp500_1a": 2.7,
+     "sp500_3a": 10.51,
+     "sp500_6a": 14.95,
+     "altin_1h": 1.26,
+     "altin_1a": 6.98,
+     "altin_3a": 6.1,
+     "altin_6a": 16.84
+    },
+    {
+     "tarih": "2009-08-05",
+     "petrol": 13.5,
+     "nasdaq100_1h": 0.32,
+     "nasdaq100_1a": 1.46,
+     "nasdaq100_3a": 4.1,
+     "nasdaq100_6a": 10.55,
+     "sp500_1h": 0.31,
+     "sp500_1a": 1.36,
+     "sp500_3a": 4.37,
+     "sp500_6a": 9.43,
+     "altin_1h": -1.4,
+     "altin_1a": 3.18,
+     "altin_3a": 12.7,
+     "altin_6a": 15.27
+    },
+    {
+     "tarih": "2010-06-01",
+     "petrol": 12.2,
+     "nasdaq100_1h": -2.14,
+     "nasdaq100_1a": -5.48,
+     "nasdaq100_3a": -3.68,
+     "nasdaq100_6a": 15.38,
+     "sp500_1h": -0.81,
+     "sp500_1a": -4.05,
+     "sp500_3a": -2.0,
+     "sp500_6a": 10.26,
+     "altin_1h": 1.57,
+     "altin_1a": -1.51,
+     "altin_3a": 1.92,
+     "altin_6a": 13.08
+    },
+    {
+     "tarih": "2011-02-22",
+     "petrol": 11.5,
+     "nasdaq100_1h": -0.33,
+     "nasdaq100_1a": -0.46,
+     "nasdaq100_3a": -0.83,
+     "nasdaq100_6a": -8.33,
+     "sp500_1h": -0.69,
+     "sp500_1a": -0.44,
+     "sp500_3a": 0.06,
+     "sp500_6a": -11.64,
+     "altin_1h": 2.16,
+     "altin_1a": 2.45,
+     "altin_3a": 8.76,
+     "altin_6a": 32.69
+    },
+    {
+     "tarih": "2011-10-10",
+     "petrol": 10.1,
+     "nasdaq100_1h": 2.45,
+     "nasdaq100_1a": 1.56,
+     "nasdaq100_3a": 3.16,
+     "nasdaq100_6a": 20.25,
+     "sp500_1h": 0.5,
+     "sp500_1a": 2.86,
+     "sp500_3a": 7.18,
+     "sp500_6a": 15.68,
+     "altin_1h": 0.35,
+     "altin_1a": 7.27,
+     "altin_3a": -3.72,
+     "altin_6a": -1.62
+    },
+    {
+     "tarih": "2012-07-03",
+     "petrol": 10.6,
+     "nasdaq100_1h": -2.28,
+     "nasdaq100_1a": -0.77,
+     "nasdaq100_3a": 5.8,
+     "nasdaq100_6a": 0.57,
+     "sp500_1h": -2.37,
+     "sp500_1a": -0.66,
+     "sp500_3a": 5.22,
+     "sp500_6a": 3.8,
+     "altin_1h": -2.59,
+     "altin_1a": -2.09,
+     "altin_3a": 9.34,
+     "altin_6a": 3.3
+    },
+    {
+     "tarih": "2015-02-03",
+     "petrol": 17.2,
+     "nasdaq100_1h": 1.23,
+     "nasdaq100_1a": 5.27,
+     "nasdaq100_3a": 4.26,
+     "nasdaq100_6a": 8.0,
+     "sp500_1h": 0.91,
+     "sp500_1a": 2.49,
+     "sp500_3a": 1.92,
+     "sp500_6a": 2.11,
+     "altin_1h": -2.23,
+     "altin_1a": -5.06,
+     "altin_3a": -5.28,
+     "altin_6a": -13.42,
+     "btc_1h": -3.27,
+     "btc_1a": 21.52,
+     "btc_3a": 3.9,
+     "btc_6a": 25.5
+    },
+    {
+     "tarih": "2015-03-26",
+     "petrol": 16.8,
+     "nasdaq100_1h": 0.02,
+     "nasdaq100_1a": 5.13,
+     "nasdaq100_3a": 4.61,
+     "nasdaq100_6a": -1.26,
+     "sp500_1h": 0.53,
+     "sp500_1a": 2.99,
+     "sp500_3a": 2.24,
+     "sp500_6a": -6.03,
+     "altin_1h": -0.35,
+     "altin_1a": -2.48,
+     "altin_3a": -2.79,
+     "altin_6a": -4.26,
+     "btc_1h": 1.8,
+     "btc_1a": -8.91,
+     "btc_3a": -2.31,
+     "btc_6a": -5.63
+    },
+    {
+     "tarih": "2015-08-28",
+     "petrol": 12.0,
+     "nasdaq100_1h": -3.34,
+     "nasdaq100_1a": -2.41,
+     "nasdaq100_3a": 8.12,
+     "nasdaq100_6a": -2.16,
+     "sp500_1h": -3.4,
+     "sp500_1a": -2.89,
+     "sp500_3a": 5.09,
+     "sp500_6a": -2.05,
+     "altin_1h": -1.1,
+     "altin_1a": 1.14,
+     "altin_3a": -6.79,
+     "altin_6a": 7.65,
+     "btc_1h": -0.47,
+     "btc_1a": 0.59,
+     "btc_3a": 54.73,
+     "btc_6a": 86.76
+    },
+    {
+     "tarih": "2015-10-08",
+     "petrol": 10.5,
+     "nasdaq100_1h": 1.56,
+     "nasdaq100_1a": 8.21,
+     "nasdaq100_3a": -1.02,
+     "nasdaq100_6a": 2.88,
+     "sp500_1h": 0.52,
+     "sp500_1a": 4.26,
+     "sp500_3a": -3.49,
+     "sp500_6a": 1.41,
+     "altin_1h": 3.77,
+     "altin_1a": -4.99,
+     "altin_3a": -3.23,
+     "altin_6a": 7.99,
+     "btc_1h": 4.96,
+     "btc_1a": 59.5,
+     "btc_3a": 89.04,
+     "btc_6a": 74.47
+    },
+    {
+     "tarih": "2016-01-27",
+     "petrol": 21.1,
+     "nasdaq100_1h": 1.04,
+     "nasdaq100_1a": 2.59,
+     "nasdaq100_3a": 6.97,
+     "nasdaq100_6a": 13.9,
+     "sp500_1h": 1.57,
+     "sp500_1a": 3.46,
+     "sp500_3a": 11.27,
+     "sp500_6a": 15.06,
+     "altin_1h": 2.26,
+     "altin_1a": 9.29,
+     "altin_3a": 11.93,
+     "altin_6a": 18.86,
+     "btc_1h": -6.34,
+     "btc_1a": 9.41,
+     "btc_3a": 12.59,
+     "btc_6a": 65.67
+    },
+    {
+     "tarih": "2016-03-04",
+     "petrol": 13.5,
+     "nasdaq100_1h": 0.76,
+     "nasdaq100_1a": 4.69,
+     "nasdaq100_3a": 4.18,
+     "nasdaq100_6a": 10.85,
+     "sp500_1h": 1.11,
+     "sp500_1a": 3.64,
+     "sp500_3a": 4.96,
+     "sp500_6a": 9.0,
+     "altin_1h": -0.88,
+     "altin_1a": -3.76,
+     "altin_3a": -2.35,
+     "altin_6a": 4.11,
+     "btc_1h": 2.62,
+     "btc_1a": 2.42,
+     "btc_3a": 38.51,
+     "btc_6a": 40.05
+    },
+    {
+     "tarih": "2016-04-11",
+     "petrol": 18.0,
+     "nasdaq100_1h": 2.48,
+     "nasdaq100_1a": -2.19,
+     "nasdaq100_3a": 2.15,
+     "nasdaq100_6a": 9.76,
+     "sp500_1h": 2.56,
+     "sp500_1a": 1.1,
+     "sp500_3a": 4.66,
+     "sp500_6a": 5.96,
+     "altin_1h": -1.84,
+     "altin_1a": 1.42,
+     "altin_3a": 7.82,
+     "altin_6a": -0.62,
+     "btc_1h": 1.45,
+     "btc_1a": 7.16,
+     "btc_3a": 53.3,
+     "btc_6a": 46.51
+    },
+    {
+     "tarih": "2016-08-17",
+     "petrol": 12.1,
+     "nasdaq100_1h": -0.46,
+     "nasdaq100_1a": 0.26,
+     "nasdaq100_3a": -0.27,
+     "nasdaq100_6a": 10.34,
+     "sp500_1h": -0.31,
+     "sp500_1a": -1.97,
+     "sp500_3a": -0.24,
+     "sp500_6a": 7.65,
+     "altin_1h": -1.36,
+     "altin_1a": -2.75,
+     "altin_3a": -8.89,
+     "altin_6a": -8.27,
+     "btc_1h": 1.22,
+     "btc_1a": 5.89,
+     "btc_3a": 29.83,
+     "btc_6a": 75.76
+    },
+    {
+     "tarih": "2016-12-02",
+     "petrol": 10.7,
+     "nasdaq100_1h": 3.3,
+     "nasdaq100_1a": 2.62,
+     "nasdaq100_3a": 13.38,
+     "nasdaq100_6a": 24.1,
+     "sp500_1h": 3.08,
+     "sp500_1a": 2.14,
+     "sp500_3a": 8.72,
+     "sp500_6a": 11.27,
+     "altin_1h": -1.34,
+     "altin_1a": -2.14,
+     "altin_3a": 4.29,
+     "altin_6a": 8.65,
+     "btc_1h": -0.66,
+     "btc_1a": 28.33,
+     "btc_3a": 63.89,
+     "btc_6a": 219.89
+    },
+    {
+     "tarih": "2018-06-26",
+     "petrol": 15.6,
+     "nasdaq100_1h": -0.76,
+     "nasdaq100_1a": 4.7,
+     "nasdaq100_3a": 7.0,
+     "nasdaq100_6a": -16.54,
+     "sp500_1h": -0.36,
+     "sp500_1a": 4.2,
+     "sp500_3a": 7.07,
+     "sp500_6a": -13.66,
+     "altin_1h": -0.4,
+     "altin_1a": -2.49,
+     "altin_3a": -4.5,
+     "altin_6a": 0.87,
+     "btc_1h": 7.15,
+     "btc_1a": 30.49,
+     "btc_3a": 5.79,
+     "btc_6a": -37.39
+    },
+    {
+     "tarih": "2019-01-09",
+     "petrol": 12.7,
+     "nasdaq100_1h": 1.03,
+     "nasdaq100_1a": 4.73,
+     "nasdaq100_3a": 15.31,
+     "nasdaq100_6a": 19.74,
+     "sp500_1h": 1.2,
+     "sp500_1a": 4.76,
+     "sp500_3a": 11.73,
+     "sp500_6a": 15.79,
+     "altin_1h": 0.18,
+     "altin_1a": 1.89,
+     "altin_3a": 1.54,
+     "altin_6a": 9.37,
+     "btc_1h": -9.42,
+     "btc_1a": -9.13,
+     "btc_3a": 31.95,
+     "btc_6a": 201.25
+    },
+    {
+     "tarih": "2019-06-24",
+     "petrol": 11.1,
+     "nasdaq100_1h": 0.58,
+     "nasdaq100_1a": 3.72,
+     "nasdaq100_3a": 1.24,
+     "nasdaq100_6a": 12.6,
+     "sp500_1h": 0.64,
+     "sp500_1a": 2.52,
+     "sp500_3a": 1.58,
+     "sp500_6a": 9.46,
+     "altin_1h": -2.03,
+     "altin_1a": 0.6,
+     "altin_3a": 7.74,
+     "altin_6a": 4.82,
+     "btc_1h": -3.89,
+     "btc_1a": -10.89,
+     "btc_3a": -11.64,
+     "btc_6a": -33.2
+    },
+    {
+     "tarih": "2020-04-02",
+     "petrol": 51.7,
+     "nasdaq100_1h": 7.9,
+     "nasdaq100_1a": 14.18,
+     "nasdaq100_3a": 35.44,
+     "nasdaq100_6a": 51.7,
+     "sp500_1h": 10.4,
+     "sp500_1a": 12.02,
+     "sp500_3a": 23.87,
+     "sp500_6a": 33.79,
+     "altin_1h": 6.8,
+     "altin_1a": 4.23,
+     "altin_3a": 10.11,
+     "altin_6a": 17.88,
+     "btc_1h": 7.48,
+     "btc_1a": 32.31,
+     "btc_3a": 34.29,
+     "btc_6a": 56.31
+    },
+    {
+     "tarih": "2020-05-11",
+     "petrol": 17.3,
+     "nasdaq100_1h": 0.35,
+     "nasdaq100_1a": 8.55,
+     "nasdaq100_3a": 19.21,
+     "nasdaq100_6a": 27.22,
+     "sp500_1h": 0.81,
+     "sp500_1a": 8.87,
+     "sp500_3a": 14.68,
+     "sp500_6a": 21.17,
+     "altin_1h": 2.15,
+     "altin_1a": 1.5,
+     "altin_3a": 20.31,
+     "altin_6a": 9.38,
+     "btc_1h": 13.08,
+     "btc_1a": 14.74,
+     "btc_3a": 38.09,
+     "btc_6a": 78.25
+    },
+    {
+     "tarih": "2020-09-17",
+     "petrol": 10.0,
+     "nasdaq100_1h": -1.66,
+     "nasdaq100_1a": 6.96,
+     "nasdaq100_3a": 15.08,
+     "nasdaq100_6a": 15.42,
+     "sp500_1h": -3.29,
+     "sp500_1a": 3.78,
+     "sp500_3a": 10.89,
+     "sp500_6a": 16.64,
+     "altin_1h": -3.74,
+     "altin_1a": -2.23,
+     "altin_3a": -3.05,
+     "altin_6a": -11.15,
+     "btc_1h": -1.73,
+     "btc_1a": 3.74,
+     "btc_3a": 108.29,
+     "btc_6a": 428.44
+    },
+    {
+     "tarih": "2021-08-27",
+     "petrol": 10.6,
+     "nasdaq100_1h": 1.42,
+     "nasdaq100_1a": -0.67,
+     "nasdaq100_3a": 3.84,
+     "nasdaq100_6a": -8.06,
+     "sp500_1h": 0.58,
+     "sp500_1a": -1.2,
+     "sp500_3a": 1.89,
+     "sp500_6a": -2.77,
+     "altin_1h": 0.78,
+     "altin_1a": -3.73,
+     "altin_3a": -1.87,
+     "altin_6a": 3.74,
+     "btc_1h": 1.97,
+     "btc_1a": -11.92,
+     "btc_3a": 9.2,
+     "btc_6a": -20.07
+    },
+    {
+     "tarih": "2021-12-08",
+     "petrol": 10.7,
+     "nasdaq100_1h": -0.64,
+     "nasdaq100_1a": -4.89,
+     "nasdaq100_3a": -16.18,
+     "nasdaq100_6a": -23.05,
+     "sp500_1h": 0.18,
+     "sp500_1a": -0.51,
+     "sp500_3a": -9.0,
+     "sp500_6a": -12.45,
+     "altin_1h": -1.18,
+     "altin_1a": 0.67,
+     "altin_3a": 11.35,
+     "altin_6a": 3.98,
+     "btc_1h": -3.18,
+     "btc_1a": -17.71,
+     "btc_3a": -16.87,
+     "btc_6a": -40.18
+    },
+    {
+     "tarih": "2022-03-01",
+     "petrol": 12.5,
+     "nasdaq100_1h": -5.27,
+     "nasdaq100_1a": 5.94,
+     "nasdaq100_3a": -9.74,
+     "nasdaq100_6a": -11.88,
+     "sp500_1h": -3.15,
+     "sp500_1a": 5.21,
+     "sp500_3a": -4.04,
+     "sp500_6a": -7.43,
+     "altin_1h": 5.12,
+     "altin_1a": 0.28,
+     "altin_3a": -5.2,
+     "altin_6a": -10.67,
+     "btc_1h": -12.66,
+     "btc_1a": 2.67,
+     "btc_3a": -28.32,
+     "btc_6a": -55.37
+    },
+    {
+     "tarih": "2022-04-14",
+     "petrol": 11.2,
+     "nasdaq100_1h": -1.24,
+     "nasdaq100_1a": -10.84,
+     "nasdaq100_3a": -15.29,
+     "nasdaq100_6a": -20.58,
+     "sp500_1h": 0.02,
+     "sp500_1a": -8.39,
+     "sp500_3a": -13.71,
+     "sp500_6a": -16.45,
+     "altin_1h": -1.35,
+     "altin_1a": -8.44,
+     "altin_3a": -13.63,
+     "altin_6a": -15.08,
+     "btc_1h": 1.48,
+     "btc_1a": -24.63,
+     "btc_3a": -48.49,
+     "btc_6a": -51.46
+    },
+    {
+     "tarih": "2022-10-04",
+     "petrol": 10.1,
+     "nasdaq100_1h": -6.83,
+     "nasdaq100_1a": -7.7,
+     "nasdaq100_3a": -6.22,
+     "nasdaq100_6a": 13.1,
+     "sp500_1h": -5.33,
+     "sp500_1a": -1.87,
+     "sp500_3a": 0.88,
+     "sp500_6a": 8.17,
+     "altin_1h": -2.57,
+     "altin_1a": -5.76,
+     "altin_3a": 6.68,
+     "altin_6a": 17.78,
+     "btc_1h": -6.32,
+     "btc_1a": -0.62,
+     "btc_3a": -17.98,
+     "btc_6a": 38.51
+    },
+    {
+     "tarih": "2023-04-03",
+     "petrol": 10.3,
+     "nasdaq100_1h": -0.74,
+     "nasdaq100_1a": -0.9,
+     "nasdaq100_3a": 15.67,
+     "nasdaq100_6a": 12.85,
+     "sp500_1h": -0.37,
+     "sp500_1a": -0.82,
+     "sp500_3a": 8.03,
+     "sp500_6a": 3.97,
+     "altin_1h": 0.17,
+     "altin_1a": 1.83,
+     "altin_3a": -3.54,
+     "altin_6a": -7.66,
+     "btc_1h": 6.7,
+     "btc_1a": 4.38,
+     "btc_3a": 12.11,
+     "btc_6a": -0.93
+    },
+    {
+     "tarih": "2024-10-07",
+     "petrol": 13.1,
+     "nasdaq100_1h": 3.22,
+     "nasdaq100_1a": 4.95,
+     "nasdaq100_3a": 8.88,
+     "nasdaq100_6a": -11.97,
+     "sp500_1h": 2.88,
+     "sp500_1a": 4.09,
+     "sp500_3a": 4.91,
+     "sp500_6a": -11.13,
+     "altin_1h": -0.02,
+     "altin_1a": 0.39,
+     "altin_3a": -0.7,
+     "altin_6a": 11.54,
+     "btc_1h": 6.12,
+     "btc_1a": 21.53,
+     "btc_3a": 64.02,
+     "btc_6a": 27.31
+    },
+    {
+     "tarih": "2025-06-13",
+     "petrol": 13.1,
+     "nasdaq100_1h": -0.02,
+     "nasdaq100_1a": 5.31,
+     "nasdaq100_3a": 11.38,
+     "nasdaq100_6a": 16.48,
+     "sp500_1h": -0.15,
+     "sp500_1a": 4.73,
+     "sp500_3a": 10.16,
+     "sp500_6a": 14.23,
+     "altin_1h": -1.94,
+     "altin_1a": -2.57,
+     "altin_3a": 6.77,
+     "altin_6a": 25.36,
+     "btc_1h": -2.62,
+     "btc_1a": 12.28,
+     "btc_3a": 9.44,
+     "btc_6a": -14.91
+    },
+    {
+     "tarih": "2026-01-14",
+     "petrol": 10.4,
+     "nasdaq100_1h": -0.55,
+     "nasdaq100_1a": -2.88,
+     "nasdaq100_3a": 2.9,
+     "nasdaq100_6a": 15.85,
+     "sp500_1h": -0.74,
+     "sp500_1a": -1.31,
+     "sp500_3a": 1.39,
+     "sp500_6a": 9.32,
+     "altin_1h": 4.35,
+     "altin_1a": 8.86,
+     "altin_3a": 4.05,
+     "altin_6a": -12.6,
+     "btc_1h": -7.79,
+     "btc_1a": -28.96,
+     "btc_3a": -22.83,
+     "btc_6a": -33.24
+    },
+    {
+     "tarih": "2026-03-03",
+     "petrol": 13.5,
+     "nasdaq100_1h": 0.96,
+     "nasdaq100_1a": -2.73,
+     "nasdaq100_3a": 24.03,
+     "nasdaq100_6a": 17.63,
+     "sp500_1h": -0.52,
+     "sp500_1a": -3.43,
+     "sp500_3a": 11.64,
+     "sp500_6a": 11.95,
+     "altin_1h": 2.31,
+     "altin_1a": -8.67,
+     "altin_3a": -11.78,
+     "altin_6a": -14.19,
+     "btc_1h": 2.39,
+     "btc_1a": -2.06,
+     "btc_3a": -2.33,
+     "btc_6a": 13.34
+    },
+    {
+     "tarih": "2026-04-24",
+     "petrol": 14.6,
+     "nasdaq100_1h": 1.49,
+     "nasdaq100_1a": 7.98,
+     "nasdaq100_3a": 3.02,
+     "nasdaq100_6a": 6.06,
+     "sp500_1h": 0.91,
+     "sp500_1a": 4.3,
+     "sp500_3a": 3.45,
+     "sp500_6a": 6.4,
+     "altin_1h": -2.03,
+     "altin_1a": -4.59,
+     "altin_3a": -14.13,
+     "altin_6a": -15.46,
+     "btc_1h": 0.93,
+     "btc_1a": -0.61,
+     "btc_3a": -17.24,
+     "btc_6a": 4.67
+    },
+    {
+     "tarih": "2026-07-13",
+     "petrol": 13.8,
+     "nasdaq100_1h": -2.25,
+     "nasdaq100_1a": 1.64,
+     "nasdaq100_3a": 4.79,
+     "sp500_1h": -0.96,
+     "sp500_1a": 3.1,
+     "sp500_3a": 3.88,
+     "altin_1h": 0.25,
+     "altin_1a": 11.53,
+     "altin_3a": 4.62,
+     "btc_1h": 4.81,
+     "btc_1a": 1.87,
+     "btc_3a": 31.37
+    },
+    {
+     "tarih": "2026-09-02",
+     "petrol": 10.4,
+     "nasdaq100_1h": 0.95,
+     "nasdaq100_1a": 5.71,
+     "sp500_1h": -0.39,
+     "sp500_1a": 0.73,
+     "altin_1h": 1.04,
+     "altin_1a": -5.72,
+     "btc_1h": 1.24,
+     "btc_1a": 9.31
+    },
+    {
+     "tarih": "2026-10-19",
+     "petrol": 15.8,
+     "nasdaq100_1h": -0.87,
+     "sp500_1h": -0.18,
+     "altin_1h": -2.93,
+     "btc_1h": -2.26
+    }
+   ]
+  },
+  "hafta_dusus_10": {
+   "olay_sayisi": 80,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 80,
+      "ortalama": 1.08,
+      "ortanca": 1.11,
+      "pozitif": 0.613,
+      "guven": [
+       0.503,
+       0.712
+      ],
+      "en_kotu": -8.91,
+      "en_iyi": 13.56,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 80,
+      "ortalama": 2.05,
+      "ortanca": 2.23,
+      "pozitif": 0.688,
+      "guven": [
+       0.579,
+       0.778
+      ],
+      "en_kotu": -27.04,
+      "en_iyi": 19.62,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 78,
+      "ortalama": 4.89,
+      "ortanca": 6.58,
+      "pozitif": 0.654,
+      "guven": [
+       0.543,
+       0.75
+      ],
+      "en_kotu": -32.88,
+      "en_iyi": 38.13,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 77,
+      "ortalama": 10.06,
+      "ortanca": 11.75,
+      "pozitif": 0.74,
+      "guven": [
+       0.633,
+       0.825
+      ],
+      "en_kotu": -51.55,
+      "en_iyi": 67.94,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 80,
+      "ortalama": 0.91,
+      "ortanca": 1.1,
+      "pozitif": 0.675,
+      "guven": [
+       0.566,
+       0.768
+      ],
+      "en_kotu": -6.63,
+      "en_iyi": 6.9,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 80,
+      "ortalama": 1.58,
+      "ortanca": 2.16,
+      "pozitif": 0.7,
+      "guven": [
+       0.592,
+       0.789
+      ],
+      "en_kotu": -23.88,
+      "en_iyi": 12.53,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 78,
+      "ortalama": 3.02,
+      "ortanca": 3.82,
+      "pozitif": 0.679,
+      "guven": [
+       0.57,
+       0.773
+      ],
+      "en_kotu": -27.18,
+      "en_iyi": 23.75,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 77,
+      "ortalama": 6.2,
+      "ortanca": 8.61,
+      "pozitif": 0.74,
+      "guven": [
+       0.633,
+       0.825
+      ],
+      "en_kotu": -36.79,
+      "en_iyi": 32.35,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 55,
+      "ortalama": 0.74,
+      "ortanca": 0.48,
+      "pozitif": 0.564,
+      "guven": [
+       0.433,
+       0.686
+      ],
+      "en_kotu": -7.11,
+      "en_iyi": 15.43,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 55,
+      "ortalama": 1.43,
+      "ortanca": 1.83,
+      "pozitif": 0.673,
+      "guven": [
+       0.541,
+       0.782
+      ],
+      "en_kotu": -17.89,
+      "en_iyi": 14.31,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 53,
+      "ortalama": 3.91,
+      "ortanca": 4.27,
+      "pozitif": 0.698,
+      "guven": [
+       0.565,
+       0.805
+      ],
+      "en_kotu": -17.99,
+      "en_iyi": 18.67,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 52,
+      "ortalama": 7.7,
+      "ortanca": 7.63,
+      "pozitif": 0.75,
+      "guven": [
+       0.618,
+       0.848
+      ],
+      "en_kotu": -13.72,
+      "en_iyi": 35.15,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 33,
+      "ortalama": -1.01,
+      "ortanca": 0.11,
+      "pozitif": 0.515,
+      "guven": [
+       0.352,
+       0.675
+      ],
+      "en_kotu": -30.0,
+      "en_iyi": 21.16,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 33,
+      "ortalama": 3.29,
+      "ortanca": 4.78,
+      "pozitif": 0.636,
+      "guven": [
+       0.466,
+       0.778
+      ],
+      "en_kotu": -47.89,
+      "en_iyi": 45.37,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 31,
+      "ortalama": 18.05,
+      "ortanca": 3.61,
+      "pozitif": 0.581,
+      "guven": [
+       0.408,
+       0.736
+      ],
+      "en_kotu": -43.31,
+      "en_iyi": 149.04,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 30,
+      "ortalama": 57.65,
+      "ortanca": 37.7,
+      "pozitif": 0.667,
+      "guven": [
+       0.488,
+       0.808
+      ],
+      "en_kotu": -44.23,
+      "en_iyi": 441.12,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "2008-12-03",
+     "petrol": -13.7,
+     "nasdaq100_1h": 4.82,
+     "nasdaq100_1a": 8.36,
+     "nasdaq100_3a": -4.79,
+     "nasdaq100_6a": 26.52,
+     "sp500_1h": 3.27,
+     "sp500_1a": 7.01,
+     "sp500_3a": -18.13,
+     "sp500_6a": 7.01,
+     "altin_1h": 4.98,
+     "altin_1a": 14.31,
+     "altin_3a": 17.85,
+     "altin_6a": 25.46
+    },
+    {
+     "tarih": "2009-01-09",
+     "petrol": -11.9,
+     "nasdaq100_1h": -2.03,
+     "nasdaq100_1a": 4.45,
+     "nasdaq100_3a": 9.59,
+     "nasdaq100_6a": 16.09,
+     "sp500_1h": -4.52,
+     "sp500_1a": -2.44,
+     "sp500_3a": -3.8,
+     "sp500_6a": -1.26,
+     "altin_1h": -1.76,
+     "altin_1a": 6.98,
+     "altin_3a": 3.27,
+     "altin_6a": 6.78
+    },
+    {
+     "tarih": "2009-07-06",
+     "petrol": -10.4,
+     "nasdaq100_1h": 0.46,
+     "nasdaq100_1a": 12.04,
+     "nasdaq100_3a": 16.28,
+     "nasdaq100_6a": 30.93,
+     "sp500_1h": 0.26,
+     "sp500_1a": 11.57,
+     "sp500_3a": 15.77,
+     "sp500_6a": 26.07,
+     "altin_1h": -0.19,
+     "altin_1a": 4.35,
+     "altin_3a": 10.03,
+     "altin_6a": 20.96
+    },
+    {
+     "tarih": "2010-05-07",
+     "petrol": -12.7,
+     "nasdaq100_1h": 3.12,
+     "nasdaq100_1a": -0.94,
+     "nasdaq100_3a": 2.89,
+     "nasdaq100_6a": 18.24,
+     "sp500_1h": 2.23,
+     "sp500_1a": -4.14,
+     "sp500_3a": 0.97,
+     "sp500_6a": 10.35,
+     "altin_1h": 1.44,
+     "altin_1a": 0.51,
+     "altin_3a": -0.55,
+     "altin_6a": 15.48
+    },
+    {
+     "tarih": "2011-05-11",
+     "petrol": -11.5,
+     "nasdaq100_1h": -1.26,
+     "nasdaq100_1a": -7.19,
+     "nasdaq100_3a": -13.37,
+     "nasdaq100_6a": -3.3,
+     "sp500_1h": -0.1,
+     "sp500_1a": -5.3,
+     "sp500_3a": -16.49,
+     "sp500_6a": -8.42,
+     "altin_1h": -0.37,
+     "altin_1a": 1.83,
+     "altin_3a": 18.67,
+     "altin_6a": 19.31
+    },
+    {
+     "tarih": "2011-08-04",
+     "petrol": -11.0,
+     "nasdaq100_1h": -1.82,
+     "nasdaq100_1a": -1.78,
+     "nasdaq100_3a": 7.27,
+     "nasdaq100_6a": 13.08,
+     "sp500_1h": -2.29,
+     "sp500_1a": -2.17,
+     "sp500_3a": 5.09,
+     "sp500_6a": 10.46,
+     "altin_1h": 5.59,
+     "altin_1a": 13.13,
+     "altin_3a": 6.52,
+     "altin_6a": 6.07
+    },
+    {
+     "tarih": "2011-09-22",
+     "petrol": -10.2,
+     "nasdaq100_1h": 0.6,
+     "nasdaq100_1a": 6.93,
+     "nasdaq100_3a": 3.76,
+     "nasdaq100_6a": 25.03,
+     "sp500_1h": 2.73,
+     "sp500_1a": 9.62,
+     "sp500_3a": 11.02,
+     "sp500_6a": 23.3,
+     "altin_1h": -7.11,
+     "altin_1a": -5.99,
+     "altin_3a": -7.49,
+     "altin_6a": -5.57
+    },
+    {
+     "tarih": "2014-11-28",
+     "petrol": -13.8,
+     "nasdaq100_1h": -0.6,
+     "nasdaq100_1a": -0.55,
+     "nasdaq100_3a": 2.37,
+     "nasdaq100_6a": 3.93,
+     "sp500_1h": 0.38,
+     "sp500_1a": 1.03,
+     "sp500_3a": 1.79,
+     "sp500_6a": 1.93,
+     "altin_1h": 1.27,
+     "altin_1a": 1.71,
+     "altin_3a": 3.18,
+     "altin_6a": 1.21,
+     "btc_1h": 0.11,
+     "btc_1a": -15.73,
+     "btc_3a": -32.57,
+     "btc_6a": -37.02
+    },
+    {
+     "tarih": "2015-01-06",
+     "petrol": -11.4,
+     "nasdaq100_1h": 1.35,
+     "nasdaq100_1a": 3.54,
+     "nasdaq100_3a": 5.67,
+     "nasdaq100_6a": 7.74,
+     "sp500_1h": 1.02,
+     "sp500_1a": 2.99,
+     "sp500_3a": 3.68,
+     "sp500_6a": 3.93,
+     "altin_1h": 1.23,
+     "altin_1a": 3.5,
+     "altin_3a": -0.71,
+     "altin_6a": -5.49,
+     "btc_1h": -21.08,
+     "btc_1a": -24.14,
+     "btc_3a": -11.53,
+     "btc_6a": -6.98
+    },
+    {
+     "tarih": "2015-03-16",
+     "petrol": -12.1,
+     "nasdaq100_1h": 1.72,
+     "nasdaq100_1a": 1.24,
+     "nasdaq100_3a": 1.43,
+     "nasdaq100_6a": -1.41,
+     "sp500_1h": 1.12,
+     "sp500_1a": 1.22,
+     "sp500_3a": 0.16,
+     "sp500_6a": -6.16,
+     "altin_1h": 3.01,
+     "altin_1a": 4.18,
+     "altin_3a": 2.77,
+     "altin_6a": -3.95,
+     "btc_1h": -8.21,
+     "btc_1a": -22.97,
+     "btc_3a": -18.5,
+     "btc_6a": -20.63
+    },
+    {
+     "tarih": "2015-07-06",
+     "petrol": -10.0,
+     "nasdaq100_1h": 1.72,
+     "nasdaq100_1a": 4.15,
+     "nasdaq100_3a": -1.97,
+     "nasdaq100_6a": 1.79,
+     "sp500_1h": 1.49,
+     "sp500_1a": 1.5,
+     "sp500_3a": -3.95,
+     "sp500_6a": -2.71,
+     "altin_1h": -1.51,
+     "altin_1a": -7.43,
+     "altin_3a": -2.97,
+     "altin_6a": -8.34,
+     "btc_1h": 8.56,
+     "btc_1a": 4.78,
+     "btc_3a": -10.65,
+     "btc_6a": 60.98
+    },
+    {
+     "tarih": "2015-12-10",
+     "petrol": -10.5,
+     "nasdaq100_1h": -0.97,
+     "nasdaq100_1a": -8.02,
+     "nasdaq100_3a": -7.67,
+     "nasdaq100_6a": -2.81,
+     "sp500_1h": -0.5,
+     "sp500_1a": -6.34,
+     "sp500_3a": -3.05,
+     "sp500_6a": 3.08,
+     "altin_1h": -2.08,
+     "altin_1a": 2.3,
+     "altin_3a": 18.54,
+     "altin_6a": 18.37,
+     "btc_1h": 9.77,
+     "btc_1a": 7.73,
+     "btc_3a": 0.4,
+     "btc_6a": 38.31
+    },
+    {
+     "tarih": "2016-01-20",
+     "petrol": -12.3,
+     "nasdaq100_1h": -0.18,
+     "nasdaq100_1a": 0.67,
+     "nasdaq100_3a": 9.77,
+     "nasdaq100_6a": 12.59,
+     "sp500_1h": 1.27,
+     "sp500_1a": 3.14,
+     "sp500_3a": 13.07,
+     "sp500_6a": 16.87,
+     "altin_1h": 0.81,
+     "altin_1a": 11.14,
+     "altin_3a": 13.2,
+     "altin_6a": 19.12,
+     "btc_1h": -6.01,
+     "btc_1a": 0.13,
+     "btc_3a": 5.04,
+     "btc_6a": 58.41
+    },
+    {
+     "tarih": "2016-03-29",
+     "petrol": -11.0,
+     "nasdaq100_1h": 0.07,
+     "nasdaq100_1a": -2.32,
+     "nasdaq100_3a": -3.97,
+     "nasdaq100_6a": 8.93,
+     "sp500_1h": -0.48,
+     "sp500_1a": 1.01,
+     "sp500_3a": -0.92,
+     "sp500_6a": 5.11,
+     "altin_1h": -0.58,
+     "altin_1a": 2.42,
+     "altin_3a": 6.45,
+     "altin_6a": 7.31,
+     "btc_1h": 1.8,
+     "btc_1a": 7.8,
+     "btc_3a": 55.34,
+     "btc_6a": 45.53
+    },
+    {
+     "tarih": "2016-11-03",
+     "petrol": -10.2,
+     "nasdaq100_1h": 1.45,
+     "nasdaq100_1a": 1.29,
+     "nasdaq100_3a": 10.01,
+     "nasdaq100_6a": 20.24,
+     "sp500_1h": 3.77,
+     "sp500_1a": 4.95,
+     "sp500_3a": 9.2,
+     "sp500_6a": 14.4,
+     "altin_1h": -2.81,
+     "altin_1a": -9.75,
+     "altin_3a": -6.56,
+     "altin_6a": -5.81,
+     "btc_1h": 3.9,
+     "btc_1a": 11.97,
+     "btc_3a": 46.91,
+     "btc_6a": 123.27
+    },
+    {
+     "tarih": "2017-03-14",
+     "petrol": -10.3,
+     "nasdaq100_1h": -0.92,
+     "nasdaq100_1a": -0.53,
+     "nasdaq100_3a": 6.87,
+     "nasdaq100_6a": 11.4,
+     "sp500_1h": -0.91,
+     "sp500_1a": -1.54,
+     "sp500_3a": 3.17,
+     "sp500_6a": 5.54,
+     "altin_1h": 3.68,
+     "altin_1a": 6.99,
+     "altin_3a": 5.32,
+     "altin_6a": 10.49,
+     "btc_1h": -9.63,
+     "btc_1a": -5.7,
+     "btc_3a": 119.11,
+     "btc_6a": 233.13
+    },
+    {
+     "tarih": "2018-11-13",
+     "petrol": -10.5,
+     "nasdaq100_1h": -4.45,
+     "nasdaq100_1a": -0.92,
+     "nasdaq100_3a": 2.69,
+     "nasdaq100_6a": 8.36,
+     "sp500_1h": -2.95,
+     "sp500_1a": -2.63,
+     "sp500_3a": 0.83,
+     "sp500_6a": 4.12,
+     "altin_1h": 1.65,
+     "altin_1a": 3.63,
+     "altin_3a": 9.17,
+     "altin_6a": 7.96,
+     "btc_1h": -30.0,
+     "btc_1a": -47.89,
+     "btc_3a": -42.55,
+     "btc_6a": 25.71
+    },
+    {
+     "tarih": "2018-12-20",
+     "petrol": -13.4,
+     "nasdaq100_1h": 0.72,
+     "nasdaq100_1a": 8.67,
+     "nasdaq100_3a": 20.02,
+     "nasdaq100_6a": 23.94,
+     "sp500_1h": 0.87,
+     "sp500_1a": 8.24,
+     "sp500_3a": 15.7,
+     "sp500_6a": 19.73,
+     "altin_1h": 1.08,
+     "altin_1a": 1.4,
+     "altin_3a": 3.36,
+     "altin_6a": 10.23,
+     "btc_1h": -11.6,
+     "btc_1a": -9.82,
+     "btc_3a": -2.54,
+     "btc_6a": 130.43
+    },
+    {
+     "tarih": "2019-06-05",
+     "petrol": -12.4,
+     "nasdaq100_1h": 3.48,
+     "nasdaq100_1a": 8.59,
+     "nasdaq100_3a": 6.9,
+     "nasdaq100_6a": 14.9,
+     "sp500_1h": 1.9,
+     "sp500_1a": 5.81,
+     "sp500_3a": 3.95,
+     "sp500_6a": 10.14,
+     "altin_1h": 0.27,
+     "altin_1a": 5.15,
+     "altin_3a": 16.71,
+     "altin_6a": 10.97,
+     "btc_1h": 4.11,
+     "btc_1a": 40.31,
+     "btc_3a": 35.41,
+     "btc_6a": -7.31
+    },
+    {
+     "tarih": "2019-08-07",
+     "petrol": -12.6,
+     "nasdaq100_1h": -0.82,
+     "nasdaq100_1a": 3.98,
+     "nasdaq100_3a": 8.53,
+     "nasdaq100_6a": 24.04,
+     "sp500_1h": -1.5,
+     "sp500_1a": 3.28,
+     "sp500_3a": 6.69,
+     "sp500_6a": 15.63,
+     "altin_1h": 0.57,
+     "altin_1a": -0.07,
+     "altin_3a": -1.13,
+     "altin_6a": 3.35,
+     "btc_1h": -15.83,
+     "btc_1a": -13.3,
+     "btc_3a": -21.61,
+     "btc_6a": -19.5
+    },
+    {
+     "tarih": "2020-02-27",
+     "petrol": -12.3,
+     "nasdaq100_1h": 2.79,
+     "nasdaq100_1a": -10.05,
+     "nasdaq100_3a": 11.62,
+     "nasdaq100_6a": 41.36,
+     "sp500_1h": 1.52,
+     "sp500_1a": -14.68,
+     "sp500_3a": 1.71,
+     "sp500_6a": 16.98,
+     "altin_1h": 1.61,
+     "altin_1a": -0.98,
+     "altin_3a": 4.47,
+     "altin_6a": 17.84,
+     "btc_1h": 3.35,
+     "btc_1a": -28.94,
+     "btc_3a": 8.44,
+     "btc_6a": 28.9
+    },
+    {
+     "tarih": "2020-04-13",
+     "petrol": -14.7,
+     "nasdaq100_1h": 4.73,
+     "nasdaq100_1a": 8.01,
+     "nasdaq100_3a": 27.24,
+     "nasdaq100_6a": 45.07,
+     "sp500_1h": 2.23,
+     "sp500_1a": 2.11,
+     "sp500_3a": 14.25,
+     "sp500_6a": 27.98,
+     "altin_1h": -2.48,
+     "altin_1a": -1.77,
+     "altin_3a": 3.97,
+     "altin_6a": 10.55,
+     "btc_1h": 0.54,
+     "btc_1a": 35.43,
+     "btc_3a": 35.04,
+     "btc_6a": 68.81
+    },
+    {
+     "tarih": "2020-09-08",
+     "petrol": -13.8,
+     "nasdaq100_1h": 3.35,
+     "nasdaq100_1a": 4.36,
+     "nasdaq100_3a": 14.16,
+     "nasdaq100_6a": 15.6,
+     "sp500_1h": 2.08,
+     "sp500_1a": 3.45,
+     "sp500_3a": 11.12,
+     "sp500_6a": 16.32,
+     "altin_1h": 1.18,
+     "altin_1a": -2.48,
+     "altin_3a": -3.51,
+     "altin_6a": -11.65,
+     "btc_1h": 6.57,
+     "btc_1a": 7.74,
+     "btc_3a": 80.83,
+     "btc_6a": 441.12
+    },
+    {
+     "tarih": "2020-10-29",
+     "petrol": -11.2,
+     "nasdaq100_1h": 6.41,
+     "nasdaq100_1a": 7.99,
+     "nasdaq100_3a": 16.31,
+     "nasdaq100_6a": 23.08,
+     "sp500_1h": 6.05,
+     "sp500_1a": 9.92,
+     "sp500_3a": 14.42,
+     "sp500_6a": 27.23,
+     "altin_1h": 4.22,
+     "altin_1a": -4.61,
+     "altin_3a": -1.61,
+     "altin_6a": -5.34,
+     "btc_1h": 15.94,
+     "btc_1a": 31.85,
+     "btc_3a": 149.04,
+     "btc_6a": 298.54
+    },
+    {
+     "tarih": "2021-03-23",
+     "petrol": -10.9,
+     "nasdaq100_1h": -0.93,
+     "nasdaq100_1a": 5.72,
+     "nasdaq100_3a": 9.62,
+     "nasdaq100_6a": 15.44,
+     "sp500_1h": 1.23,
+     "sp500_1a": 5.74,
+     "sp500_3a": 8.59,
+     "sp500_6a": 11.35,
+     "altin_1h": -2.39,
+     "altin_1a": 3.3,
+     "altin_3a": 3.03,
+     "altin_6a": 3.08,
+     "btc_1h": 7.63,
+     "btc_1a": -5.44,
+     "btc_3a": -40.62,
+     "btc_6a": -25.66
+    },
+    {
+     "tarih": "2021-07-19",
+     "petrol": -10.5,
+     "nasdaq100_1h": 3.96,
+     "nasdaq100_1a": 2.12,
+     "nasdaq100_3a": 5.17,
+     "nasdaq100_6a": 7.3,
+     "sp500_1h": 3.85,
+     "sp500_1a": 3.33,
+     "sp500_3a": 5.35,
+     "sp500_6a": 9.5,
+     "altin_1h": -0.55,
+     "altin_1a": -1.37,
+     "altin_3a": -2.4,
+     "altin_6a": 0.4,
+     "btc_1h": 21.16,
+     "btc_1a": 45.37,
+     "btc_3a": 101.27,
+     "btc_6a": 37.1
+    },
+    {
+     "tarih": "2021-11-30",
+     "petrol": -15.6,
+     "nasdaq100_1h": 1.18,
+     "nasdaq100_1a": 1.82,
+     "nasdaq100_3a": -13.2,
+     "nasdaq100_6a": -21.65,
+     "sp500_1h": 2.62,
+     "sp500_1a": 4.64,
+     "sp500_3a": -5.71,
+     "sp500_6a": -9.52,
+     "altin_1h": 0.63,
+     "altin_1a": 2.28,
+     "altin_3a": 9.6,
+     "altin_6a": 3.9,
+     "btc_1h": -11.06,
+     "btc_1a": -17.24,
+     "btc_3a": -22.19,
+     "btc_6a": -44.23
+    },
+    {
+     "tarih": "2022-03-14",
+     "petrol": -13.4,
+     "nasdaq100_1h": 10.19,
+     "nasdaq100_1a": 8.97,
+     "nasdaq100_3a": -13.48,
+     "nasdaq100_6a": -2.35,
+     "sp500_1h": 6.9,
+     "sp500_1a": 6.55,
+     "sp500_3a": -10.15,
+     "sp500_6a": -1.5,
+     "altin_1h": -1.6,
+     "altin_1a": 1.22,
+     "altin_3a": -6.58,
+     "altin_6a": -11.23,
+     "btc_1h": 3.56,
+     "btc_1a": 3.78,
+     "btc_3a": -43.31,
+     "btc_6a": -43.6
+    },
+    {
+     "tarih": "2022-06-23",
+     "petrol": -10.0,
+     "nasdaq100_1h": -1.66,
+     "nasdaq100_1a": 5.97,
+     "nasdaq100_3a": -1.68,
+     "nasdaq100_6a": -6.34,
+     "sp500_1h": -0.27,
+     "sp500_1a": 4.37,
+     "sp500_3a": -0.99,
+     "sp500_6a": 0.7,
+     "altin_1h": -1.23,
+     "altin_1a": -5.6,
+     "altin_3a": -8.13,
+     "altin_6a": -1.89,
+     "btc_1h": -6.17,
+     "btc_1a": 6.54,
+     "btc_3a": -7.93,
+     "btc_6a": -20.18
+    },
+    {
+     "tarih": "2022-09-26",
+     "petrol": -10.4,
+     "nasdaq100_1h": -0.22,
+     "nasdaq100_1a": 1.35,
+     "nasdaq100_3a": -2.39,
+     "nasdaq100_6a": 12.61,
+     "sp500_1h": 0.64,
+     "sp500_1a": 4.8,
+     "sp500_3a": 5.19,
+     "sp500_6a": 8.82,
+     "altin_1h": 4.2,
+     "altin_1a": 2.19,
+     "altin_3a": 10.46,
+     "altin_6a": 19.62,
+     "btc_1h": 2.09,
+     "btc_1a": 8.05,
+     "btc_3a": -11.98,
+     "btc_6a": 41.19
+    },
+    {
+     "tarih": "2022-11-18",
+     "petrol": -10.2,
+     "nasdaq100_1h": 0.68,
+     "nasdaq100_1a": -3.71,
+     "nasdaq100_3a": 5.83,
+     "nasdaq100_6a": 18.21,
+     "sp500_1h": 1.53,
+     "sp500_1a": -2.85,
+     "sp500_3a": 2.87,
+     "sp500_6a": 5.72,
+     "altin_1h": -0.02,
+     "altin_1a": 2.61,
+     "altin_3a": 5.46,
+     "altin_6a": 12.95,
+     "btc_1h": -1.05,
+     "btc_1a": 0.36,
+     "btc_3a": 47.12,
+     "btc_6a": 61.04
+    },
+    {
+     "tarih": "2023-03-15",
+     "petrol": -12.0,
+     "nasdaq100_1h": 2.58,
+     "nasdaq100_1a": 6.76,
+     "nasdaq100_3a": 22.48,
+     "nasdaq100_6a": 25.28,
+     "sp500_1h": 1.16,
+     "sp500_1a": 6.31,
+     "sp500_3a": 12.35,
+     "sp500_6a": 14.79,
+     "altin_1h": 0.95,
+     "altin_1a": 4.38,
+     "altin_3a": 1.95,
+     "altin_6a": 0.06,
+     "btc_1h": 12.03,
+     "btc_1a": 25.06,
+     "btc_3a": 3.07,
+     "btc_6a": 7.6
+    },
+    {
+     "tarih": "2023-10-05",
+     "petrol": -10.2,
+     "nasdaq100_1h": 3.13,
+     "nasdaq100_1a": 2.56,
+     "nasdaq100_3a": 10.59,
+     "nasdaq100_6a": 21.43,
+     "sp500_1h": 2.15,
+     "sp500_1a": 2.35,
+     "sp500_3a": 10.11,
+     "sp500_6a": 20.88,
+     "altin_1h": 2.8,
+     "altin_1a": 9.14,
+     "altin_3a": 11.91,
+     "altin_6a": 26.02,
+     "btc_1h": -2.4,
+     "btc_1a": 27.96,
+     "btc_3a": 61.15,
+     "btc_6a": 149.89
+    },
+    {
+     "tarih": "2023-12-06",
+     "petrol": -11.1,
+     "nasdaq100_1h": 4.9,
+     "nasdaq100_1a": 3.28,
+     "nasdaq100_3a": 14.12,
+     "nasdaq100_6a": 20.57,
+     "sp500_1h": 3.47,
+     "sp500_1a": 3.25,
+     "sp500_3a": 12.21,
+     "sp500_6a": 17.69,
+     "altin_1h": -2.47,
+     "altin_1a": 0.09,
+     "altin_3a": 5.39,
+     "altin_6a": 16.0,
+     "btc_1h": -1.96,
+     "btc_1a": 0.95,
+     "btc_3a": 51.11,
+     "btc_6a": 62.49
+    },
+    {
+     "tarih": "2025-04-04",
+     "petrol": -10.5,
+     "nasdaq100_1h": 7.43,
+     "nasdaq100_1a": 15.55,
+     "nasdaq100_3a": 31.44,
+     "nasdaq100_6a": 42.46,
+     "sp500_1h": 5.7,
+     "sp500_1a": 12.07,
+     "sp500_3a": 23.75,
+     "sp500_6a": 32.35,
+     "altin_1h": 6.89,
+     "altin_1a": 6.85,
+     "altin_3a": 10.25,
+     "altin_6a": 28.78,
+     "btc_1h": -0.52,
+     "btc_1a": 12.49,
+     "btc_3a": 28.85,
+     "btc_6a": 45.83
+    },
+    {
+     "tarih": "2025-06-24",
+     "petrol": -13.4,
+     "nasdaq100_1h": 1.3,
+     "nasdaq100_1a": 4.64,
+     "nasdaq100_3a": 10.77,
+     "nasdaq100_6a": 15.31,
+     "sp500_1h": 1.74,
+     "sp500_1a": 4.45,
+     "sp500_3a": 9.27,
+     "sp500_6a": 13.42,
+     "altin_1h": 0.48,
+     "altin_1a": 1.19,
+     "altin_3a": 14.45,
+     "altin_6a": 35.15,
+     "btc_1h": -0.33,
+     "btc_1a": 11.62,
+     "btc_3a": 5.63,
+     "btc_6a": -17.57
+    },
+    {
+     "tarih": "2026-04-09",
+     "petrol": -12.0,
+     "nasdaq100_1h": 4.99,
+     "nasdaq100_1a": 16.56,
+     "nasdaq100_3a": 18.52,
+     "nasdaq100_6a": 22.5,
+     "sp500_1h": 3.17,
+     "sp500_1a": 8.41,
+     "sp500_3a": 10.54,
+     "sp500_6a": 13.78,
+     "altin_1h": -0.2,
+     "altin_1a": -1.81,
+     "altin_3a": -14.06,
+     "altin_6a": -13.72,
+     "btc_1h": 4.72,
+     "btc_1a": 12.4,
+     "btc_3a": -11.95,
+     "btc_6a": 13.81
+    },
+    {
+     "tarih": "2026-05-26",
+     "petrol": -12.9,
+     "nasdaq100_1h": 2.2,
+     "nasdaq100_1a": -1.87,
+     "nasdaq100_3a": -2.64,
+     "sp500_1h": 1.21,
+     "sp500_1a": -2.15,
+     "sp500_3a": 2.1,
+     "altin_1h": 0.39,
+     "altin_1a": -10.1,
+     "altin_3a": 4.27,
+     "btc_1h": -12.03,
+     "btc_1a": -21.24,
+     "btc_3a": 3.61
+    },
+    {
+     "tarih": "2026-08-05",
+     "petrol": -10.8,
+     "nasdaq100_1h": 0.86,
+     "nasdaq100_1a": 0.19,
+     "sp500_1h": 0.32,
+     "sp500_1a": -0.06,
+     "altin_1h": 3.77,
+     "altin_1a": 3.98,
+     "btc_1h": -1.85,
+     "btc_1a": 23.34
+    },
+    {
+     "tarih": "2026-09-25",
+     "petrol": -16.0,
+     "nasdaq100_1h": 0.65,
+     "nasdaq100_1a": -5.39,
+     "sp500_1h": -0.27,
+     "sp500_1a": -1.55,
+     "altin_1h": -3.68,
+     "altin_1a": -7.25,
+     "btc_1h": 0.55,
+     "btc_1a": -4.77
+    }
+   ]
+  },
+  "hafta_artis_15": {
+   "olay_sayisi": 30,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 30,
+      "ortalama": 0.29,
+      "ortanca": 0.18,
+      "pozitif": 0.533,
+      "guven": [
+       0.361,
+       0.698
+      ],
+      "en_kotu": -10.19,
+      "en_iyi": 7.9,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 29,
+      "ortalama": 3.27,
+      "ortanca": 4.7,
+      "pozitif": 0.759,
+      "guven": [
+       0.579,
+       0.878
+      ],
+      "en_kotu": -25.74,
+      "en_iyi": 22.36,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 29,
+      "ortalama": 6.55,
+      "ortanca": 6.97,
+      "pozitif": 0.828,
+      "guven": [
+       0.655,
+       0.924
+      ],
+      "en_kotu": -28.62,
+      "en_iyi": 39.63,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 28,
+      "ortalama": 12.9,
+      "ortanca": 12.23,
+      "pozitif": 0.75,
+      "guven": [
+       0.566,
+       0.873
+      ],
+      "en_kotu": -24.38,
+      "en_iyi": 51.7,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 30,
+      "ortalama": 0.36,
+      "ortanca": 0.67,
+      "pozitif": 0.533,
+      "guven": [
+       0.361,
+       0.698
+      ],
+      "en_kotu": -8.34,
+      "en_iyi": 10.4,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 29,
+      "ortalama": 2.01,
+      "ortanca": 3.19,
+      "pozitif": 0.724,
+      "guven": [
+       0.543,
+       0.853
+      ],
+      "en_kotu": -25.71,
+      "en_iyi": 16.73,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 29,
+      "ortalama": 3.86,
+      "ortanca": 3.69,
+      "pozitif": 0.793,
+      "guven": [
+       0.616,
+       0.902
+      ],
+      "en_kotu": -27.79,
+      "en_iyi": 23.87,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 28,
+      "ortalama": 6.43,
+      "ortanca": 7.79,
+      "pozitif": 0.679,
+      "guven": [
+       0.493,
+       0.821
+      ],
+      "en_kotu": -31.83,
+      "en_iyi": 33.79,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 18,
+      "ortalama": -0.08,
+      "ortanca": -0.69,
+      "pozitif": 0.389,
+      "guven": [
+       0.203,
+       0.614
+      ],
+      "en_kotu": -3.53,
+      "en_iyi": 6.8,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 17,
+      "ortalama": -1.15,
+      "ortanca": -1.81,
+      "pozitif": 0.412,
+      "guven": [
+       0.216,
+       0.64
+      ],
+      "en_kotu": -18.87,
+      "en_iyi": 10.41,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 17,
+      "ortalama": 0.84,
+      "ortanca": -2.59,
+      "pozitif": 0.412,
+      "guven": [
+       0.216,
+       0.64
+      ],
+      "en_kotu": -11.51,
+      "en_iyi": 20.31,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 16,
+      "ortalama": 4.12,
+      "ortanca": 5.0,
+      "pozitif": 0.625,
+      "guven": [
+       0.386,
+       0.815
+      ],
+      "en_kotu": -13.42,
+      "en_iyi": 27.16,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 15,
+      "ortalama": 1.65,
+      "ortanca": 0.51,
+      "pozitif": 0.6,
+      "guven": [
+       0.357,
+       0.802
+      ],
+      "en_kotu": -6.34,
+      "en_iyi": 13.08,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 14,
+      "ortalama": 8.64,
+      "ortanca": 6.21,
+      "pozitif": 0.714,
+      "guven": [
+       0.454,
+       0.883
+      ],
+      "en_kotu": -8.91,
+      "en_iyi": 32.31,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 14,
+      "ortalama": 11.85,
+      "ortanca": 8.74,
+      "pozitif": 0.643,
+      "guven": [
+       0.388,
+       0.837
+      ],
+      "en_kotu": -32.16,
+      "en_iyi": 64.01,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 13,
+      "ortalama": 24.14,
+      "ortanca": 25.5,
+      "pozitif": 0.692,
+      "guven": [
+       0.424,
+       0.873
+      ],
+      "en_kotu": -54.35,
+      "en_iyi": 90.26,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-03-12",
+     "petrol": 16.8,
+     "nasdaq100_1h": 0.58,
+     "nasdaq100_1a": 4.12,
+     "nasdaq100_3a": 9.15,
+     "nasdaq100_6a": -1.28,
+     "sp500_1h": 1.32,
+     "sp500_1a": 1.48,
+     "sp500_3a": 3.69,
+     "sp500_6a": 6.24
+    },
+    {
+     "tarih": "1986-04-23",
+     "petrol": 19.1,
+     "nasdaq100_1h": -1.62,
+     "nasdaq100_1a": 1.72,
+     "nasdaq100_3a": -6.53,
+     "nasdaq100_6a": -10.9,
+     "sp500_1h": -2.58,
+     "sp500_1a": -0.17,
+     "sp500_3a": -1.27,
+     "sp500_6a": -2.27
+    },
+    {
+     "tarih": "1986-07-16",
+     "petrol": 15.3,
+     "nasdaq100_1h": -0.15,
+     "nasdaq100_1a": 1.48,
+     "nasdaq100_3a": -3.59,
+     "nasdaq100_6a": 10.36,
+     "sp500_1h": 1.56,
+     "sp500_1a": 5.17,
+     "sp500_3a": 1.61,
+     "sp500_6a": 11.76
+    },
+    {
+     "tarih": "1989-04-20",
+     "petrol": 21.5,
+     "nasdaq100_1h": 0.97,
+     "nasdaq100_1a": 7.57,
+     "nasdaq100_3a": 6.8,
+     "nasdaq100_6a": 17.14,
+     "sp500_1h": 1.11,
+     "sp500_1a": 4.92,
+     "sp500_3a": 8.92,
+     "sp500_6a": 13.37
+    },
+    {
+     "tarih": "1990-08-02",
+     "petrol": 16.6,
+     "nasdaq100_1h": -4.5,
+     "nasdaq100_1a": -11.58,
+     "nasdaq100_3a": -21.05,
+     "nasdaq100_6a": 6.14,
+     "sp500_1h": -3.28,
+     "sp500_1a": -8.23,
+     "sp500_3a": -12.65,
+     "sp500_6a": -2.15
+    },
+    {
+     "tarih": "1990-09-24",
+     "petrol": 15.8,
+     "nasdaq100_1h": 4.01,
+     "nasdaq100_1a": 0.49,
+     "nasdaq100_3a": 13.3,
+     "nasdaq100_6a": 44.01,
+     "sp500_1h": 3.4,
+     "sp500_1a": 2.63,
+     "sp500_3a": 8.31,
+     "sp500_6a": 21.42
+    },
+    {
+     "tarih": "1991-01-16",
+     "petrol": 15.2,
+     "nasdaq100_1h": 6.34,
+     "nasdaq100_1a": 22.36,
+     "nasdaq100_3a": 39.63,
+     "nasdaq100_6a": 29.77,
+     "sp500_1h": 4.44,
+     "sp500_1a": 16.73,
+     "sp500_3a": 23.49,
+     "sp500_6a": 20.56
+    },
+    {
+     "tarih": "1991-03-04",
+     "petrol": 16.6,
+     "nasdaq100_1h": 0.71,
+     "nasdaq100_1a": 8.59,
+     "nasdaq100_3a": 10.87,
+     "nasdaq100_6a": 13.43,
+     "sp500_1h": 0.98,
+     "sp500_1a": 2.6,
+     "sp500_3a": 5.07,
+     "sp500_6a": 7.07
+    },
+    {
+     "tarih": "1996-02-22",
+     "petrol": 16.4,
+     "nasdaq100_1h": -3.2,
+     "nasdaq100_1a": -4.75,
+     "nasdaq100_3a": 7.57,
+     "nasdaq100_6a": 5.94,
+     "sp500_1h": -2.8,
+     "sp500_1a": -1.25,
+     "sp500_3a": 2.6,
+     "sp500_6a": 1.79
+    },
+    {
+     "tarih": "1998-03-23",
+     "petrol": 20.4,
+     "nasdaq100_1h": 2.33,
+     "nasdaq100_1a": 9.47,
+     "nasdaq100_3a": 7.19,
+     "nasdaq100_6a": 12.6,
+     "sp500_1h": -0.18,
+     "sp500_1a": 3.19,
+     "sp500_3a": 0.7,
+     "sp500_6a": -6.54
+    },
+    {
+     "tarih": "1998-04-30",
+     "petrol": 18.9,
+     "nasdaq100_1h": -2.04,
+     "nasdaq100_1a": -4.49,
+     "nasdaq100_3a": 13.94,
+     "nasdaq100_6a": 11.87,
+     "sp500_1h": -1.49,
+     "sp500_1a": -1.88,
+     "sp500_3a": 2.81,
+     "sp500_6a": -2.32
+    },
+    {
+     "tarih": "1998-06-22",
+     "petrol": 15.8,
+     "nasdaq100_1h": 6.0,
+     "nasdaq100_1a": 13.19,
+     "nasdaq100_3a": 5.05,
+     "nasdaq100_6a": 41.41,
+     "sp500_1h": 3.2,
+     "sp500_1a": 5.52,
+     "sp500_3a": -7.19,
+     "sp500_6a": 9.03
+    },
+    {
+     "tarih": "2008-09-22",
+     "petrol": 28.4,
+     "nasdaq100_1h": -10.19,
+     "nasdaq100_1a": -25.74,
+     "nasdaq100_3a": -28.62,
+     "nasdaq100_6a": -24.38,
+     "sp500_1h": -8.34,
+     "sp500_1a": -25.71,
+     "sp500_3a": -27.79,
+     "sp500_6a": -31.83,
+     "altin_1h": -1.74,
+     "altin_1a": -18.87,
+     "altin_3a": -6.38,
+     "altin_6a": 5.33
+    },
+    {
+     "tarih": "2008-12-29",
+     "petrol": 28.3,
+     "nasdaq100_1h": 7.62,
+     "nasdaq100_1a": 5.35,
+     "nasdaq100_3a": 4.06,
+     "nasdaq100_6a": 26.48,
+     "sp500_1h": 6.67,
+     "sp500_1a": 0.54,
+     "sp500_3a": -9.42,
+     "sp500_6a": 6.65,
+     "altin_1h": -1.99,
+     "altin_1a": 1.54,
+     "altin_3a": 4.68,
+     "altin_6a": 7.52
+    },
+    {
+     "tarih": "2009-02-19",
+     "petrol": 16.4,
+     "nasdaq100_1h": -3.49,
+     "nasdaq100_1a": 1.65,
+     "nasdaq100_3a": 17.08,
+     "nasdaq100_6a": 38.22,
+     "sp500_1h": -3.35,
+     "sp500_1a": -1.34,
+     "sp500_3a": 14.04,
+     "sp500_6a": 29.33,
+     "altin_1h": -3.51,
+     "altin_1a": -2.08,
+     "altin_3a": -2.59,
+     "altin_6a": -3.67
+    },
+    {
+     "tarih": "2015-02-03",
+     "petrol": 17.2,
+     "nasdaq100_1h": 1.23,
+     "nasdaq100_1a": 5.27,
+     "nasdaq100_3a": 4.26,
+     "nasdaq100_6a": 8.0,
+     "sp500_1h": 0.91,
+     "sp500_1a": 2.49,
+     "sp500_3a": 1.92,
+     "sp500_6a": 2.11,
+     "altin_1h": -2.23,
+     "altin_1a": -5.06,
+     "altin_3a": -5.28,
+     "altin_6a": -13.42,
+     "btc_1h": -3.27,
+     "btc_1a": 21.52,
+     "btc_3a": 3.9,
+     "btc_6a": 25.5
+    },
+    {
+     "tarih": "2015-03-26",
+     "petrol": 16.8,
+     "nasdaq100_1h": 0.02,
+     "nasdaq100_1a": 5.13,
+     "nasdaq100_3a": 4.61,
+     "nasdaq100_6a": -1.26,
+     "sp500_1h": 0.53,
+     "sp500_1a": 2.99,
+     "sp500_3a": 2.24,
+     "sp500_6a": -6.03,
+     "altin_1h": -0.35,
+     "altin_1a": -2.48,
+     "altin_3a": -2.79,
+     "altin_6a": -4.26,
+     "btc_1h": 1.8,
+     "btc_1a": -8.91,
+     "btc_3a": -2.31,
+     "btc_6a": -5.63
+    },
+    {
+     "tarih": "2015-08-31",
+     "petrol": 28.7,
+     "nasdaq100_1h": -2.1,
+     "nasdaq100_1a": -2.19,
+     "nasdaq100_3a": 9.12,
+     "nasdaq100_6a": -1.72,
+     "sp500_1h": -2.58,
+     "sp500_1a": -2.64,
+     "sp500_3a": 5.49,
+     "sp500_6a": -2.03,
+     "altin_1h": -0.97,
+     "altin_1a": -1.42,
+     "altin_3a": -5.81,
+     "altin_6a": 9.04,
+     "btc_1h": 4.26,
+     "btc_1a": 2.61,
+     "btc_3a": 64.01,
+     "btc_6a": 90.26
+    },
+    {
+     "tarih": "2016-01-27",
+     "petrol": 21.1,
+     "nasdaq100_1h": 1.04,
+     "nasdaq100_1a": 2.59,
+     "nasdaq100_3a": 6.97,
+     "nasdaq100_6a": 13.9,
+     "sp500_1h": 1.57,
+     "sp500_1a": 3.46,
+     "sp500_3a": 11.27,
+     "sp500_6a": 15.06,
+     "altin_1h": 2.26,
+     "altin_1a": 9.29,
+     "altin_3a": 11.93,
+     "altin_6a": 18.86,
+     "btc_1h": -6.34,
+     "btc_1a": 9.41,
+     "btc_3a": 12.59,
+     "btc_6a": 65.67
+    },
+    {
+     "tarih": "2016-03-07",
+     "petrol": 15.8,
+     "nasdaq100_1h": 1.49,
+     "nasdaq100_1a": 5.59,
+     "nasdaq100_3a": 5.12,
+     "nasdaq100_6a": 11.51,
+     "sp500_1h": 0.89,
+     "sp500_1a": 3.24,
+     "sp500_3a": 5.38,
+     "sp500_6a": 8.9,
+     "altin_1h": -1.49,
+     "altin_1a": -3.22,
+     "altin_3a": -1.47,
+     "altin_6a": 4.66,
+     "btc_1h": 0.51,
+     "btc_1a": 2.19,
+     "btc_3a": 41.32,
+     "btc_6a": 46.41
+    },
+    {
+     "tarih": "2018-06-26",
+     "petrol": 15.6,
+     "nasdaq100_1h": -0.76,
+     "nasdaq100_1a": 4.7,
+     "nasdaq100_3a": 7.0,
+     "nasdaq100_6a": -16.54,
+     "sp500_1h": -0.36,
+     "sp500_1a": 4.2,
+     "sp500_3a": 7.07,
+     "sp500_6a": -13.66,
+     "altin_1h": -0.4,
+     "altin_1a": -2.49,
+     "altin_3a": -4.5,
+     "altin_6a": 0.87,
+     "btc_1h": 7.15,
+     "btc_1a": 30.49,
+     "btc_3a": 5.79,
+     "btc_6a": -37.39
+    },
+    {
+     "tarih": "2020-04-02",
+     "petrol": 51.7,
+     "nasdaq100_1h": 7.9,
+     "nasdaq100_1a": 14.18,
+     "nasdaq100_3a": 35.44,
+     "nasdaq100_6a": 51.7,
+     "sp500_1h": 10.4,
+     "sp500_1a": 12.02,
+     "sp500_3a": 23.87,
+     "sp500_6a": 33.79,
+     "altin_1h": 6.8,
+     "altin_1a": 4.23,
+     "altin_3a": 10.11,
+     "altin_6a": 17.88,
+     "btc_1h": 7.48,
+     "btc_1a": 32.31,
+     "btc_3a": 34.29,
+     "btc_6a": 56.31
+    },
+    {
+     "tarih": "2020-05-11",
+     "petrol": 17.3,
+     "nasdaq100_1h": 0.35,
+     "nasdaq100_1a": 8.55,
+     "nasdaq100_3a": 19.21,
+     "nasdaq100_6a": 27.22,
+     "sp500_1h": 0.81,
+     "sp500_1a": 8.87,
+     "sp500_3a": 14.68,
+     "sp500_6a": 21.17,
+     "altin_1h": 2.15,
+     "altin_1a": 1.5,
+     "altin_3a": 20.31,
+     "altin_6a": 9.38,
+     "btc_1h": 13.08,
+     "btc_1a": 14.74,
+     "btc_3a": 38.09,
+     "btc_6a": 78.25
+    },
+    {
+     "tarih": "2022-03-02",
+     "petrol": 20.2,
+     "nasdaq100_1h": -3.52,
+     "nasdaq100_1a": 4.34,
+     "nasdaq100_3a": -11.9,
+     "nasdaq100_6a": -13.84,
+     "sp500_1h": -2.48,
+     "sp500_1a": 3.63,
+     "sp500_3a": -6.5,
+     "sp500_6a": -9.84,
+     "altin_1h": 3.43,
+     "altin_1a": 0.07,
+     "altin_3a": -3.83,
+     "altin_6a": -10.2,
+     "btc_1h": -4.42,
+     "btc_1a": 5.37,
+     "btc_3a": -32.16,
+     "btc_6a": -54.35
+    },
+    {
+     "tarih": "2022-10-07",
+     "petrol": 16.5,
+     "nasdaq100_1h": -3.15,
+     "nasdaq100_1a": -1.65,
+     "nasdaq100_3a": 0.01,
+     "nasdaq100_6a": 18.33,
+     "sp500_1h": -1.55,
+     "sp500_1a": 3.6,
+     "sp500_3a": 7.02,
+     "sp500_6a": 12.79,
+     "altin_1h": -3.53,
+     "altin_1a": -1.91,
+     "altin_3a": 9.38,
+     "altin_6a": 18.55,
+     "btc_1h": -1.85,
+     "btc_1a": 7.06,
+     "btc_3a": -13.28,
+     "btc_6a": 42.87
+    },
+    {
+     "tarih": "2025-06-17",
+     "petrol": 15.2,
+     "nasdaq100_1h": 2.17,
+     "nasdaq100_1a": 6.27,
+     "nasdaq100_3a": 11.76,
+     "nasdaq100_6a": 15.72,
+     "sp500_1h": 1.83,
+     "sp500_1a": 5.26,
+     "sp500_3a": 10.43,
+     "sp500_6a": 13.67,
+     "altin_1h": -2.14,
+     "altin_1a": -1.81,
+     "altin_3a": 9.34,
+     "altin_6a": 27.16,
+     "btc_1h": 1.38,
+     "btc_1a": 14.04,
+     "btc_3a": 11.7,
+     "btc_6a": -16.02
+    },
+    {
+     "tarih": "2026-03-05",
+     "petrol": 24.2,
+     "nasdaq100_1h": -1.95,
+     "nasdaq100_1a": -3.9,
+     "nasdaq100_3a": 21.53,
+     "nasdaq100_6a": 17.83,
+     "sp500_1h": -2.31,
+     "sp500_1a": -3.63,
+     "sp500_3a": 11.03,
+     "sp500_6a": 13.42,
+     "altin_1h": 0.93,
+     "altin_1a": -7.86,
+     "altin_3a": -11.3,
+     "altin_6a": -10.61,
+     "btc_1h": -0.49,
+     "btc_1a": -5.01,
+     "btc_3a": -9.94,
+     "btc_6a": 14.72
+    },
+    {
+     "tarih": "2026-04-29",
+     "petrol": 16.6,
+     "nasdaq100_1h": 5.19,
+     "nasdaq100_1a": 11.57,
+     "nasdaq100_3a": 0.02,
+     "nasdaq100_6a": 9.66,
+     "sp500_1h": 3.21,
+     "sp500_1a": 6.22,
+     "sp500_3a": 2.53,
+     "sp500_6a": 8.52,
+     "altin_1h": 2.91,
+     "altin_1a": 0.69,
+     "altin_3a": -11.51,
+     "altin_6a": -11.18,
+     "btc_1h": 7.46,
+     "btc_1a": -3.17,
+     "btc_3a": -15.66,
+     "btc_6a": 7.25
+    },
+    {
+     "tarih": "2026-07-17",
+     "petrol": 15.2,
+     "nasdaq100_1h": -1.62,
+     "nasdaq100_1a": 5.08,
+     "nasdaq100_3a": 2.08,
+     "sp500_1h": -0.61,
+     "sp500_1a": 4.4,
+     "sp500_3a": 2.71,
+     "altin_1h": 1.29,
+     "altin_1a": 10.41,
+     "altin_3a": 4.04,
+     "btc_1h": 0.31,
+     "btc_1a": -1.69,
+     "btc_3a": 27.55
+    },
+    {
+     "tarih": "2026-10-19",
+     "petrol": 15.8,
+     "nasdaq100_1h": -0.87,
+     "sp500_1h": -0.18,
+     "altin_1h": -2.93,
+     "btc_1h": -2.26
+    }
+   ]
+  },
+  "hafta_dusus_15": {
+   "olay_sayisi": 31,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 31,
+      "ortalama": 0.02,
+      "ortanca": 0.69,
+      "pozitif": 0.548,
+      "guven": [
+       0.378,
+       0.708
+      ],
+      "en_kotu": -6.03,
+      "en_iyi": 8.88,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 31,
+      "ortalama": 3.12,
+      "ortanca": 2.48,
+      "pozitif": 0.677,
+      "guven": [
+       0.501,
+       0.814
+      ],
+      "en_kotu": -12.97,
+      "en_iyi": 19.62,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 30,
+      "ortalama": 10.14,
+      "ortanca": 11.38,
+      "pozitif": 0.733,
+      "guven": [
+       0.556,
+       0.858
+      ],
+      "en_kotu": -21.59,
+      "en_iyi": 38.13,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 30,
+      "ortalama": 17.88,
+      "ortanca": 17.73,
+      "pozitif": 0.8,
+      "guven": [
+       0.627,
+       0.905
+      ],
+      "en_kotu": -21.65,
+      "en_iyi": 67.94,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 31,
+      "ortalama": -0.11,
+      "ortanca": 0.51,
+      "pozitif": 0.548,
+      "guven": [
+       0.378,
+       0.708
+      ],
+      "en_kotu": -6.73,
+      "en_iyi": 6.79,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 31,
+      "ortalama": 1.15,
+      "ortanca": 2.24,
+      "pozitif": 0.677,
+      "guven": [
+       0.501,
+       0.814
+      ],
+      "en_kotu": -15.94,
+      "en_iyi": 12.53,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 30,
+      "ortalama": 4.67,
+      "ortanca": 6.64,
+      "pozitif": 0.733,
+      "guven": [
+       0.556,
+       0.858
+      ],
+      "en_kotu": -21.42,
+      "en_iyi": 23.07,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 30,
+      "ortalama": 9.19,
+      "ortanca": 12.11,
+      "pozitif": 0.833,
+      "guven": [
+       0.664,
+       0.927
+      ],
+      "en_kotu": -28.82,
+      "en_iyi": 33.15,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 18,
+      "ortalama": 0.45,
+      "ortanca": 0.08,
+      "pozitif": 0.556,
+      "guven": [
+       0.337,
+       0.754
+      ],
+      "en_kotu": -3.68,
+      "en_iyi": 8.5,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 18,
+      "ortalama": 1.42,
+      "ortanca": 1.29,
+      "pozitif": 0.556,
+      "guven": [
+       0.337,
+       0.754
+      ],
+      "en_kotu": -15.24,
+      "en_iyi": 14.95,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 17,
+      "ortalama": 5.05,
+      "ortanca": 6.28,
+      "pozitif": 0.647,
+      "guven": [
+       0.413,
+       0.827
+      ],
+      "en_kotu": -16.09,
+      "en_iyi": 24.82,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 17,
+      "ortalama": 8.66,
+      "ortanca": 8.66,
+      "pozitif": 0.824,
+      "guven": [
+       0.59,
+       0.938
+      ],
+      "en_kotu": -13.87,
+      "en_iyi": 33.72,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 8,
+      "ortalama": 0.8,
+      "ortanca": 4.06,
+      "pozitif": 0.75,
+      "guven": [
+       0.409,
+       0.929
+      ],
+      "en_kotu": -12.75,
+      "en_iyi": 7.68,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 8,
+      "ortalama": 0.89,
+      "ortanca": -1.62,
+      "pozitif": 0.5,
+      "guven": [
+       0.215,
+       0.785
+      ],
+      "en_kotu": -31.71,
+      "en_iyi": 40.44,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 7,
+      "ortalama": 0.48,
+      "ortanca": -2.41,
+      "pozitif": 0.429,
+      "guven": [
+       0.158,
+       0.75
+      ],
+      "en_kotu": -43.55,
+      "en_iyi": 38.4,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 7,
+      "ortalama": 19.22,
+      "ortanca": 33.09,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -48.41,
+      "en_iyi": 72.08,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-01-21",
+     "petrol": -17.5,
+     "nasdaq100_1h": 0.69,
+     "nasdaq100_1a": 6.75,
+     "nasdaq100_3a": 20.42,
+     "nasdaq100_6a": 12.45,
+     "sp500_1h": 1.95,
+     "sp500_1a": 7.98,
+     "sp500_3a": 17.8,
+     "sp500_6a": 15.74
+    },
+    {
+     "tarih": "1986-03-03",
+     "petrol": -18.4,
+     "nasdaq100_1h": 1.93,
+     "nasdaq100_1a": 6.57,
+     "nasdaq100_3a": 15.95,
+     "nasdaq100_6a": 8.56,
+     "sp500_1h": 0.51,
+     "sp500_1a": 4.56,
+     "sp500_3a": 8.7,
+     "sp500_6a": 12.2
+    },
+    {
+     "tarih": "1986-06-02",
+     "petrol": -18.6,
+     "nasdaq100_1h": -2.11,
+     "nasdaq100_1a": 1.19,
+     "nasdaq100_3a": -6.38,
+     "nasdaq100_6a": -9.37,
+     "sp500_1h": -2.07,
+     "sp500_1a": 3.13,
+     "sp500_3a": 3.22,
+     "sp500_6a": 1.64
+    },
+    {
+     "tarih": "1986-07-25",
+     "petrol": -15.4,
+     "nasdaq100_1h": -2.75,
+     "nasdaq100_1a": 1.81,
+     "nasdaq100_3a": -4.25,
+     "nasdaq100_6a": 12.48,
+     "sp500_1h": -2.21,
+     "sp500_1a": 4.15,
+     "sp500_3a": -0.82,
+     "sp500_6a": 12.44
+    },
+    {
+     "tarih": "1987-12-18",
+     "petrol": -16.0,
+     "nasdaq100_1h": 2.22,
+     "nasdaq100_1a": 3.28,
+     "nasdaq100_3a": 16.99,
+     "nasdaq100_6a": 18.87,
+     "sp500_1h": 1.15,
+     "sp500_1a": 1.16,
+     "sp500_3a": 8.81,
+     "sp500_6a": 8.64
+    },
+    {
+     "tarih": "1989-04-27",
+     "petrol": -15.4,
+     "nasdaq100_1h": 1.27,
+     "nasdaq100_1a": 7.45,
+     "nasdaq100_3a": 6.61,
+     "nasdaq100_6a": 11.27,
+     "sp500_1h": -0.58,
+     "sp500_1a": 3.88,
+     "sp500_3a": 10.47,
+     "sp500_6a": 9.16
+    },
+    {
+     "tarih": "1990-10-22",
+     "petrol": -25.1,
+     "nasdaq100_1h": -3.81,
+     "nasdaq100_1a": 3.01,
+     "nasdaq100_3a": 20.05,
+     "nasdaq100_6a": 51.95,
+     "sp500_1h": -4.09,
+     "sp500_1a": 0.4,
+     "sp500_3a": 5.18,
+     "sp500_6a": 21.03
+    },
+    {
+     "tarih": "1990-12-05",
+     "petrol": -18.3,
+     "nasdaq100_1h": -0.5,
+     "nasdaq100_1a": -1.11,
+     "nasdaq100_3a": 32.22,
+     "nasdaq100_6a": 39.36,
+     "sp500_1h": 0.08,
+     "sp500_1a": -2.7,
+     "sp500_3a": 14.02,
+     "sp500_6a": 16.72
+    },
+    {
+     "tarih": "1991-01-17",
+     "petrol": -22.0,
+     "nasdaq100_1h": 5.03,
+     "nasdaq100_1a": 18.67,
+     "nasdaq100_3a": 32.74,
+     "nasdaq100_6a": 27.23,
+     "sp500_1h": 2.08,
+     "sp500_1a": 12.53,
+     "sp500_3a": 18.44,
+     "sp500_6a": 17.5
+    },
+    {
+     "tarih": "1991-02-25",
+     "petrol": -15.9,
+     "nasdaq100_1h": 1.34,
+     "nasdaq100_1a": 6.6,
+     "nasdaq100_3a": 7.78,
+     "nasdaq100_6a": 14.66,
+     "sp500_1h": 0.56,
+     "sp500_1a": 2.2,
+     "sp500_3a": 2.79,
+     "sp500_6a": 7.24
+    },
+    {
+     "tarih": "1998-04-23",
+     "petrol": -18.0,
+     "nasdaq100_1h": -0.83,
+     "nasdaq100_1a": -3.53,
+     "nasdaq100_3a": 11.7,
+     "nasdaq100_6a": 7.68,
+     "sp500_1h": -0.7,
+     "sp500_1a": -0.81,
+     "sp500_3a": 1.8,
+     "sp500_6a": -3.67
+    },
+    {
+     "tarih": "1998-06-11",
+     "petrol": -16.9,
+     "nasdaq100_1h": 3.56,
+     "nasdaq100_1a": 17.38,
+     "nasdaq100_3a": 4.24,
+     "nasdaq100_6a": 39.46,
+     "sp500_1h": 1.08,
+     "sp500_1a": 6.37,
+     "sp500_3a": -10.45,
+     "sp500_6a": 6.44
+    },
+    {
+     "tarih": "1999-10-08",
+     "petrol": -15.1,
+     "nasdaq100_1h": -5.93,
+     "nasdaq100_1a": 7.84,
+     "nasdaq100_3a": 38.13,
+     "nasdaq100_6a": 67.94,
+     "sp500_1h": -6.63,
+     "sp500_1a": 2.56,
+     "sp500_3a": 7.89,
+     "sp500_6a": 13.5
+    },
+    {
+     "tarih": "2001-09-24",
+     "petrol": -25.6,
+     "nasdaq100_1h": -3.34,
+     "nasdaq100_1a": 19.62,
+     "nasdaq100_3a": 32.43,
+     "nasdaq100_6a": 19.86,
+     "sp500_1h": 3.5,
+     "sp500_1a": 8.15,
+     "sp500_3a": 14.07,
+     "sp500_6a": 12.8,
+     "altin_1h": 0.86,
+     "altin_1a": -4.76,
+     "altin_3a": -4.04,
+     "altin_6a": 2.66
+    },
+    {
+     "tarih": "2001-11-15",
+     "petrol": -17.5,
+     "nasdaq100_1h": -1.93,
+     "nasdaq100_1a": 1.46,
+     "nasdaq100_3a": -6.82,
+     "nasdaq100_6a": -16.85,
+     "sp500_1h": -0.46,
+     "sp500_1a": -1.68,
+     "sp500_3a": -2.26,
+     "sp500_6a": -3.85,
+     "altin_1h": -0.8,
+     "altin_1a": 1.05,
+     "altin_3a": 8.94,
+     "altin_6a": 12.61
+    },
+    {
+     "tarih": "2003-03-19",
+     "petrol": -20.8,
+     "nasdaq100_1h": -0.81,
+     "nasdaq100_1a": 0.8,
+     "nasdaq100_3a": 16.09,
+     "nasdaq100_6a": 28.08,
+     "sp500_1h": -0.47,
+     "sp500_1a": 2.24,
+     "sp500_3a": 15.57,
+     "sp500_6a": 17.39,
+     "altin_1h": -1.73,
+     "altin_1a": -2.65,
+     "altin_3a": 6.28,
+     "altin_6a": 11.93
+    },
+    {
+     "tarih": "2003-04-29",
+     "petrol": -15.9,
+     "nasdaq100_1h": 3.22,
+     "nasdaq100_1a": 5.82,
+     "nasdaq100_3a": 14.18,
+     "nasdaq100_6a": 27.15,
+     "sp500_1h": 1.8,
+     "sp500_1a": 3.46,
+     "sp500_3a": 7.78,
+     "sp500_6a": 14.05,
+     "altin_1h": 2.64,
+     "altin_1a": 10.76,
+     "altin_3a": 8.39,
+     "altin_6a": 14.83
+    },
+    {
+     "tarih": "2004-12-07",
+     "petrol": -15.6,
+     "nasdaq100_1h": 2.4,
+     "nasdaq100_1a": -2.0,
+     "nasdaq100_3a": -3.82,
+     "nasdaq100_6a": -3.66,
+     "sp500_1h": 2.24,
+     "sp500_1a": 0.92,
+     "sp500_3a": 3.6,
+     "sp500_6a": 1.72,
+     "altin_1h": -3.56,
+     "altin_1a": -6.86,
+     "altin_3a": -2.59,
+     "altin_6a": -6.02
+    },
+    {
+     "tarih": "2008-09-29",
+     "petrol": -21.5,
+     "nasdaq100_1h": -5.67,
+     "nasdaq100_1a": -12.97,
+     "nasdaq100_3a": -21.59,
+     "nasdaq100_6a": -18.4,
+     "sp500_1h": -4.48,
+     "sp500_1a": -15.94,
+     "sp500_3a": -21.42,
+     "sp500_6a": -28.82,
+     "altin_1h": -2.87,
+     "altin_1a": -15.24,
+     "altin_3a": -1.53,
+     "altin_6a": 3.07
+    },
+    {
+     "tarih": "2008-11-11",
+     "petrol": -15.7,
+     "nasdaq100_1h": -5.7,
+     "nasdaq100_1a": -3.68,
+     "nasdaq100_3a": 0.3,
+     "nasdaq100_6a": 12.39,
+     "sp500_1h": -4.43,
+     "sp500_1a": -2.82,
+     "sp500_3a": -7.99,
+     "sp500_6a": 1.05,
+     "altin_1h": 0.08,
+     "altin_1a": 12.69,
+     "altin_3a": 24.82,
+     "altin_6a": 26.16
+    },
+    {
+     "tarih": "2008-12-18",
+     "petrol": -23.1,
+     "nasdaq100_1h": -1.69,
+     "nasdaq100_1a": -0.54,
+     "nasdaq100_3a": -0.04,
+     "nasdaq100_6a": 20.68,
+     "sp500_1h": -1.93,
+     "sp500_1a": -3.97,
+     "sp500_3a": -11.44,
+     "sp500_6a": 3.74,
+     "altin_1h": -1.45,
+     "altin_1a": -2.36,
+     "altin_3a": 11.48,
+     "altin_6a": 8.66
+    },
+    {
+     "tarih": "2009-02-12",
+     "petrol": -17.3,
+     "nasdaq100_1h": -6.03,
+     "nasdaq100_1a": -5.98,
+     "nasdaq100_3a": 9.4,
+     "nasdaq100_6a": 31.05,
+     "sp500_1h": -6.73,
+     "sp500_1a": -9.42,
+     "sp500_3a": 6.93,
+     "sp500_6a": 21.26,
+     "altin_1h": 2.91,
+     "altin_1a": -1.97,
+     "altin_3a": -2.16,
+     "altin_6a": 0.65
+    },
+    {
+     "tarih": "2011-08-09",
+     "petrol": -15.4,
+     "nasdaq100_1h": 1.55,
+     "nasdaq100_1a": 2.48,
+     "nasdaq100_3a": 11.07,
+     "nasdaq100_6a": 17.18,
+     "sp500_1h": 1.73,
+     "sp500_1a": 1.14,
+     "sp500_3a": 8.82,
+     "sp500_6a": 14.88,
+     "altin_1h": 2.44,
+     "altin_1a": 6.57,
+     "altin_3a": 3.36,
+     "altin_6a": 0.37
+    },
+    {
+     "tarih": "2016-01-12",
+     "petrol": -15.4,
+     "nasdaq100_1h": -4.31,
+     "nasdaq100_1a": -8.57,
+     "nasdaq100_3a": 3.75,
+     "nasdaq100_6a": 5.63,
+     "sp500_1h": -2.96,
+     "sp500_1a": -5.65,
+     "sp500_3a": 6.35,
+     "sp500_6a": 11.01,
+     "altin_1h": 0.4,
+     "altin_1a": 14.95,
+     "altin_3a": 16.01,
+     "altin_6a": 22.89,
+     "btc_1h": -12.75,
+     "btc_1a": -12.86,
+     "btc_3a": -2.41,
+     "btc_6a": 52.53
+    },
+    {
+     "tarih": "2020-02-28",
+     "petrol": -16.0,
+     "nasdaq100_1h": 0.81,
+     "nasdaq100_1a": -10.32,
+     "nasdaq100_3a": 12.93,
+     "nasdaq100_6a": 41.76,
+     "sp500_1h": 0.61,
+     "sp500_1a": -13.97,
+     "sp500_3a": 3.05,
+     "sp500_6a": 18.75,
+     "altin_1h": 6.82,
+     "altin_1a": 3.82,
+     "altin_3a": 11.99,
+     "altin_6a": 26.26,
+     "btc_1h": 5.19,
+     "btc_1a": -31.71,
+     "btc_3a": 8.84,
+     "btc_6a": 33.09
+    },
+    {
+     "tarih": "2020-04-15",
+     "petrol": -20.1,
+     "nasdaq100_1h": 0.85,
+     "nasdaq100_1a": 6.53,
+     "nasdaq100_3a": 24.55,
+     "nasdaq100_6a": 39.5,
+     "sp500_1h": 0.57,
+     "sp500_1a": 2.89,
+     "sp500_3a": 15.92,
+     "sp500_6a": 25.34,
+     "altin_1h": 0.09,
+     "altin_1a": 1.52,
+     "altin_3a": 5.01,
+     "altin_6a": 10.43,
+     "btc_1h": 7.15,
+     "btc_1a": 40.44,
+     "btc_3a": 38.4,
+     "btc_6a": 72.08
+    },
+    {
+     "tarih": "2021-11-30",
+     "petrol": -15.6,
+     "nasdaq100_1h": 1.18,
+     "nasdaq100_1a": 1.82,
+     "nasdaq100_3a": -13.2,
+     "nasdaq100_6a": -21.65,
+     "sp500_1h": 2.62,
+     "sp500_1a": 4.64,
+     "sp500_3a": -5.71,
+     "sp500_6a": -9.52,
+     "altin_1h": 0.63,
+     "altin_1a": 2.28,
+     "altin_3a": 9.6,
+     "altin_6a": 3.9,
+     "btc_1h": -11.06,
+     "btc_1a": -17.24,
+     "btc_3a": -22.19,
+     "btc_6a": -44.23
+    },
+    {
+     "tarih": "2022-03-15",
+     "petrol": -22.0,
+     "nasdaq100_1h": 8.88,
+     "nasdaq100_1a": 3.23,
+     "nasdaq100_3a": -15.95,
+     "nasdaq100_6a": -10.59,
+     "sp500_1h": 5.85,
+     "sp500_1a": 3.05,
+     "sp500_3a": -12.36,
+     "sp500_6a": -7.74,
+     "altin_1h": -0.42,
+     "altin_1a": 2.34,
+     "altin_3a": -6.02,
+     "altin_6a": -11.0,
+     "btc_1h": 7.68,
+     "btc_1a": 1.52,
+     "btc_3a": -43.55,
+     "btc_6a": -48.41
+    },
+    {
+     "tarih": "2025-04-07",
+     "petrol": -15.1,
+     "nasdaq100_1h": 7.83,
+     "nasdaq100_1a": 13.98,
+     "nasdaq100_3a": 30.15,
+     "nasdaq100_6a": 43.3,
+     "sp500_1h": 6.79,
+     "sp500_1a": 11.24,
+     "sp500_3a": 23.07,
+     "sp500_6a": 33.15,
+     "altin_1h": 8.5,
+     "altin_1a": 14.07,
+     "altin_3a": 12.42,
+     "altin_6a": 33.72,
+     "btc_1h": 6.7,
+     "btc_1a": 22.46,
+     "btc_3a": 36.68,
+     "btc_6a": 57.45
+    },
+    {
+     "tarih": "2026-04-14",
+     "petrol": -18.8,
+     "nasdaq100_1h": 2.47,
+     "nasdaq100_1a": 14.47,
+     "nasdaq100_3a": 14.49,
+     "nasdaq100_6a": 18.29,
+     "sp500_1h": 1.39,
+     "sp500_1a": 7.66,
+     "sp500_3a": 8.27,
+     "sp500_6a": 12.03,
+     "altin_1h": -2.69,
+     "altin_1a": -3.4,
+     "altin_3a": -16.09,
+     "altin_6a": -13.87,
+     "btc_1h": 2.93,
+     "btc_1a": 9.26,
+     "btc_3a": -12.44,
+     "btc_6a": 12.02
+    },
+    {
+     "tarih": "2026-09-25",
+     "petrol": -16.0,
+     "nasdaq100_1h": 0.65,
+     "nasdaq100_1a": -5.39,
+     "sp500_1h": -0.27,
+     "sp500_1a": -1.55,
+     "altin_1h": -3.68,
+     "altin_1a": -7.25,
+     "btc_1h": 0.55,
+     "btc_1a": -4.77
+    }
+   ]
+  },
+  "hafta_artis_20": {
+   "olay_sayisi": 20,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 20,
+      "ortalama": 0.89,
+      "ortanca": 0.94,
+      "pozitif": 0.7,
+      "guven": [
+       0.481,
+       0.855
+      ],
+      "en_kotu": -10.19,
+      "en_iyi": 7.9,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 20,
+      "ortalama": 2.84,
+      "ortanca": 5.23,
+      "pozitif": 0.7,
+      "guven": [
+       0.481,
+       0.855
+      ],
+      "en_kotu": -25.74,
+      "en_iyi": 14.18,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 20,
+      "ortalama": 8.32,
+      "ortanca": 7.08,
+      "pozitif": 0.85,
+      "guven": [
+       0.64,
+       0.948
+      ],
+      "en_kotu": -28.62,
+      "en_iyi": 35.44,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 20,
+      "ortalama": 17.35,
+      "ortanca": 17.36,
+      "pozitif": 0.8,
+      "guven": [
+       0.584,
+       0.919
+      ],
+      "en_kotu": -24.38,
+      "en_iyi": 54.96,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 20,
+      "ortalama": 0.63,
+      "ortanca": 1.14,
+      "pozitif": 0.65,
+      "guven": [
+       0.433,
+       0.819
+      ],
+      "en_kotu": -8.34,
+      "en_iyi": 10.4,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 20,
+      "ortalama": 1.25,
+      "ortanca": 3.22,
+      "pozitif": 0.7,
+      "guven": [
+       0.481,
+       0.855
+      ],
+      "en_kotu": -25.71,
+      "en_iyi": 12.02,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 20,
+      "ortalama": 3.8,
+      "ortanca": 4.94,
+      "pozitif": 0.7,
+      "guven": [
+       0.481,
+       0.855
+      ],
+      "en_kotu": -27.79,
+      "en_iyi": 23.87,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 20,
+      "ortalama": 8.25,
+      "ortanca": 7.43,
+      "pozitif": 0.75,
+      "guven": [
+       0.531,
+       0.888
+      ],
+      "en_kotu": -31.83,
+      "en_iyi": 34.41,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 10,
+      "ortalama": 0.22,
+      "ortanca": -0.17,
+      "pozitif": 0.5,
+      "guven": [
+       0.237,
+       0.763
+      ],
+      "en_kotu": -6.18,
+      "en_iyi": 6.8,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 10,
+      "ortalama": -1.64,
+      "ortanca": 0.15,
+      "pozitif": 0.6,
+      "guven": [
+       0.313,
+       0.832
+      ],
+      "en_kotu": -18.87,
+      "en_iyi": 9.29,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 10,
+      "ortalama": 1.94,
+      "ortanca": 1.69,
+      "pozitif": 0.5,
+      "guven": [
+       0.237,
+       0.763
+      ],
+      "en_kotu": -11.3,
+      "en_iyi": 15.41,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 10,
+      "ortalama": 4.41,
+      "ortanca": 6.42,
+      "pozitif": 0.6,
+      "guven": [
+       0.313,
+       0.832
+      ],
+      "en_kotu": -10.61,
+      "en_iyi": 18.86,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 7,
+      "ortalama": -0.79,
+      "ortanca": -0.49,
+      "pozitif": 0.429,
+      "guven": [
+       0.158,
+       0.75
+      ],
+      "en_kotu": -8.43,
+      "en_iyi": 7.48,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 7,
+      "ortalama": 7.02,
+      "ortanca": 5.37,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -5.01,
+      "en_iyi": 32.31,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 7,
+      "ortalama": 21.58,
+      "ortanca": 25.99,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -32.16,
+      "en_iyi": 64.01,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 7,
+      "ortalama": 42.18,
+      "ortanca": 56.31,
+      "pozitif": 0.857,
+      "guven": [
+       0.487,
+       0.974
+      ],
+      "en_kotu": -54.35,
+      "en_iyi": 90.26,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-04-07",
+     "petrol": 40.4,
+     "nasdaq100_1h": 5.39,
+     "nasdaq100_1a": 6.98,
+     "nasdaq100_3a": 7.92,
+     "nasdaq100_6a": -4.75,
+     "sp500_1h": 3.78,
+     "sp500_1a": 3.26,
+     "sp500_3a": 6.74,
+     "sp500_6a": 2.69
+    },
+    {
+     "tarih": "1986-08-04",
+     "petrol": 26.2,
+     "nasdaq100_1h": 2.05,
+     "nasdaq100_1a": 5.12,
+     "nasdaq100_3a": 1.6,
+     "nasdaq100_6a": 19.49,
+     "sp500_1h": 1.99,
+     "sp500_1a": 5.97,
+     "sp500_3a": 4.16,
+     "sp500_6a": 17.14
+    },
+    {
+     "tarih": "1989-04-20",
+     "petrol": 21.5,
+     "nasdaq100_1h": 0.97,
+     "nasdaq100_1a": 7.57,
+     "nasdaq100_3a": 6.8,
+     "nasdaq100_6a": 17.14,
+     "sp500_1h": 1.11,
+     "sp500_1a": 4.92,
+     "sp500_3a": 8.92,
+     "sp500_6a": 13.37
+    },
+    {
+     "tarih": "1990-08-06",
+     "petrol": 41.9,
+     "nasdaq100_1h": 2.96,
+     "nasdaq100_1a": -3.79,
+     "nasdaq100_3a": -10.42,
+     "nasdaq100_6a": 17.58,
+     "sp500_1h": 1.32,
+     "sp500_1a": -3.0,
+     "sp500_3a": -5.93,
+     "sp500_6a": 4.16
+    },
+    {
+     "tarih": "1990-10-29",
+     "petrol": 24.0,
+     "nasdaq100_1h": 5.07,
+     "nasdaq100_1a": 10.45,
+     "nasdaq100_3a": 29.39,
+     "nasdaq100_6a": 54.96,
+     "sp500_1h": 4.21,
+     "sp500_1a": 5.32,
+     "sp500_3a": 11.31,
+     "sp500_6a": 23.78
+    },
+    {
+     "tarih": "1991-01-25",
+     "petrol": 20.4,
+     "nasdaq100_1h": 6.08,
+     "nasdaq100_1a": 12.5,
+     "nasdaq100_3a": 22.75,
+     "nasdaq100_6a": 19.55,
+     "sp500_1h": 2.08,
+     "sp500_1a": 8.8,
+     "sp500_3a": 12.78,
+     "sp500_6a": 13.35
+    },
+    {
+     "tarih": "1996-03-19",
+     "petrol": 20.3,
+     "nasdaq100_1h": -4.34,
+     "nasdaq100_1a": 0.64,
+     "nasdaq100_3a": 5.83,
+     "nasdaq100_6a": 14.79,
+     "sp500_1h": 0.2,
+     "sp500_1a": -1.24,
+     "sp500_3a": 1.59,
+     "sp500_6a": 4.8
+    },
+    {
+     "tarih": "1998-03-23",
+     "petrol": 20.4,
+     "nasdaq100_1h": 2.33,
+     "nasdaq100_1a": 9.47,
+     "nasdaq100_3a": 7.19,
+     "nasdaq100_6a": 12.6,
+     "sp500_1h": -0.18,
+     "sp500_1a": 3.19,
+     "sp500_3a": 0.7,
+     "sp500_6a": -6.54
+    },
+    {
+     "tarih": "1998-05-01",
+     "petrol": 22.8,
+     "nasdaq100_1h": 0.2,
+     "nasdaq100_1a": -4.75,
+     "nasdaq100_3a": 10.05,
+     "nasdaq100_6a": 11.9,
+     "sp500_1h": -1.15,
+     "sp500_1a": -2.69,
+     "sp500_3a": -0.03,
+     "sp500_6a": -1.99
+    },
+    {
+     "tarih": "1998-06-26",
+     "petrol": 20.4,
+     "nasdaq100_1h": 0.88,
+     "nasdaq100_1a": 6.64,
+     "nasdaq100_3a": 5.23,
+     "nasdaq100_6a": 36.72,
+     "sp500_1h": 1.17,
+     "sp500_1a": 0.67,
+     "sp500_3a": -7.81,
+     "sp500_6a": 8.21
+    },
+    {
+     "tarih": "2008-09-22",
+     "petrol": 28.4,
+     "nasdaq100_1h": -10.19,
+     "nasdaq100_1a": -25.74,
+     "nasdaq100_3a": -28.62,
+     "nasdaq100_6a": -24.38,
+     "sp500_1h": -8.34,
+     "sp500_1a": -25.71,
+     "sp500_3a": -27.79,
+     "sp500_6a": -31.83,
+     "altin_1h": -1.74,
+     "altin_1a": -18.87,
+     "altin_3a": -6.38,
+     "altin_6a": 5.33
+    },
+    {
+     "tarih": "2008-12-29",
+     "petrol": 28.3,
+     "nasdaq100_1h": 7.62,
+     "nasdaq100_1a": 5.35,
+     "nasdaq100_3a": 4.06,
+     "nasdaq100_6a": 26.48,
+     "sp500_1h": 6.67,
+     "sp500_1a": 0.54,
+     "sp500_3a": -9.42,
+     "sp500_6a": 6.65,
+     "altin_1h": -1.99,
+     "altin_1a": 1.54,
+     "altin_3a": 4.68,
+     "altin_6a": 7.52
+    },
+    {
+     "tarih": "2009-02-25",
+     "petrol": 20.1,
+     "nasdaq100_1h": -4.35,
+     "nasdaq100_1a": 7.81,
+     "nasdaq100_3a": 20.77,
+     "nasdaq100_6a": 41.02,
+     "sp500_1h": -6.8,
+     "sp500_1a": 6.67,
+     "sp500_3a": 16.76,
+     "sp500_6a": 34.41,
+     "altin_1h": -6.18,
+     "altin_1a": -4.42,
+     "altin_3a": -1.29,
+     "altin_6a": -2.22
+    },
+    {
+     "tarih": "2015-08-31",
+     "petrol": 28.7,
+     "nasdaq100_1h": -2.1,
+     "nasdaq100_1a": -2.19,
+     "nasdaq100_3a": 9.12,
+     "nasdaq100_6a": -1.72,
+     "sp500_1h": -2.58,
+     "sp500_1a": -2.64,
+     "sp500_3a": 5.49,
+     "sp500_6a": -2.03,
+     "altin_1h": -0.97,
+     "altin_1a": -1.42,
+     "altin_3a": -5.81,
+     "altin_6a": 9.04,
+     "btc_1h": 4.26,
+     "btc_1a": 2.61,
+     "btc_3a": 64.01,
+     "btc_6a": 90.26
+    },
+    {
+     "tarih": "2016-01-27",
+     "petrol": 21.1,
+     "nasdaq100_1h": 1.04,
+     "nasdaq100_1a": 2.59,
+     "nasdaq100_3a": 6.97,
+     "nasdaq100_6a": 13.9,
+     "sp500_1h": 1.57,
+     "sp500_1a": 3.46,
+     "sp500_3a": 11.27,
+     "sp500_6a": 15.06,
+     "altin_1h": 2.26,
+     "altin_1a": 9.29,
+     "altin_3a": 11.93,
+     "altin_6a": 18.86,
+     "btc_1h": -6.34,
+     "btc_1a": 9.41,
+     "btc_3a": 12.59,
+     "btc_6a": 65.67
+    },
+    {
+     "tarih": "2016-04-12",
+     "petrol": 22.0,
+     "nasdaq100_1h": 0.91,
+     "nasdaq100_1a": -3.41,
+     "nasdaq100_3a": 1.81,
+     "nasdaq100_6a": 7.25,
+     "sp500_1h": 1.9,
+     "sp500_1a": 0.12,
+     "sp500_3a": 4.39,
+     "sp500_6a": 3.64,
+     "altin_1h": -0.51,
+     "altin_1a": 0.87,
+     "altin_3a": 5.93,
+     "altin_6a": -0.51,
+     "btc_1h": 2.43,
+     "btc_1a": 6.96,
+     "btc_3a": 56.3,
+     "btc_6a": 50.77
+    },
+    {
+     "tarih": "2020-04-02",
+     "petrol": 51.7,
+     "nasdaq100_1h": 7.9,
+     "nasdaq100_1a": 14.18,
+     "nasdaq100_3a": 35.44,
+     "nasdaq100_6a": 51.7,
+     "sp500_1h": 10.4,
+     "sp500_1a": 12.02,
+     "sp500_3a": 23.87,
+     "sp500_6a": 33.79,
+     "altin_1h": 6.8,
+     "altin_1a": 4.23,
+     "altin_3a": 10.11,
+     "altin_6a": 17.88,
+     "btc_1h": 7.48,
+     "btc_1a": 32.31,
+     "btc_3a": 34.29,
+     "btc_6a": 56.31
+    },
+    {
+     "tarih": "2020-05-18",
+     "petrol": 32.5,
+     "nasdaq100_1h": 0.88,
+     "nasdaq100_1a": 6.97,
+     "nasdaq100_3a": 20.97,
+     "nasdaq100_6a": 28.73,
+     "sp500_1h": 0.05,
+     "sp500_1a": 5.4,
+     "sp500_3a": 14.49,
+     "sp500_6a": 22.78,
+     "altin_1h": 0.16,
+     "altin_1a": 0.22,
+     "altin_3a": 15.41,
+     "altin_6a": 9.01,
+     "btc_1h": -8.43,
+     "btc_1a": -2.53,
+     "btc_3a": 25.99,
+     "btc_6a": 71.86
+    },
+    {
+     "tarih": "2022-03-02",
+     "petrol": 20.2,
+     "nasdaq100_1h": -3.52,
+     "nasdaq100_1a": 4.34,
+     "nasdaq100_3a": -11.9,
+     "nasdaq100_6a": -13.84,
+     "sp500_1h": -2.48,
+     "sp500_1a": 3.63,
+     "sp500_3a": -6.5,
+     "sp500_6a": -9.84,
+     "altin_1h": 3.43,
+     "altin_1a": 0.07,
+     "altin_3a": -3.83,
+     "altin_6a": -10.2,
+     "btc_1h": -4.42,
+     "btc_1a": 5.37,
+     "btc_3a": -32.16,
+     "btc_6a": -54.35
+    },
+    {
+     "tarih": "2026-03-05",
+     "petrol": 24.2,
+     "nasdaq100_1h": -1.95,
+     "nasdaq100_1a": -3.9,
+     "nasdaq100_3a": 21.53,
+     "nasdaq100_6a": 17.83,
+     "sp500_1h": -2.31,
+     "sp500_1a": -3.63,
+     "sp500_3a": 11.03,
+     "sp500_6a": 13.42,
+     "altin_1h": 0.93,
+     "altin_1a": -7.86,
+     "altin_3a": -11.3,
+     "altin_6a": -10.61,
+     "btc_1h": -0.49,
+     "btc_1a": -5.01,
+     "btc_3a": -9.94,
+     "btc_6a": 14.72
+    }
+   ]
+  },
+  "hafta_dusus_20": {
+   "olay_sayisi": 10,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 10,
+      "ortalama": -0.83,
+      "ortanca": -0.53,
+      "pozitif": 0.4,
+      "guven": [
+       0.168,
+       0.687
+      ],
+      "en_kotu": -11.67,
+      "en_iyi": 8.88,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 10,
+      "ortalama": 5.19,
+      "ortanca": 3.38,
+      "pozitif": 0.9,
+      "guven": [
+       0.596,
+       0.982
+      ],
+      "en_kotu": -12.97,
+      "en_iyi": 19.62,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 10,
+      "ortalama": 11.46,
+      "ortanca": 18.07,
+      "pozitif": 0.7,
+      "guven": [
+       0.397,
+       0.892
+      ],
+      "en_kotu": -21.59,
+      "en_iyi": 32.74,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 10,
+      "ortalama": 23.12,
+      "ortanca": 27.0,
+      "pozitif": 0.8,
+      "guven": [
+       0.49,
+       0.943
+      ],
+      "en_kotu": -18.4,
+      "en_iyi": 51.95,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 10,
+      "ortalama": -1.21,
+      "ortanca": -0.02,
+      "pozitif": 0.5,
+      "guven": [
+       0.237,
+       0.763
+      ],
+      "en_kotu": -13.12,
+      "en_iyi": 5.85,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 10,
+      "ortalama": 1.56,
+      "ortanca": 2.57,
+      "pozitif": 0.8,
+      "guven": [
+       0.49,
+       0.943
+      ],
+      "en_kotu": -15.94,
+      "en_iyi": 12.53,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 10,
+      "ortalama": 2.98,
+      "ortanca": 9.62,
+      "pozitif": 0.6,
+      "guven": [
+       0.313,
+       0.832
+      ],
+      "en_kotu": -21.99,
+      "en_iyi": 18.44,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 10,
+      "ortalama": 9.31,
+      "ortanca": 15.1,
+      "pozitif": 0.8,
+      "guven": [
+       0.49,
+       0.943
+      ],
+      "en_kotu": -28.82,
+      "en_iyi": 25.34,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 8,
+      "ortalama": -0.49,
+      "ortanca": -0.16,
+      "pozitif": 0.5,
+      "guven": [
+       0.215,
+       0.785
+      ],
+      "en_kotu": -11.26,
+      "en_iyi": 9.11,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 8,
+      "ortalama": 1.6,
+      "ortanca": 0.49,
+      "pozitif": 0.5,
+      "guven": [
+       0.215,
+       0.785
+      ],
+      "en_kotu": -15.24,
+      "en_iyi": 17.1,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 8,
+      "ortalama": 4.52,
+      "ortanca": 3.42,
+      "pozitif": 0.625,
+      "guven": [
+       0.306,
+       0.863
+      ],
+      "en_kotu": -6.02,
+      "en_iyi": 25.53,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 8,
+      "ortalama": 9.15,
+      "ortanca": 11.18,
+      "pozitif": 0.875,
+      "guven": [
+       0.529,
+       0.978
+      ],
+      "en_kotu": -11.0,
+      "en_iyi": 28.14,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 3,
+      "ortalama": -7.29,
+      "ortanca": 7.15,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -36.71,
+      "en_iyi": 7.68,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 3,
+      "ortalama": 11.51,
+      "ortanca": 1.52,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -7.44,
+      "en_iyi": 40.44,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 3,
+      "ortalama": 6.06,
+      "ortanca": 23.32,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -43.55,
+      "en_iyi": 38.4,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 3,
+      "ortalama": 18.18,
+      "ortanca": 30.87,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -48.41,
+      "en_iyi": 72.08,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": false
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1990-10-22",
+     "petrol": -25.1,
+     "nasdaq100_1h": -3.81,
+     "nasdaq100_1a": 3.01,
+     "nasdaq100_3a": 20.05,
+     "nasdaq100_6a": 51.95,
+     "sp500_1h": -4.09,
+     "sp500_1a": 0.4,
+     "sp500_3a": 5.18,
+     "sp500_6a": 21.03
+    },
+    {
+     "tarih": "1991-01-17",
+     "petrol": -22.0,
+     "nasdaq100_1h": 5.03,
+     "nasdaq100_1a": 18.67,
+     "nasdaq100_3a": 32.74,
+     "nasdaq100_6a": 27.23,
+     "sp500_1h": 2.08,
+     "sp500_1a": 12.53,
+     "sp500_3a": 18.44,
+     "sp500_6a": 17.5
+    },
+    {
+     "tarih": "2001-09-24",
+     "petrol": -25.6,
+     "nasdaq100_1h": -3.34,
+     "nasdaq100_1a": 19.62,
+     "nasdaq100_3a": 32.43,
+     "nasdaq100_6a": 19.86,
+     "sp500_1h": 3.5,
+     "sp500_1a": 8.15,
+     "sp500_3a": 14.07,
+     "sp500_6a": 12.8,
+     "altin_1h": 0.86,
+     "altin_1a": -4.76,
+     "altin_3a": -4.04,
+     "altin_6a": 2.66
+    },
+    {
+     "tarih": "2003-03-19",
+     "petrol": -20.8,
+     "nasdaq100_1h": -0.81,
+     "nasdaq100_1a": 0.8,
+     "nasdaq100_3a": 16.09,
+     "nasdaq100_6a": 28.08,
+     "sp500_1h": -0.47,
+     "sp500_1a": 2.24,
+     "sp500_3a": 15.57,
+     "sp500_6a": 17.39,
+     "altin_1h": -1.73,
+     "altin_1a": -2.65,
+     "altin_3a": 6.28,
+     "altin_6a": 11.93
+    },
+    {
+     "tarih": "2008-09-29",
+     "petrol": -21.5,
+     "nasdaq100_1h": -5.67,
+     "nasdaq100_1a": -12.97,
+     "nasdaq100_3a": -21.59,
+     "nasdaq100_6a": -18.4,
+     "sp500_1h": -4.48,
+     "sp500_1a": -15.94,
+     "sp500_3a": -21.42,
+     "sp500_6a": -28.82,
+     "altin_1h": -2.87,
+     "altin_1a": -15.24,
+     "altin_3a": -1.53,
+     "altin_6a": 3.07
+    },
+    {
+     "tarih": "2008-12-05",
+     "petrol": -25.7,
+     "nasdaq100_1h": 2.44,
+     "nasdaq100_1a": 7.29,
+     "nasdaq100_3a": -9.61,
+     "nasdaq100_6a": 26.77,
+     "sp500_1h": 0.42,
+     "sp500_1a": 6.36,
+     "sp500_3a": -21.99,
+     "sp500_6a": 7.31,
+     "altin_1h": 9.11,
+     "altin_1a": 17.1,
+     "altin_3a": 25.53,
+     "altin_6a": 28.14
+    },
+    {
+     "tarih": "2009-01-12",
+     "petrol": -22.5,
+     "nasdaq100_1h": -0.25,
+     "nasdaq100_1a": 2.16,
+     "nasdaq100_3a": 11.28,
+     "nasdaq100_6a": 20.53,
+     "sp500_1h": -2.31,
+     "sp500_1a": -4.2,
+     "sp500_3a": -1.32,
+     "sp500_6a": 3.54,
+     "altin_1h": 2.32,
+     "altin_1a": 15.06,
+     "altin_3a": 9.07,
+     "altin_6a": 12.42
+    },
+    {
+     "tarih": "2020-03-09",
+     "petrol": -33.6,
+     "nasdaq100_1h": -11.67,
+     "nasdaq100_1a": 3.54,
+     "nasdaq100_3a": 24.58,
+     "nasdaq100_6a": 46.23,
+     "sp500_1h": -13.12,
+     "sp500_1a": 0.12,
+     "sp500_3a": 17.69,
+     "sp500_6a": 24.77,
+     "altin_1h": -11.26,
+     "altin_1a": -0.54,
+     "altin_3a": 1.83,
+     "altin_6a": 15.52,
+     "btc_1h": -36.71,
+     "btc_1a": -7.44,
+     "btc_3a": 23.32,
+     "btc_6a": 30.87
+    },
+    {
+     "tarih": "2020-04-15",
+     "petrol": -20.1,
+     "nasdaq100_1h": 0.85,
+     "nasdaq100_1a": 6.53,
+     "nasdaq100_3a": 24.55,
+     "nasdaq100_6a": 39.5,
+     "sp500_1h": 0.57,
+     "sp500_1a": 2.89,
+     "sp500_3a": 15.92,
+     "sp500_6a": 25.34,
+     "altin_1h": 0.09,
+     "altin_1a": 1.52,
+     "altin_3a": 5.01,
+     "altin_6a": 10.43,
+     "btc_1h": 7.15,
+     "btc_1a": 40.44,
+     "btc_3a": 38.4,
+     "btc_6a": 72.08
+    },
+    {
+     "tarih": "2022-03-15",
+     "petrol": -22.0,
+     "nasdaq100_1h": 8.88,
+     "nasdaq100_1a": 3.23,
+     "nasdaq100_3a": -15.95,
+     "nasdaq100_6a": -10.59,
+     "sp500_1h": 5.85,
+     "sp500_1a": 3.05,
+     "sp500_3a": -12.36,
+     "sp500_6a": -7.74,
+     "altin_1h": -0.42,
+     "altin_1a": 2.34,
+     "altin_3a": -6.02,
+     "altin_6a": -11.0,
+     "btc_1h": 7.68,
+     "btc_1a": 1.52,
+     "btc_3a": -43.55,
+     "btc_6a": -48.41
+    }
+   ]
+  },
+  "ay_artis_20": {
+   "olay_sayisi": 48,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 47,
+      "ortalama": -0.32,
+      "ortanca": 0.37,
+      "pozitif": 0.511,
+      "guven": [
+       0.372,
+       0.647
+      ],
+      "en_kotu": -14.45,
+      "en_iyi": 7.08,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 47,
+      "ortalama": 0.98,
+      "ortanca": 1.99,
+      "pozitif": 0.574,
+      "guven": [
+       0.433,
+       0.705
+      ],
+      "en_kotu": -16.73,
+      "en_iyi": 17.16,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 47,
+      "ortalama": 3.36,
+      "ortanca": 4.73,
+      "pozitif": 0.766,
+      "guven": [
+       0.628,
+       0.864
+      ],
+      "en_kotu": -28.01,
+      "en_iyi": 34.6,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 45,
+      "ortalama": 9.25,
+      "ortanca": 12.0,
+      "pozitif": 0.711,
+      "guven": [
+       0.566,
+       0.823
+      ],
+      "en_kotu": -47.7,
+      "en_iyi": 57.92,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 47,
+      "ortalama": -0.23,
+      "ortanca": 0.16,
+      "pozitif": 0.532,
+      "guven": [
+       0.392,
+       0.667
+      ],
+      "en_kotu": -8.74,
+      "en_iyi": 4.03,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 47,
+      "ortalama": 0.43,
+      "ortanca": 0.76,
+      "pozitif": 0.574,
+      "guven": [
+       0.433,
+       0.705
+      ],
+      "en_kotu": -10.26,
+      "en_iyi": 11.23,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 47,
+      "ortalama": 1.78,
+      "ortanca": 3.44,
+      "pozitif": 0.617,
+      "guven": [
+       0.474,
+       0.742
+      ],
+      "en_kotu": -17.63,
+      "en_iyi": 21.13,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 45,
+      "ortalama": 5.05,
+      "ortanca": 5.35,
+      "pozitif": 0.667,
+      "guven": [
+       0.521,
+       0.786
+      ],
+      "en_kotu": -23.22,
+      "en_iyi": 29.38,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 31,
+      "ortalama": 0.09,
+      "ortanca": -0.07,
+      "pozitif": 0.484,
+      "guven": [
+       0.32,
+       0.652
+      ],
+      "en_kotu": -4.21,
+      "en_iyi": 5.09,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 31,
+      "ortalama": 1.4,
+      "ortanca": 1.35,
+      "pozitif": 0.548,
+      "guven": [
+       0.378,
+       0.708
+      ],
+      "en_kotu": -8.86,
+      "en_iyi": 17.91,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 31,
+      "ortalama": 1.01,
+      "ortanca": 0.19,
+      "pozitif": 0.516,
+      "guven": [
+       0.348,
+       0.68
+      ],
+      "en_kotu": -13.01,
+      "en_iyi": 13.37,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 29,
+      "ortalama": 4.02,
+      "ortanca": 2.12,
+      "pozitif": 0.621,
+      "guven": [
+       0.44,
+       0.773
+      ],
+      "en_kotu": -17.96,
+      "en_iyi": 29.58,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 15,
+      "ortalama": -2.73,
+      "ortanca": -0.49,
+      "pozitif": 0.467,
+      "guven": [
+       0.248,
+       0.699
+      ],
+      "en_kotu": -32.31,
+      "en_iyi": 14.73,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 15,
+      "ortalama": 6.68,
+      "ortanca": 0.72,
+      "pozitif": 0.533,
+      "guven": [
+       0.301,
+       0.752
+      ],
+      "en_kotu": -28.29,
+      "en_iyi": 64.73,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 15,
+      "ortalama": 15.28,
+      "ortanca": 11.98,
+      "pozitif": 0.533,
+      "guven": [
+       0.301,
+       0.752
+      ],
+      "en_kotu": -49.85,
+      "en_iyi": 152.89,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 13,
+      "ortalama": 27.73,
+      "ortanca": 6.31,
+      "pozitif": 0.538,
+      "guven": [
+       0.291,
+       0.768
+      ],
+      "en_kotu": -52.42,
+      "en_iyi": 240.94,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1998-07-15",
+     "petrol": 27.5,
+     "nasdaq100_1h": -1.31,
+     "nasdaq100_1a": -8.25,
+     "nasdaq100_3a": -14.76,
+     "nasdaq100_6a": 34.43,
+     "sp500_1h": -0.91,
+     "sp500_1a": -9.54,
+     "sp500_3a": -14.41,
+     "sp500_6a": 5.07
+    },
+    {
+     "tarih": "1998-09-30",
+     "petrol": 21.8,
+     "nasdaq100_1h": -14.45,
+     "nasdaq100_1a": 4.09,
+     "nasdaq100_3a": 34.6,
+     "nasdaq100_6a": 56.55,
+     "sp500_1h": -4.56,
+     "sp500_1a": 8.03,
+     "sp500_3a": 21.13,
+     "sp500_6a": 26.49
+    },
+    {
+     "tarih": "1999-01-11",
+     "petrol": 23.7,
+     "nasdaq100_1h": -0.93,
+     "nasdaq100_1a": -2.8,
+     "nasdaq100_3a": 10.95,
+     "nasdaq100_6a": 19.2,
+     "sp500_1h": -1.63,
+     "sp500_1a": -3.19,
+     "sp500_3a": 7.5,
+     "sp500_6a": 10.7
+    },
+    {
+     "tarih": "1999-03-12",
+     "petrol": 22.1,
+     "nasdaq100_1h": 2.23,
+     "nasdaq100_1a": 11.13,
+     "nasdaq100_3a": 2.65,
+     "nasdaq100_6a": 26.17,
+     "sp500_1h": 0.36,
+     "sp500_1a": 4.15,
+     "sp500_3a": -0.07,
+     "sp500_6a": 4.41
+    },
+    {
+     "tarih": "1999-07-02",
+     "petrol": 20.8,
+     "nasdaq100_1h": 1.92,
+     "nasdaq100_1a": -3.28,
+     "nasdaq100_3a": 2.41,
+     "nasdaq100_6a": 57.92,
+     "sp500_1h": 0.87,
+     "sp500_1a": -4.49,
+     "sp500_3a": -7.79,
+     "sp500_6a": 5.61
+    },
+    {
+     "tarih": "1999-11-22",
+     "petrol": 23.3,
+     "nasdaq100_1h": 0.45,
+     "nasdaq100_1a": 16.81,
+     "nasdaq100_3a": 30.04,
+     "nasdaq100_6a": 7.05,
+     "sp500_1h": -0.92,
+     "sp500_1a": 1.07,
+     "sp500_3a": -5.27,
+     "sp500_6a": -1.42
+    },
+    {
+     "tarih": "2000-05-11",
+     "petrol": 21.0,
+     "nasdaq100_1h": 1.32,
+     "nasdaq100_1a": 11.2,
+     "nasdaq100_3a": 6.32,
+     "nasdaq100_6a": -9.6,
+     "sp500_1h": 2.09,
+     "sp500_1a": 3.49,
+     "sp500_3a": 3.72,
+     "sp500_6a": -0.54
+    },
+    {
+     "tarih": "2000-08-25",
+     "petrol": 21.9,
+     "nasdaq100_1h": 4.27,
+     "nasdaq100_1a": -5.85,
+     "nasdaq100_3a": -28.01,
+     "nasdaq100_6a": -47.7,
+     "sp500_1h": 0.95,
+     "sp500_1a": -3.83,
+     "sp500_3a": -10.93,
+     "sp500_6a": -17.3
+    },
+    {
+     "tarih": "2001-01-19",
+     "petrol": 24.4,
+     "nasdaq100_1h": -0.9,
+     "nasdaq100_1a": -16.69,
+     "nasdaq100_3a": -27.19,
+     "nasdaq100_6a": -36.87,
+     "sp500_1h": 0.92,
+     "sp500_1a": -3.05,
+     "sp500_3a": -7.42,
+     "sp500_6a": -9.81,
+     "altin_1h": -0.57,
+     "altin_1a": -2.31,
+     "altin_3a": 0.19,
+     "altin_6a": 2.12
+    },
+    {
+     "tarih": "2002-03-08",
+     "petrol": 20.7,
+     "nasdaq100_1h": -3.84,
+     "nasdaq100_1a": -11.47,
+     "nasdaq100_3a": -26.68,
+     "nasdaq100_6a": -40.7,
+     "sp500_1h": 0.16,
+     "sp500_1a": -3.57,
+     "sp500_3a": -11.75,
+     "sp500_6a": -23.22,
+     "altin_1h": -0.07,
+     "altin_1a": 3.45,
+     "altin_3a": 11.89,
+     "altin_6a": 10.27
+    },
+    {
+     "tarih": "2002-05-13",
+     "petrol": 21.7,
+     "nasdaq100_1h": 4.08,
+     "nasdaq100_1a": -9.52,
+     "nasdaq100_3a": -24.37,
+     "nasdaq100_6a": -21.67,
+     "sp500_1h": 1.61,
+     "sp500_1a": -5.05,
+     "sp500_3a": -15.89,
+     "sp500_6a": -18.46,
+     "altin_1h": 1.64,
+     "altin_1a": 3.12,
+     "altin_3a": 1.13,
+     "altin_6a": 3.41
+    },
+    {
+     "tarih": "2002-12-26",
+     "petrol": 22.6,
+     "nasdaq100_1h": 1.12,
+     "nasdaq100_1a": -2.0,
+     "nasdaq100_3a": 4.47,
+     "nasdaq100_6a": 19.49,
+     "sp500_1h": 2.18,
+     "sp500_1a": -3.18,
+     "sp500_3a": -2.38,
+     "sp500_6a": 10.81,
+     "altin_1h": -0.8,
+     "altin_1a": 5.53,
+     "altin_3a": -5.79,
+     "altin_6a": -1.43
+    },
+    {
+     "tarih": "2004-10-07",
+     "petrol": 21.7,
+     "nasdaq100_1h": -2.1,
+     "nasdaq100_1a": 4.77,
+     "nasdaq100_3a": 6.99,
+     "nasdaq100_6a": 3.02,
+     "sp500_1h": -2.42,
+     "sp500_1a": 3.14,
+     "sp500_3a": 5.06,
+     "sp500_6a": 5.35,
+     "altin_1h": 0.02,
+     "altin_1a": 3.73,
+     "altin_3a": 0.72,
+     "altin_6a": 2.03
+    },
+    {
+     "tarih": "2005-03-09",
+     "petrol": 20.7,
+     "nasdaq100_1h": -2.35,
+     "nasdaq100_1a": -2.39,
+     "nasdaq100_3a": 0.37,
+     "nasdaq100_6a": 5.12,
+     "sp500_1h": -1.57,
+     "sp500_1a": -2.14,
+     "sp500_3a": -1.02,
+     "sp500_6a": 2.43,
+     "altin_1h": 0.36,
+     "altin_1a": -3.44,
+     "altin_3a": -3.94,
+     "altin_6a": 0.63
+    },
+    {
+     "tarih": "2005-06-17",
+     "petrol": 24.3,
+     "nasdaq100_1h": -2.47,
+     "nasdaq100_1a": 2.58,
+     "nasdaq100_3a": 3.99,
+     "nasdaq100_6a": 9.79,
+     "sp500_1h": -2.09,
+     "sp500_1a": 0.9,
+     "sp500_3a": 1.72,
+     "sp500_6a": 4.14,
+     "altin_1h": 0.5,
+     "altin_1a": -4.02,
+     "altin_3a": 4.84,
+     "altin_6a": 14.85
+    },
+    {
+     "tarih": "2006-04-21",
+     "petrol": 22.8,
+     "nasdaq100_1h": -0.49,
+     "nasdaq100_1a": -6.33,
+     "nasdaq100_3a": -15.05,
+     "nasdaq100_6a": 0.03,
+     "sp500_1h": -0.05,
+     "sp500_1a": -3.37,
+     "sp500_3a": -5.41,
+     "sp500_6a": 4.37,
+     "altin_1h": 3.1,
+     "altin_1a": 3.88,
+     "altin_3a": -1.99,
+     "altin_6a": -6.2
+    },
+    {
+     "tarih": "2007-09-20",
+     "petrol": 20.7,
+     "nasdaq100_1h": 3.14,
+     "nasdaq100_1a": 4.84,
+     "nasdaq100_3a": 1.82,
+     "nasdaq100_6a": -13.81,
+     "sp500_1h": 0.83,
+     "sp500_1a": -1.19,
+     "sp500_3a": -3.86,
+     "sp500_6a": -12.46,
+     "altin_1h": 0.04,
+     "altin_1a": 4.31,
+     "altin_3a": 9.12,
+     "altin_6a": 25.56
+    },
+    {
+     "tarih": "2008-03-07",
+     "petrol": 20.6,
+     "nasdaq100_1h": 0.37,
+     "nasdaq100_1a": 9.27,
+     "nasdaq100_3a": 16.57,
+     "nasdaq100_6a": 3.56,
+     "sp500_1h": -0.4,
+     "sp500_1a": 5.96,
+     "sp500_3a": 5.2,
+     "sp500_6a": -3.95,
+     "altin_1h": 2.67,
+     "altin_1a": -6.5,
+     "altin_3a": -7.9,
+     "altin_6a": -17.96
+    },
+    {
+     "tarih": "2009-01-21",
+     "petrol": 36.8,
+     "nasdaq100_1h": 4.23,
+     "nasdaq100_1a": -1.1,
+     "nasdaq100_3a": 12.65,
+     "nasdaq100_6a": 31.98,
+     "sp500_1h": 4.03,
+     "sp500_1a": -8.35,
+     "sp500_3a": 0.39,
+     "sp500_6a": 13.55,
+     "altin_1h": 4.53,
+     "altin_1a": 17.91,
+     "altin_3a": 4.97,
+     "altin_6a": 12.17
+    },
+    {
+     "tarih": "2009-03-23",
+     "petrol": 34.8,
+     "nasdaq100_1h": -3.1,
+     "nasdaq100_1a": 6.03,
+     "nasdaq100_3a": 13.24,
+     "nasdaq100_6a": 37.45,
+     "sp500_1h": -4.3,
+     "sp500_1a": 2.51,
+     "sp500_3a": 8.52,
+     "sp500_6a": 29.38,
+     "altin_1h": -3.84,
+     "altin_1a": -6.33,
+     "altin_3a": -3.31,
+     "altin_6a": 5.42
+    },
+    {
+     "tarih": "2009-05-22",
+     "petrol": 29.0,
+     "nasdaq100_1h": 5.31,
+     "nasdaq100_1a": 7.93,
+     "nasdaq100_3a": 20.14,
+     "nasdaq100_6a": 29.43,
+     "sp500_1h": 3.62,
+     "sp500_1a": 3.86,
+     "sp500_3a": 15.69,
+     "sp500_6a": 23.04,
+     "altin_1h": 2.12,
+     "altin_1a": -2.39,
+     "altin_3a": -0.55,
+     "altin_6a": 19.6
+    },
+    {
+     "tarih": "2009-10-27",
+     "petrol": 20.5,
+     "nasdaq100_1h": -2.51,
+     "nasdaq100_1a": 4.13,
+     "nasdaq100_3a": 4.73,
+     "nasdaq100_6a": 16.48,
+     "sp500_1h": -1.69,
+     "sp500_1a": 4.44,
+     "sp500_3a": 2.7,
+     "sp500_6a": 11.31,
+     "altin_1h": 4.79,
+     "altin_1a": 14.71,
+     "altin_3a": 6.11,
+     "altin_6a": 12.27
+    },
+    {
+     "tarih": "2011-03-09",
+     "petrol": 21.0,
+     "nasdaq100_1h": -5.15,
+     "nasdaq100_1a": -0.07,
+     "nasdaq100_3a": -3.01,
+     "nasdaq100_6a": -4.26,
+     "sp500_1h": -4.78,
+     "sp500_1a": 0.62,
+     "sp500_3a": -3.07,
+     "sp500_6a": -9.2,
+     "altin_1h": -2.33,
+     "altin_1a": 3.09,
+     "altin_3a": 7.61,
+     "altin_6a": 26.93
+    },
+    {
+     "tarih": "2011-11-03",
+     "petrol": 24.8,
+     "nasdaq100_1h": -2.35,
+     "nasdaq100_1a": -2.77,
+     "nasdaq100_3a": 5.41,
+     "nasdaq100_6a": 14.23,
+     "sp500_1h": -1.7,
+     "sp500_1a": -1.34,
+     "sp500_3a": 5.11,
+     "sp500_6a": 10.34,
+     "altin_1h": -0.3,
+     "altin_1a": -0.97,
+     "altin_3a": -0.42,
+     "altin_6a": -7.37
+    },
+    {
+     "tarih": "2015-04-15",
+     "petrol": 28.0,
+     "nasdaq100_1h": 0.82,
+     "nasdaq100_1a": 1.58,
+     "nasdaq100_3a": 2.35,
+     "nasdaq100_6a": -1.75,
+     "sp500_1h": 0.06,
+     "sp500_1a": 0.76,
+     "sp500_3a": 0.04,
+     "sp500_6a": -5.34,
+     "altin_1h": -1.22,
+     "altin_1a": 2.0,
+     "altin_3a": -4.52,
+     "altin_6a": -1.78,
+     "btc_1h": 4.62,
+     "btc_1a": 6.15,
+     "btc_3a": 27.7,
+     "btc_6a": 12.58
+    },
+    {
+     "tarih": "2016-03-07",
+     "petrol": 22.8,
+     "nasdaq100_1h": 1.49,
+     "nasdaq100_1a": 5.59,
+     "nasdaq100_3a": 5.12,
+     "nasdaq100_6a": 11.51,
+     "sp500_1h": 0.89,
+     "sp500_1a": 3.24,
+     "sp500_3a": 5.38,
+     "sp500_6a": 8.9,
+     "altin_1h": -1.49,
+     "altin_1a": -3.22,
+     "altin_3a": -1.47,
+     "altin_6a": 4.66,
+     "btc_1h": 0.51,
+     "btc_1a": 2.19,
+     "btc_3a": 41.32,
+     "btc_6a": 46.41
+    },
+    {
+     "tarih": "2016-05-18",
+     "petrol": 21.1,
+     "nasdaq100_1h": 3.19,
+     "nasdaq100_1a": 0.83,
+     "nasdaq100_3a": 10.77,
+     "nasdaq100_6a": 10.47,
+     "sp500_1h": 2.1,
+     "sp500_1a": 1.15,
+     "sp500_3a": 6.57,
+     "sp500_6a": 6.32,
+     "altin_1h": -3.94,
+     "altin_1a": 1.48,
+     "altin_3a": 5.42,
+     "altin_6a": -3.95,
+     "btc_1h": -1.1,
+     "btc_1a": 64.73,
+     "btc_3a": 26.09,
+     "btc_6a": 63.7
+    },
+    {
+     "tarih": "2016-12-12",
+     "petrol": 21.5,
+     "nasdaq100_1h": 1.24,
+     "nasdaq100_1a": 3.61,
+     "nasdaq100_3a": 10.67,
+     "nasdaq100_6a": 17.11,
+     "sp500_1h": 0.25,
+     "sp500_1a": 0.81,
+     "sp500_3a": 5.16,
+     "sp500_6a": 7.64,
+     "altin_1h": -1.98,
+     "altin_1a": 2.76,
+     "altin_3a": 3.34,
+     "altin_6a": 8.82,
+     "btc_1h": 1.62,
+     "btc_1a": -0.3,
+     "btc_3a": 57.92,
+     "btc_6a": 240.94
+    },
+    {
+     "tarih": "2020-05-14",
+     "petrol": 36.0,
+     "nasdaq100_1h": 3.12,
+     "nasdaq100_1a": 6.26,
+     "nasdaq100_3a": 22.91,
+     "nasdaq100_6a": 30.05,
+     "sp500_1h": 3.37,
+     "sp500_1a": 6.62,
+     "sp500_3a": 18.26,
+     "sp500_6a": 24.0,
+     "altin_1h": -1.01,
+     "altin_1a": -0.05,
+     "altin_3a": 13.37,
+     "altin_6a": 7.78,
+     "btc_1h": -6.7,
+     "btc_1a": -2.66,
+     "btc_3a": 21.07,
+     "btc_6a": 67.22
+    },
+    {
+     "tarih": "2020-11-30",
+     "petrol": 26.8,
+     "nasdaq100_1h": 2.67,
+     "nasdaq100_1a": 4.7,
+     "nasdaq100_3a": 8.27,
+     "nasdaq100_6a": 11.56,
+     "sp500_1h": 1.94,
+     "sp500_1a": 3.05,
+     "sp500_3a": 7.74,
+     "sp500_6a": 16.08,
+     "altin_1h": 5.09,
+     "altin_1a": 6.63,
+     "altin_3a": -2.97,
+     "altin_6a": 7.14,
+     "btc_1h": -2.21,
+     "btc_1a": 46.95,
+     "btc_3a": 152.89,
+     "btc_6a": 90.22
+    },
+    {
+     "tarih": "2021-02-25",
+     "petrol": 20.6,
+     "nasdaq100_1h": -2.84,
+     "nasdaq100_1a": 1.18,
+     "nasdaq100_3a": 6.47,
+     "nasdaq100_6a": 19.1,
+     "sp500_1h": -1.59,
+     "sp500_1a": 3.79,
+     "sp500_3a": 9.7,
+     "sp500_6a": 16.73,
+     "altin_1h": -4.21,
+     "altin_1a": -2.43,
+     "altin_3a": 6.78,
+     "altin_6a": 1.12,
+     "btc_1h": 3.12,
+     "btc_1a": 18.86,
+     "btc_3a": -18.38,
+     "btc_6a": -0.32
+    },
+    {
+     "tarih": "2022-01-18",
+     "petrol": 20.4,
+     "nasdaq100_1h": -6.98,
+     "nasdaq100_1a": -6.83,
+     "nasdaq100_3a": -6.58,
+     "nasdaq100_6a": -19.47,
+     "sp500_1h": -4.82,
+     "sp500_1a": -4.3,
+     "sp500_3a": -2.51,
+     "sp500_6a": -13.99,
+     "altin_1h": 2.21,
+     "altin_1a": 4.94,
+     "altin_3a": 8.09,
+     "altin_6a": -5.61,
+     "btc_1h": -12.79,
+     "btc_1a": -4.34,
+     "btc_3a": -2.06,
+     "btc_6a": -44.8
+    },
+    {
+     "tarih": "2022-03-21",
+     "petrol": 22.9,
+     "nasdaq100_1h": 4.25,
+     "nasdaq100_1a": -2.63,
+     "nasdaq100_3a": -21.63,
+     "nasdaq100_6a": -16.85,
+     "sp500_1h": 2.56,
+     "sp500_1a": -0.04,
+     "sp500_3a": -17.63,
+     "sp500_6a": -12.58,
+     "altin_1h": 0.53,
+     "altin_1a": 1.35,
+     "altin_3a": -4.61,
+     "altin_6a": -13.02,
+     "btc_1h": 14.73,
+     "btc_1a": 0.72,
+     "btc_3a": -49.85,
+     "btc_6a": -52.42
+    },
+    {
+     "tarih": "2022-06-09",
+     "petrol": 21.8,
+     "nasdaq100_1h": -9.31,
+     "nasdaq100_1a": -1.17,
+     "nasdaq100_3a": 0.42,
+     "nasdaq100_6a": -5.15,
+     "sp500_1h": -8.74,
+     "sp500_1a": -2.95,
+     "sp500_3a": -0.29,
+     "sp500_6a": -1.35,
+     "altin_1h": -0.16,
+     "altin_1a": -5.96,
+     "altin_3a": -7.16,
+     "altin_6a": -2.77,
+     "btc_1h": -32.31,
+     "btc_1a": -28.29,
+     "btc_3a": -35.81,
+     "btc_6a": -42.77
+    },
+    {
+     "tarih": "2023-04-14",
+     "petrol": 22.6,
+     "nasdaq100_1h": -0.6,
+     "nasdaq100_1a": 1.99,
+     "nasdaq100_3a": 19.01,
+     "nasdaq100_6a": 14.65,
+     "sp500_1h": -0.1,
+     "sp500_1a": -0.33,
+     "sp500_3a": 8.89,
+     "sp500_6a": 4.6,
+     "altin_1h": -1.26,
+     "altin_1a": 0.2,
+     "altin_3a": -2.55,
+     "altin_6a": -3.69,
+     "btc_1h": -10.53,
+     "btc_1a": -11.66,
+     "btc_3a": -0.5,
+     "btc_6a": -11.89
+    },
+    {
+     "tarih": "2025-06-20",
+     "petrol": 20.3,
+     "nasdaq100_1h": 4.2,
+     "nasdaq100_1a": 6.65,
+     "nasdaq100_3a": 13.87,
+     "nasdaq100_6a": 17.2,
+     "sp500_1h": 3.44,
+     "sp500_1a": 5.51,
+     "sp500_3a": 11.67,
+     "sp500_6a": 14.52,
+     "altin_1h": -2.9,
+     "altin_1a": -0.81,
+     "altin_3a": 9.45,
+     "altin_6a": 29.58,
+     "btc_1h": 3.66,
+     "btc_1a": 13.54,
+     "btc_3a": 11.98,
+     "btc_6a": -14.72
+    },
+    {
+     "tarih": "2026-03-04",
+     "petrol": 21.1,
+     "nasdaq100_1h": -0.51,
+     "nasdaq100_1a": -4.18,
+     "nasdaq100_3a": 21.83,
+     "nasdaq100_6a": 16.14,
+     "sp500_1h": -1.36,
+     "sp500_1a": -4.18,
+     "sp500_3a": 9.96,
+     "sp500_6a": 11.6,
+     "altin_1h": 0.86,
+     "altin_1a": -8.86,
+     "altin_3a": -13.01,
+     "altin_6a": -14.02,
+     "btc_1h": -3.45,
+     "btc_1a": -7.95,
+     "btc_3a": -11.96,
+     "btc_6a": 6.31
+    },
+    {
+     "tarih": "2026-05-18",
+     "petrol": 30.7,
+     "nasdaq100_1h": 1.68,
+     "nasdaq100_1a": 2.33,
+     "nasdaq100_3a": 3.45,
+     "sp500_1h": 0.95,
+     "sp500_1a": 0.23,
+     "sp500_3a": 4.62,
+     "altin_1h": -0.76,
+     "altin_1a": -3.87,
+     "altin_3a": -1.85,
+     "btc_1h": 0.42,
+     "btc_1a": -16.29,
+     "btc_3a": -16.18
+    },
+    {
+     "tarih": "2026-07-23",
+     "petrol": 24.7,
+     "nasdaq100_1h": -1.22,
+     "nasdaq100_1a": 3.0,
+     "nasdaq100_3a": 1.77,
+     "sp500_1h": 0.4,
+     "sp500_1a": 3.59,
+     "sp500_3a": 3.44,
+     "altin_1h": 1.23,
+     "altin_1a": 15.56,
+     "altin_3a": 0.25,
+     "btc_1h": -0.49,
+     "btc_1a": 18.51,
+     "btc_3a": 25.01
+    },
+    {
+     "tarih": "2026-10-26",
+     "petrol": 23.5
+    }
+   ]
+  },
+  "ay_dusus_20": {
+   "olay_sayisi": 25,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 25,
+      "ortalama": 0.52,
+      "ortanca": 0.3,
+      "pozitif": 0.56,
+      "guven": [
+       0.371,
+       0.733
+      ],
+      "en_kotu": -13.04,
+      "en_iyi": 11.31,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 25,
+      "ortalama": 2.01,
+      "ortanca": 0.14,
+      "pozitif": 0.52,
+      "guven": [
+       0.335,
+       0.7
+      ],
+      "en_kotu": -12.65,
+      "en_iyi": 20.15,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 25,
+      "ortalama": 3.6,
+      "ortanca": 1.91,
+      "pozitif": 0.52,
+      "guven": [
+       0.335,
+       0.7
+      ],
+      "en_kotu": -35.56,
+      "en_iyi": 37.38,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 24,
+      "ortalama": 8.89,
+      "ortanca": 8.63,
+      "pozitif": 0.708,
+      "guven": [
+       0.508,
+       0.851
+      ],
+      "en_kotu": -33.98,
+      "en_iyi": 51.95,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 25,
+      "ortalama": 0.98,
+      "ortanca": 1.18,
+      "pozitif": 0.6,
+      "guven": [
+       0.407,
+       0.766
+      ],
+      "en_kotu": -4.09,
+      "en_iyi": 12.1,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 25,
+      "ortalama": 1.59,
+      "ortanca": 0.92,
+      "pozitif": 0.64,
+      "guven": [
+       0.445,
+       0.798
+      ],
+      "en_kotu": -8.37,
+      "en_iyi": 13.74,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 25,
+      "ortalama": 1.0,
+      "ortanca": 0.87,
+      "pozitif": 0.6,
+      "guven": [
+       0.407,
+       0.766
+      ],
+      "en_kotu": -29.58,
+      "en_iyi": 25.77,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 24,
+      "ortalama": 4.21,
+      "ortanca": 5.08,
+      "pozitif": 0.667,
+      "guven": [
+       0.467,
+       0.82
+      ],
+      "en_kotu": -33.36,
+      "en_iyi": 34.55,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 18,
+      "ortalama": 0.37,
+      "ortanca": 0.82,
+      "pozitif": 0.611,
+      "guven": [
+       0.386,
+       0.797
+      ],
+      "en_kotu": -8.22,
+      "en_iyi": 8.97,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 18,
+      "ortalama": 0.45,
+      "ortanca": 1.32,
+      "pozitif": 0.556,
+      "guven": [
+       0.337,
+       0.754
+      ],
+      "en_kotu": -14.29,
+      "en_iyi": 11.14,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 18,
+      "ortalama": 3.1,
+      "ortanca": 3.4,
+      "pozitif": 0.667,
+      "guven": [
+       0.437,
+       0.837
+      ],
+      "en_kotu": -10.22,
+      "en_iyi": 15.95,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 17,
+      "ortalama": 8.39,
+      "ortanca": 7.96,
+      "pozitif": 0.824,
+      "guven": [
+       0.59,
+       0.938
+      ],
+      "en_kotu": -11.2,
+      "en_iyi": 24.65,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 10,
+      "ortalama": -4.85,
+      "ortanca": -4.77,
+      "pozitif": 0.4,
+      "guven": [
+       0.168,
+       0.687
+      ],
+      "en_kotu": -30.0,
+      "en_iyi": 6.06,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 10,
+      "ortalama": -9.15,
+      "ortanca": -10.97,
+      "pozitif": 0.3,
+      "guven": [
+       0.108,
+       0.603
+      ],
+      "en_kotu": -47.89,
+      "en_iyi": 32.14,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 10,
+      "ortalama": -4.74,
+      "ortanca": -2.42,
+      "pozitif": 0.4,
+      "guven": [
+       0.168,
+       0.687
+      ],
+      "en_kotu": -50.26,
+      "en_iyi": 34.96,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 9,
+      "ortalama": 14.99,
+      "ortanca": 25.71,
+      "pozitif": 0.667,
+      "guven": [
+       0.354,
+       0.879
+      ],
+      "en_kotu": -54.13,
+      "en_iyi": 58.41,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-02-03",
+     "petrol": -33.0,
+     "nasdaq100_1h": 2.89,
+     "nasdaq100_1a": 4.47,
+     "nasdaq100_3a": 17.06,
+     "nasdaq100_6a": 6.17,
+     "sp500_1h": 1.07,
+     "sp500_1a": 4.85,
+     "sp500_3a": 11.11,
+     "sp500_6a": 10.3
+    },
+    {
+     "tarih": "1986-06-10",
+     "petrol": -21.8,
+     "nasdaq100_1h": 0.3,
+     "nasdaq100_1a": -2.41,
+     "nasdaq100_3a": -7.81,
+     "nasdaq100_6a": -7.11,
+     "sp500_1h": 1.99,
+     "sp500_1a": 1.43,
+     "sp500_3a": 3.38,
+     "sp500_6a": 4.05
+    },
+    {
+     "tarih": "1990-10-22",
+     "petrol": -21.4,
+     "nasdaq100_1h": -3.81,
+     "nasdaq100_1a": 3.01,
+     "nasdaq100_3a": 20.05,
+     "nasdaq100_6a": 51.95,
+     "sp500_1h": -4.09,
+     "sp500_1a": 0.4,
+     "sp500_3a": 5.18,
+     "sp500_6a": 21.03
+    },
+    {
+     "tarih": "1991-01-17",
+     "petrol": -22.9,
+     "nasdaq100_1h": 5.03,
+     "nasdaq100_1a": 18.67,
+     "nasdaq100_3a": 32.74,
+     "nasdaq100_6a": 27.23,
+     "sp500_1h": 2.08,
+     "sp500_1a": 12.53,
+     "sp500_3a": 18.44,
+     "sp500_6a": 17.5
+    },
+    {
+     "tarih": "1998-04-24",
+     "petrol": -20.7,
+     "nasdaq100_1h": 0.11,
+     "nasdaq100_1a": -2.88,
+     "nasdaq100_3a": 12.68,
+     "nasdaq100_6a": 7.24,
+     "sp500_1h": 1.18,
+     "sp500_1a": 0.23,
+     "sp500_3a": 2.97,
+     "sp500_6a": -3.36
+    },
+    {
+     "tarih": "1998-11-25",
+     "petrol": -24.5,
+     "nasdaq100_1h": 1.29,
+     "nasdaq100_1a": 12.98,
+     "nasdaq100_3a": 24.44,
+     "nasdaq100_6a": 28.44,
+     "sp500_1h": -1.32,
+     "sp500_1a": 3.32,
+     "sp500_3a": 5.61,
+     "sp500_6a": 9.93
+    },
+    {
+     "tarih": "2000-04-06",
+     "petrol": -24.7,
+     "nasdaq100_1h": -13.04,
+     "nasdaq100_1a": -9.75,
+     "nasdaq100_3a": -7.18,
+     "nasdaq100_6a": -16.21,
+     "sp500_1h": -4.05,
+     "sp500_1a": -4.58,
+     "sp500_3a": -2.98,
+     "sp500_6a": -4.33
+    },
+    {
+     "tarih": "2000-12-20",
+     "petrol": -28.2,
+     "nasdaq100_1h": 11.31,
+     "nasdaq100_1a": 20.15,
+     "nasdaq100_3a": -27.38,
+     "nasdaq100_6a": -22.11,
+     "sp500_1h": 5.07,
+     "sp500_1a": 6.15,
+     "sp500_3a": -11.28,
+     "sp500_6a": -3.29,
+     "altin_1h": 0.99,
+     "altin_1a": -3.01,
+     "altin_3a": -3.89,
+     "altin_6a": -0.04
+    },
+    {
+     "tarih": "2001-09-24",
+     "petrol": -24.3,
+     "nasdaq100_1h": -3.34,
+     "nasdaq100_1a": 19.62,
+     "nasdaq100_3a": 32.43,
+     "nasdaq100_6a": 19.86,
+     "sp500_1h": 3.5,
+     "sp500_1a": 8.15,
+     "sp500_3a": 14.07,
+     "sp500_6a": 12.8,
+     "altin_1h": 0.86,
+     "altin_1a": -4.76,
+     "altin_3a": -4.04,
+     "altin_6a": 2.66
+    },
+    {
+     "tarih": "2003-03-21",
+     "petrol": -26.3,
+     "nasdaq100_1h": -4.24,
+     "nasdaq100_1a": -0.87,
+     "nasdaq100_3a": 11.92,
+     "nasdaq100_6a": 27.37,
+     "sp500_1h": -3.6,
+     "sp500_1a": -0.25,
+     "sp500_3a": 11.15,
+     "sp500_6a": 15.69,
+     "altin_1h": 0.83,
+     "altin_1a": 0.37,
+     "altin_3a": 9.29,
+     "altin_6a": 17.12
+    },
+    {
+     "tarih": "2008-08-11",
+     "petrol": -21.1,
+     "nasdaq100_1h": -0.44,
+     "nasdaq100_1a": -10.47,
+     "nasdaq100_3a": -35.56,
+     "nasdaq100_6a": -33.98,
+     "sp500_1h": -2.05,
+     "sp500_1a": -5.61,
+     "sp500_3a": -29.58,
+     "sp500_6a": -33.36,
+     "altin_1h": -2.65,
+     "altin_1a": -7.74,
+     "altin_3a": -9.24,
+     "altin_6a": 8.63
+    },
+    {
+     "tarih": "2008-10-10",
+     "petrol": -24.6,
+     "nasdaq100_1h": 3.3,
+     "nasdaq100_1a": 0.14,
+     "nasdaq100_3a": -3.68,
+     "nasdaq100_6a": 5.55,
+     "sp500_1h": 4.6,
+     "sp500_1a": 3.53,
+     "sp500_3a": -0.99,
+     "sp500_6a": -4.74,
+     "altin_1h": -8.22,
+     "altin_1a": -14.29,
+     "altin_3a": -0.13,
+     "altin_6a": 3.13
+    },
+    {
+     "tarih": "2008-12-09",
+     "petrol": -31.2,
+     "nasdaq100_1h": 2.56,
+     "nasdaq100_1a": 3.3,
+     "nasdaq100_3a": -8.25,
+     "nasdaq100_6a": 23.84,
+     "sp500_1h": 2.76,
+     "sp500_1a": 2.37,
+     "sp500_3a": -19.03,
+     "sp500_6a": 6.05,
+     "altin_1h": 8.97,
+     "altin_1a": 10.55,
+     "altin_3a": 15.95,
+     "altin_6a": 23.51
+    },
+    {
+     "tarih": "2010-05-25",
+     "petrol": -23.2,
+     "nasdaq100_1h": 1.07,
+     "nasdaq100_1a": 1.59,
+     "nasdaq100_3a": -2.23,
+     "nasdaq100_6a": 16.57,
+     "sp500_1h": -0.31,
+     "sp500_1a": -0.03,
+     "sp500_3a": -2.06,
+     "sp500_6a": 9.93,
+     "altin_1h": 2.25,
+     "altin_1a": 3.98,
+     "altin_3a": 2.84,
+     "altin_6a": 15.0
+    },
+    {
+     "tarih": "2012-06-01",
+     "petrol": -21.0,
+     "nasdaq100_1h": 4.08,
+     "nasdaq100_1a": 6.38,
+     "nasdaq100_3a": 12.75,
+     "nasdaq100_6a": 8.91,
+     "sp500_1h": 3.73,
+     "sp500_1a": 6.58,
+     "sp500_3a": 10.06,
+     "sp500_6a": 10.81,
+     "altin_1h": -1.88,
+     "altin_1a": -1.05,
+     "altin_3a": 3.96,
+     "altin_6a": 5.58
+    },
+    {
+     "tarih": "2014-12-10",
+     "petrol": -21.2,
+     "nasdaq100_1h": -1.41,
+     "nasdaq100_1a": -0.27,
+     "nasdaq100_3a": 1.91,
+     "nasdaq100_6a": 6.17,
+     "sp500_1h": -0.65,
+     "sp500_1a": 0.92,
+     "sp500_3a": 0.7,
+     "sp500_6a": 3.9,
+     "altin_1h": -2.82,
+     "altin_1a": -1.05,
+     "altin_3a": -6.36,
+     "altin_6a": -3.48,
+     "btc_1h": -7.68,
+     "btc_1a": -16.16,
+     "btc_3a": -14.43,
+     "btc_6a": -33.94
+    },
+    {
+     "tarih": "2015-07-23",
+     "petrol": -21.2,
+     "nasdaq100_1h": -0.09,
+     "nasdaq100_1a": -8.81,
+     "nasdaq100_3a": -2.16,
+     "nasdaq100_6a": -10.0,
+     "sp500_1h": 0.31,
+     "sp500_1a": -6.24,
+     "sp500_3a": -2.36,
+     "sp500_6a": -11.09,
+     "altin_1h": -0.51,
+     "altin_1a": 6.0,
+     "altin_3a": 6.64,
+     "altin_6a": 0.47,
+     "btc_1h": 4.23,
+     "btc_1a": -16.54,
+     "btc_3a": -0.73,
+     "btc_6a": 48.62
+    },
+    {
+     "tarih": "2016-01-20",
+     "petrol": -22.8,
+     "nasdaq100_1h": -0.18,
+     "nasdaq100_1a": 0.67,
+     "nasdaq100_3a": 9.77,
+     "nasdaq100_6a": 12.59,
+     "sp500_1h": 1.27,
+     "sp500_1a": 3.14,
+     "sp500_3a": 13.07,
+     "sp500_6a": 16.87,
+     "altin_1h": 0.81,
+     "altin_1a": 11.14,
+     "altin_3a": 13.2,
+     "altin_6a": 19.12,
+     "btc_1h": -6.01,
+     "btc_1a": 0.13,
+     "btc_3a": 5.04,
+     "btc_6a": 58.41
+    },
+    {
+     "tarih": "2018-11-13",
+     "petrol": -22.1,
+     "nasdaq100_1h": -4.45,
+     "nasdaq100_1a": -0.92,
+     "nasdaq100_3a": 2.69,
+     "nasdaq100_6a": 8.36,
+     "sp500_1h": -2.95,
+     "sp500_1a": -2.63,
+     "sp500_3a": 0.83,
+     "sp500_6a": 4.12,
+     "altin_1h": 1.65,
+     "altin_1a": 3.63,
+     "altin_3a": 9.17,
+     "altin_6a": 7.96,
+     "btc_1h": -30.0,
+     "btc_1a": -47.89,
+     "btc_3a": -42.55,
+     "btc_6a": 25.71
+    },
+    {
+     "tarih": "2020-02-03",
+     "petrol": -20.5,
+     "nasdaq100_1h": 4.28,
+     "nasdaq100_1a": -1.94,
+     "nasdaq100_3a": -3.2,
+     "nasdaq100_6a": 21.14,
+     "sp500_1h": 3.18,
+     "sp500_1a": -3.66,
+     "sp500_3a": -12.5,
+     "sp500_6a": 1.41,
+     "altin_1h": -0.16,
+     "altin_1a": 4.05,
+     "altin_3a": 8.22,
+     "altin_6a": 24.65,
+     "btc_1h": 6.06,
+     "btc_1a": -5.79,
+     "btc_3a": -4.1,
+     "btc_6a": 21.01
+    },
+    {
+     "tarih": "2020-04-03",
+     "petrol": -39.4,
+     "nasdaq100_1h": 9.44,
+     "nasdaq100_1a": 15.81,
+     "nasdaq100_3a": 37.38,
+     "nasdaq100_6a": 49.52,
+     "sp500_1h": 12.1,
+     "sp500_1a": 13.74,
+     "sp500_3a": 25.77,
+     "sp500_6a": 34.55,
+     "altin_1h": 6.27,
+     "altin_1a": 3.72,
+     "altin_3a": 9.57,
+     "altin_6a": 16.77,
+     "btc_1h": 1.96,
+     "btc_1a": 32.14,
+     "btc_3a": 34.96,
+     "btc_6a": 57.07
+    },
+    {
+     "tarih": "2021-11-30",
+     "petrol": -20.8,
+     "nasdaq100_1h": 1.18,
+     "nasdaq100_1a": 1.82,
+     "nasdaq100_3a": -13.2,
+     "nasdaq100_6a": -21.65,
+     "sp500_1h": 2.62,
+     "sp500_1a": 4.64,
+     "sp500_3a": -5.71,
+     "sp500_6a": -9.52,
+     "altin_1h": 0.63,
+     "altin_1a": 2.28,
+     "altin_3a": 9.6,
+     "altin_6a": 3.9,
+     "btc_1h": -11.06,
+     "btc_1a": -17.24,
+     "btc_3a": -22.19,
+     "btc_6a": -44.23
+    },
+    {
+     "tarih": "2022-04-07",
+     "petrol": -22.3,
+     "nasdaq100_1h": -4.39,
+     "nasdaq100_1a": -12.65,
+     "nasdaq100_3a": -16.67,
+     "nasdaq100_6a": -20.96,
+     "sp500_1h": -2.39,
+     "sp500_1a": -8.37,
+     "sp500_3a": -13.28,
+     "sp500_6a": -16.79,
+     "altin_1h": 1.91,
+     "altin_1a": -2.84,
+     "altin_3a": -10.22,
+     "altin_6a": -11.2,
+     "btc_1h": -8.2,
+     "btc_1a": -18.39,
+     "btc_3a": -50.26,
+     "btc_6a": -54.13
+    },
+    {
+     "tarih": "2022-12-07",
+     "petrol": -21.6,
+     "nasdaq100_1h": 2.12,
+     "nasdaq100_1a": -3.98,
+     "nasdaq100_3a": 6.24,
+     "nasdaq100_6a": 24.4,
+     "sp500_1h": 1.56,
+     "sp500_1a": -0.99,
+     "sp500_3a": 1.48,
+     "sp500_6a": 8.48,
+     "altin_1h": 1.15,
+     "altin_1a": 3.99,
+     "altin_3a": 1.15,
+     "altin_6a": 8.92,
+     "btc_1h": 5.74,
+     "btc_1a": 0.62,
+     "btc_3a": 28.91,
+     "btc_6a": 56.37
+    },
+    {
+     "tarih": "2026-06-15",
+     "petrol": -22.3,
+     "nasdaq100_1h": -0.64,
+     "nasdaq100_1a": -3.41,
+     "nasdaq100_3a": -4.64,
+     "sp500_1h": -1.08,
+     "sp500_1a": 0.24,
+     "sp500_3a": 0.87,
+     "altin_1h": -3.42,
+     "altin_1a": -6.89,
+     "altin_3a": 0.01,
+     "btc_1h": -3.53,
+     "btc_1a": -2.38,
+     "btc_3a": 17.91
+    }
+   ]
+  },
+  "ay_artis_30": {
+   "olay_sayisi": 15,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 15,
+      "ortalama": 0.58,
+      "ortanca": 0.87,
+      "pozitif": 0.6,
+      "guven": [
+       0.357,
+       0.802
+      ],
+      "en_kotu": -4.5,
+      "en_iyi": 5.9,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 15,
+      "ortalama": 1.65,
+      "ortanca": 3.14,
+      "pozitif": 0.667,
+      "guven": [
+       0.417,
+       0.848
+      ],
+      "en_kotu": -11.58,
+      "en_iyi": 7.4,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 15,
+      "ortalama": 5.21,
+      "ortanca": 4.19,
+      "pozitif": 0.8,
+      "guven": [
+       0.548,
+       0.93
+      ],
+      "en_kotu": -21.05,
+      "en_iyi": 22.91,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 14,
+      "ortalama": 17.73,
+      "ortanca": 20.21,
+      "pozitif": 0.786,
+      "guven": [
+       0.524,
+       0.924
+      ],
+      "en_kotu": -12.57,
+      "en_iyi": 43.23,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 15,
+      "ortalama": 0.29,
+      "ortanca": 0.24,
+      "pozitif": 0.533,
+      "guven": [
+       0.301,
+       0.752
+      ],
+      "en_kotu": -4.3,
+      "en_iyi": 4.03,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 15,
+      "ortalama": 0.76,
+      "ortanca": 1.33,
+      "pozitif": 0.733,
+      "guven": [
+       0.48,
+       0.891
+      ],
+      "en_kotu": -8.35,
+      "en_iyi": 6.62,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 15,
+      "ortalama": 4.05,
+      "ortanca": 4.62,
+      "pozitif": 0.867,
+      "guven": [
+       0.621,
+       0.963
+      ],
+      "en_kotu": -12.65,
+      "en_iyi": 18.26,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 14,
+      "ortalama": 10.89,
+      "ortanca": 14.04,
+      "pozitif": 0.786,
+      "guven": [
+       0.524,
+       0.924
+      ],
+      "en_kotu": -9.35,
+      "en_iyi": 29.38,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 9,
+      "ortalama": -0.1,
+      "ortanca": -0.59,
+      "pozitif": 0.333,
+      "guven": [
+       0.121,
+       0.646
+      ],
+      "en_kotu": -3.84,
+      "en_iyi": 4.53,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 9,
+      "ortalama": -0.67,
+      "ortanca": -2.18,
+      "pozitif": 0.222,
+      "guven": [
+       0.063,
+       0.547
+      ],
+      "en_kotu": -9.29,
+      "en_iyi": 17.91,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 9,
+      "ortalama": -1.6,
+      "ortanca": -1.85,
+      "pozitif": 0.222,
+      "guven": [
+       0.063,
+       0.547
+      ],
+      "en_kotu": -15.38,
+      "en_iyi": 13.37,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 8,
+      "ortalama": 3.43,
+      "ortanca": 5.25,
+      "pozitif": 0.625,
+      "guven": [
+       0.306,
+       0.863
+      ],
+      "en_kotu": -13.22,
+      "en_iyi": 23.44,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": true
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 6,
+      "ortalama": 0.21,
+      "ortanca": 0.63,
+      "pozitif": 0.667,
+      "guven": [
+       0.3,
+       0.903
+      ],
+      "en_kotu": -6.7,
+      "en_iyi": 4.16,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 6,
+      "ortalama": 0.81,
+      "ortanca": 0.9,
+      "pozitif": 0.667,
+      "guven": [
+       0.3,
+       0.903
+      ],
+      "en_kotu": -16.29,
+      "en_iyi": 18.69,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 6,
+      "ortalama": 4.94,
+      "ortanca": 5.24,
+      "pozitif": 0.5,
+      "guven": [
+       0.188,
+       0.812
+      ],
+      "en_kotu": -24.1,
+      "en_iyi": 37.76,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 5,
+      "ortalama": 19.32,
+      "ortanca": 16.93,
+      "pozitif": 0.8,
+      "guven": [
+       0.376,
+       0.964
+      ],
+      "en_kotu": -48.98,
+      "en_iyi": 67.22,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": true
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-04-30",
+     "petrol": 30.5,
+     "nasdaq100_1h": 0.87,
+     "nasdaq100_1a": 5.33,
+     "nasdaq100_3a": -6.71,
+     "nasdaq100_6a": -7.6,
+     "sp500_1h": 0.24,
+     "sp500_1a": 5.02,
+     "sp500_3a": 0.45,
+     "sp500_6a": 2.3
+    },
+    {
+     "tarih": "1986-08-06",
+     "petrol": 32.4,
+     "nasdaq100_1h": 5.9,
+     "nasdaq100_1a": 6.49,
+     "nasdaq100_3a": 4.01,
+     "nasdaq100_6a": 23.45,
+     "sp500_1h": 3.73,
+     "sp500_1a": 5.75,
+     "sp500_3a": 4.11,
+     "sp500_6a": 18.07
+    },
+    {
+     "tarih": "1988-12-20",
+     "petrol": 31.3,
+     "nasdaq100_1h": 0.08,
+     "nasdaq100_1a": 3.14,
+     "nasdaq100_3a": 3.98,
+     "nasdaq100_6a": 20.54,
+     "sp500_1h": -0.23,
+     "sp500_1a": 3.4,
+     "sp500_3a": 5.0,
+     "sp500_6a": 15.78
+    },
+    {
+     "tarih": "1990-08-02",
+     "petrol": 41.7,
+     "nasdaq100_1h": -4.5,
+     "nasdaq100_1a": -11.58,
+     "nasdaq100_3a": -21.05,
+     "nasdaq100_6a": 6.14,
+     "sp500_1h": -3.28,
+     "sp500_1a": -8.23,
+     "sp500_3a": -12.65,
+     "sp500_6a": -2.15
+    },
+    {
+     "tarih": "1990-10-01",
+     "petrol": 35.1,
+     "nasdaq100_1h": -2.8,
+     "nasdaq100_1a": -6.59,
+     "nasdaq100_3a": 8.55,
+     "nasdaq100_6a": 43.23,
+     "sp500_1h": -0.46,
+     "sp500_1a": -3.47,
+     "sp500_3a": 4.85,
+     "sp500_6a": 17.9
+    },
+    {
+     "tarih": "1999-03-18",
+     "petrol": 32.8,
+     "nasdaq100_1h": -0.92,
+     "nasdaq100_1a": -0.78,
+     "nasdaq100_3a": 4.19,
+     "nasdaq100_6a": 17.32,
+     "sp500_1h": -2.02,
+     "sp500_1a": 0.19,
+     "sp500_3a": 1.77,
+     "sp500_6a": 0.15
+    },
+    {
+     "tarih": "2009-01-21",
+     "petrol": 36.8,
+     "nasdaq100_1h": 4.23,
+     "nasdaq100_1a": -1.1,
+     "nasdaq100_3a": 12.65,
+     "nasdaq100_6a": 31.98,
+     "sp500_1h": 4.03,
+     "sp500_1a": -8.35,
+     "sp500_3a": 0.39,
+     "sp500_6a": 13.55,
+     "altin_1h": 4.53,
+     "altin_1a": 17.91,
+     "altin_3a": 4.97,
+     "altin_6a": 12.17
+    },
+    {
+     "tarih": "2009-03-23",
+     "petrol": 34.8,
+     "nasdaq100_1h": -3.1,
+     "nasdaq100_1a": 6.03,
+     "nasdaq100_3a": 13.24,
+     "nasdaq100_6a": 37.45,
+     "sp500_1h": -4.3,
+     "sp500_1a": 2.51,
+     "sp500_3a": 8.52,
+     "sp500_6a": 29.38,
+     "altin_1h": -3.84,
+     "altin_1a": -6.33,
+     "altin_3a": -3.31,
+     "altin_6a": 5.42
+    },
+    {
+     "tarih": "2009-05-28",
+     "petrol": 32.8,
+     "nasdaq100_1h": 5.1,
+     "nasdaq100_1a": 4.22,
+     "nasdaq100_3a": 15.54,
+     "nasdaq100_6a": 26.29,
+     "sp500_1h": 3.93,
+     "sp500_1a": 1.33,
+     "sp500_3a": 13.69,
+     "sp500_6a": 22.47,
+     "altin_1h": 2.05,
+     "altin_1a": -2.16,
+     "altin_3a": -1.66,
+     "altin_6a": 23.44
+    },
+    {
+     "tarih": "2015-04-16",
+     "petrol": 30.7,
+     "nasdaq100_1h": 1.32,
+     "nasdaq100_1a": 1.71,
+     "nasdaq100_3a": 3.98,
+     "nasdaq100_6a": -0.01,
+     "sp500_1h": 0.38,
+     "sp500_1a": 0.84,
+     "sp500_3a": 0.92,
+     "sp500_6a": -3.85,
+     "altin_1h": -0.3,
+     "altin_1a": 2.3,
+     "altin_3a": -4.52,
+     "altin_6a": -0.84,
+     "btc_1h": 3.45,
+     "btc_1a": 3.32,
+     "btc_3a": 21.66,
+     "btc_6a": 11.26
+    },
+    {
+     "tarih": "2016-03-10",
+     "petrol": 35.1,
+     "nasdaq100_1h": 2.64,
+     "nasdaq100_1a": 4.38,
+     "nasdaq100_3a": 5.27,
+     "nasdaq100_6a": 12.06,
+     "sp500_1h": 2.56,
+     "sp500_1a": 2.92,
+     "sp500_3a": 6.33,
+     "sp500_6a": 9.64,
+     "altin_1h": -0.59,
+     "altin_1a": -2.32,
+     "altin_3a": -0.14,
+     "altin_6a": 5.09,
+     "btc_1h": 0.84,
+     "btc_1a": 0.55,
+     "btc_3a": 37.76,
+     "btc_6a": 50.15
+    },
+    {
+     "tarih": "2020-05-14",
+     "petrol": 36.0,
+     "nasdaq100_1h": 3.12,
+     "nasdaq100_1a": 6.26,
+     "nasdaq100_3a": 22.91,
+     "nasdaq100_6a": 30.05,
+     "sp500_1h": 3.37,
+     "sp500_1a": 6.62,
+     "sp500_3a": 18.26,
+     "sp500_6a": 24.0,
+     "altin_1h": -1.01,
+     "altin_1a": -0.05,
+     "altin_3a": 13.37,
+     "altin_6a": 7.78,
+     "btc_1h": -6.7,
+     "btc_1a": -2.66,
+     "btc_3a": 21.07,
+     "btc_6a": 67.22
+    },
+    {
+     "tarih": "2022-03-04",
+     "petrol": 31.3,
+     "nasdaq100_1h": -3.87,
+     "nasdaq100_1a": 7.4,
+     "nasdaq100_3a": -9.32,
+     "nasdaq100_6a": -12.57,
+     "sp500_1h": -2.88,
+     "sp500_1a": 5.01,
+     "sp500_3a": -5.09,
+     "sp500_6a": -9.35,
+     "altin_1h": 0.94,
+     "altin_1a": -2.18,
+     "altin_3a": -5.92,
+     "altin_6a": -12.41,
+     "btc_1h": -0.88,
+     "btc_1a": 18.69,
+     "btc_3a": -24.1,
+     "btc_6a": -48.98
+    },
+    {
+     "tarih": "2026-03-06",
+     "petrol": 40.6,
+     "nasdaq100_1h": -1.06,
+     "nasdaq100_1a": -2.42,
+     "nasdaq100_3a": 17.51,
+     "nasdaq100_6a": 19.89,
+     "sp500_1h": -1.6,
+     "sp500_1a": -2.33,
+     "sp500_3a": 9.55,
+     "sp500_6a": 14.52,
+     "altin_1h": -1.88,
+     "altin_1a": -9.29,
+     "altin_3a": -15.38,
+     "altin_6a": -13.22,
+     "btc_1h": 4.16,
+     "btc_1a": 1.24,
+     "btc_3a": -10.59,
+     "btc_6a": 16.93
+    },
+    {
+     "tarih": "2026-05-18",
+     "petrol": 30.7,
+     "nasdaq100_1h": 1.68,
+     "nasdaq100_1a": 2.33,
+     "nasdaq100_3a": 3.45,
+     "sp500_1h": 0.95,
+     "sp500_1a": 0.23,
+     "sp500_3a": 4.62,
+     "altin_1h": -0.76,
+     "altin_1a": -3.87,
+     "altin_3a": -1.85,
+     "btc_1h": 0.42,
+     "btc_1a": -16.29,
+     "btc_3a": -16.18
+    }
+   ]
+  },
+  "ay_dusus_30": {
+   "olay_sayisi": 5,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 5,
+      "ortalama": -1.78,
+      "ortanca": 0.12,
+      "pozitif": 0.6,
+      "guven": [
+       0.231,
+       0.882
+      ],
+      "en_kotu": -11.67,
+      "en_iyi": 2.89,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 5,
+      "ortalama": -1.8,
+      "ortanca": 2.53,
+      "pozitif": 0.6,
+      "guven": [
+       0.231,
+       0.882
+      ],
+      "en_kotu": -19.24,
+      "en_iyi": 4.47,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 5,
+      "ortalama": 8.2,
+      "ortanca": 5.94,
+      "pozitif": 0.8,
+      "guven": [
+       0.376,
+       0.964
+      ],
+      "en_kotu": -11.44,
+      "en_iyi": 24.58,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 5,
+      "ortalama": 17.7,
+      "ortanca": 12.55,
+      "pozitif": 1.0,
+      "guven": [
+       0.566,
+       1.0
+      ],
+      "en_kotu": 3.56,
+      "en_iyi": 46.23,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 5,
+      "ortalama": -2.95,
+      "ortanca": -0.92,
+      "pozitif": 0.2,
+      "guven": [
+       0.036,
+       0.624
+      ],
+      "en_kotu": -13.12,
+      "en_iyi": 1.07,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 5,
+      "ortalama": -3.72,
+      "ortanca": 0.12,
+      "pozitif": 0.6,
+      "guven": [
+       0.231,
+       0.882
+      ],
+      "en_kotu": -21.21,
+      "en_iyi": 4.85,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 5,
+      "ortalama": 1.68,
+      "ortanca": 0.9,
+      "pozitif": 0.6,
+      "guven": [
+       0.231,
+       0.882
+      ],
+      "en_kotu": -15.69,
+      "en_iyi": 17.69,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 5,
+      "ortalama": 6.2,
+      "ortanca": 4.48,
+      "pozitif": 0.8,
+      "guven": [
+       0.376,
+       0.964
+      ],
+      "en_kotu": -10.99,
+      "en_iyi": 24.77,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 3,
+      "ortalama": -3.8,
+      "ortanca": -3.5,
+      "pozitif": 0.333,
+      "guven": [
+       0.061,
+       0.792
+      ],
+      "en_kotu": -11.26,
+      "en_iyi": 3.36,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 3,
+      "ortalama": -0.81,
+      "ortanca": -0.54,
+      "pozitif": 0.333,
+      "guven": [
+       0.061,
+       0.792
+      ],
+      "en_kotu": -2.28,
+      "en_iyi": 0.4,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 3,
+      "ortalama": 8.63,
+      "ortanca": 11.55,
+      "pozitif": 1.0,
+      "guven": [
+       0.438,
+       1.0
+      ],
+      "en_kotu": 1.83,
+      "en_iyi": 12.51,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 3,
+      "ortalama": 13.15,
+      "ortanca": 15.14,
+      "pozitif": 1.0,
+      "guven": [
+       0.438,
+       1.0
+      ],
+      "en_kotu": 8.79,
+      "en_iyi": 15.52,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": false
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 1,
+      "ortalama": -36.71,
+      "ortanca": -36.71,
+      "pozitif": 0.0,
+      "guven": [
+       0.0,
+       0.793
+      ],
+      "en_kotu": -36.71,
+      "en_iyi": -36.71,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 1,
+      "ortalama": -7.44,
+      "ortanca": -7.44,
+      "pozitif": 0.0,
+      "guven": [
+       0.0,
+       0.793
+      ],
+      "en_kotu": -7.44,
+      "en_iyi": -7.44,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 1,
+      "ortalama": 23.32,
+      "ortanca": 23.32,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 23.32,
+      "en_iyi": 23.32,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 1,
+      "ortalama": 30.87,
+      "ortanca": 30.87,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 30.87,
+      "en_iyi": 30.87,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": false
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-02-03",
+     "petrol": -33.0,
+     "nasdaq100_1h": 2.89,
+     "nasdaq100_1a": 4.47,
+     "nasdaq100_3a": 17.06,
+     "nasdaq100_6a": 6.17,
+     "sp500_1h": 1.07,
+     "sp500_1a": 4.85,
+     "sp500_3a": 11.11,
+     "sp500_6a": 10.3
+    },
+    {
+     "tarih": "1991-02-15",
+     "petrol": -35.7,
+     "nasdaq100_1h": 0.12,
+     "nasdaq100_1a": 2.53,
+     "nasdaq100_3a": 4.88,
+     "nasdaq100_6a": 12.55,
+     "sp500_1h": -0.92,
+     "sp500_1a": 1.23,
+     "sp500_3a": 0.9,
+     "sp500_6a": 4.48
+    },
+    {
+     "tarih": "2008-10-21",
+     "petrol": -31.5,
+     "nasdaq100_1h": 1.1,
+     "nasdaq100_1a": -19.24,
+     "nasdaq100_3a": -11.44,
+     "nasdaq100_6a": 3.56,
+     "sp500_1h": -1.52,
+     "sp500_1a": -21.21,
+     "sp500_3a": -15.69,
+     "sp500_6a": -10.99,
+     "altin_1h": -3.5,
+     "altin_1a": -2.28,
+     "altin_3a": 11.55,
+     "altin_6a": 15.14
+    },
+    {
+     "tarih": "2008-12-22",
+     "petrol": -36.8,
+     "nasdaq100_1h": -1.35,
+     "nasdaq100_1a": -0.29,
+     "nasdaq100_3a": 5.94,
+     "nasdaq100_6a": 19.97,
+     "sp500_1h": -0.25,
+     "sp500_1a": -3.6,
+     "sp500_3a": -5.59,
+     "sp500_6a": 2.46,
+     "altin_1h": 3.36,
+     "altin_1a": 0.4,
+     "altin_3a": 12.51,
+     "altin_6a": 8.79
+    },
+    {
+     "tarih": "2020-03-09",
+     "petrol": -38.3,
+     "nasdaq100_1h": -11.67,
+     "nasdaq100_1a": 3.54,
+     "nasdaq100_3a": 24.58,
+     "nasdaq100_6a": 46.23,
+     "sp500_1h": -13.12,
+     "sp500_1a": 0.12,
+     "sp500_3a": 17.69,
+     "sp500_6a": 24.77,
+     "altin_1h": -11.26,
+     "altin_1a": -0.54,
+     "altin_3a": 1.83,
+     "altin_6a": 15.52,
+     "btc_1h": -36.71,
+     "btc_1a": -7.44,
+     "btc_3a": 23.32,
+     "btc_6a": 30.87
+    }
+   ]
+  },
+  "ay_artis_40": {
+   "olay_sayisi": 7,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 7,
+      "ortalama": 1.24,
+      "ortanca": 1.19,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -4.5,
+      "en_iyi": 6.4,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 7,
+      "ortalama": 0.18,
+      "ortanca": 2.04,
+      "pozitif": 0.571,
+      "guven": [
+       0.25,
+       0.842
+      ],
+      "en_kotu": -11.58,
+      "en_iyi": 12.43,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 7,
+      "ortalama": 4.43,
+      "ortanca": -0.55,
+      "pozitif": 0.429,
+      "guven": [
+       0.158,
+       0.75
+      ],
+      "en_kotu": -21.05,
+      "en_iyi": 21.98,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 7,
+      "ortalama": 16.91,
+      "ortanca": 18.54,
+      "pozitif": 0.857,
+      "guven": [
+       0.487,
+       0.974
+      ],
+      "en_kotu": -7.8,
+      "en_iyi": 42.92,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": true
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 7,
+      "ortalama": 1.48,
+      "ortanca": 2.07,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -3.28,
+      "en_iyi": 6.23,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": true
+     },
+     "1a": {
+      "n": 7,
+      "ortalama": 1.28,
+      "ortanca": 2.03,
+      "pozitif": 0.571,
+      "guven": [
+       0.25,
+       0.842
+      ],
+      "en_kotu": -8.23,
+      "en_iyi": 10.91,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": true
+     },
+     "3a": {
+      "n": 7,
+      "ortalama": 5.66,
+      "ortanca": 6.08,
+      "pozitif": 0.714,
+      "guven": [
+       0.359,
+       0.918
+      ],
+      "en_kotu": -12.65,
+      "en_iyi": 17.78,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": true
+     },
+     "6a": {
+      "n": 7,
+      "ortalama": 13.73,
+      "ortanca": 13.95,
+      "pozitif": 0.857,
+      "guven": [
+       0.487,
+       0.974
+      ],
+      "en_kotu": -2.15,
+      "en_iyi": 35.9,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": true
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 4,
+      "ortalama": -1.48,
+      "ortanca": -1.48,
+      "pozitif": 0.0,
+      "guven": [
+       0.0,
+       0.49
+      ],
+      "en_kotu": -1.95,
+      "en_iyi": -1.01,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 4,
+      "ortalama": -4.91,
+      "ortanca": -5.1,
+      "pozitif": 0.25,
+      "guven": [
+       0.046,
+       0.699
+      ],
+      "en_kotu": -9.49,
+      "en_iyi": 0.06,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 4,
+      "ortalama": -1.23,
+      "ortanca": -0.38,
+      "pozitif": 0.5,
+      "guven": [
+       0.15,
+       0.85
+      ],
+      "en_kotu": -15.38,
+      "en_iyi": 11.2,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 4,
+      "ortalama": 1.31,
+      "ortanca": 5.44,
+      "pozitif": 0.75,
+      "guven": [
+       0.301,
+       0.954
+      ],
+      "en_kotu": -13.22,
+      "en_iyi": 7.57,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": false
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 3,
+      "ortalama": 0.74,
+      "ortanca": -0.38,
+      "pozitif": 0.333,
+      "guven": [
+       0.061,
+       0.792
+      ],
+      "en_kotu": -1.56,
+      "en_iyi": 4.16,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 3,
+      "ortalama": 3.12,
+      "ortanca": 1.24,
+      "pozitif": 1.0,
+      "guven": [
+       0.438,
+       1.0
+      ],
+      "en_kotu": 0.63,
+      "en_iyi": 7.5,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 3,
+      "ortalama": 25.01,
+      "ortanca": 26.16,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -10.59,
+      "en_iyi": 59.45,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 3,
+      "ortalama": 45.79,
+      "ortanca": 45.5,
+      "pozitif": 1.0,
+      "guven": [
+       0.438,
+       1.0
+      ],
+      "en_kotu": 16.93,
+      "en_iyi": 74.93,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": false
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-05-19",
+     "petrol": 44.2,
+     "nasdaq100_1h": 3.13,
+     "nasdaq100_1a": 2.04,
+     "nasdaq100_3a": -4.02,
+     "nasdaq100_6a": -7.8,
+     "sp500_1h": 3.49,
+     "sp500_1a": 5.06,
+     "sp500_3a": 6.08,
+     "sp500_6a": 4.29
+    },
+    {
+     "tarih": "1986-08-25",
+     "petrol": 42.9,
+     "nasdaq100_1h": 1.19,
+     "nasdaq100_1a": -7.12,
+     "nasdaq100_3a": -3.61,
+     "nasdaq100_6a": 18.54,
+     "sp500_1h": 2.07,
+     "sp500_1a": -4.65,
+     "sp500_3a": -0.15,
+     "sp500_6a": 13.95
+    },
+    {
+     "tarih": "1990-08-02",
+     "petrol": 41.7,
+     "nasdaq100_1h": -4.5,
+     "nasdaq100_1a": -11.58,
+     "nasdaq100_3a": -21.05,
+     "nasdaq100_6a": 6.14,
+     "sp500_1h": -3.28,
+     "sp500_1a": -8.23,
+     "sp500_3a": -12.65,
+     "sp500_6a": -2.15
+    },
+    {
+     "tarih": "2009-03-19",
+     "petrol": 47.2,
+     "nasdaq100_1h": 6.4,
+     "nasdaq100_1a": 12.43,
+     "nasdaq100_3a": 20.73,
+     "nasdaq100_6a": 42.92,
+     "sp500_1h": 6.23,
+     "sp500_1a": 10.91,
+     "sp500_3a": 17.13,
+     "sp500_6a": 35.9,
+     "altin_1h": -1.95,
+     "altin_1a": -9.49,
+     "altin_3a": -2.54,
+     "altin_6a": 5.63
+    },
+    {
+     "tarih": "2016-03-22",
+     "petrol": 40.1,
+     "nasdaq100_1h": 0.68,
+     "nasdaq100_1a": 2.33,
+     "nasdaq100_3a": -0.55,
+     "nasdaq100_6a": 8.28,
+     "sp500_1h": 0.25,
+     "sp500_1a": 2.03,
+     "sp500_3a": 1.91,
+     "sp500_6a": 4.39,
+     "altin_1h": -1.01,
+     "altin_1a": 0.06,
+     "altin_3a": 1.79,
+     "altin_6a": 5.25,
+     "btc_1h": -0.38,
+     "btc_1a": 7.5,
+     "btc_3a": 59.45,
+     "btc_6a": 45.5
+    },
+    {
+     "tarih": "2020-05-15",
+     "petrol": 47.5,
+     "nasdaq100_1h": 2.86,
+     "nasdaq100_1a": 5.58,
+     "nasdaq100_3a": 21.98,
+     "nasdaq100_6a": 30.43,
+     "sp500_1h": 3.2,
+     "sp500_1a": 6.2,
+     "sp500_3a": 17.78,
+     "sp500_6a": 25.19,
+     "altin_1h": -1.07,
+     "altin_1a": -0.92,
+     "altin_3a": 11.2,
+     "altin_6a": 7.57,
+     "btc_1h": -1.56,
+     "btc_1a": 0.63,
+     "btc_3a": 26.16,
+     "btc_6a": 74.93
+    },
+    {
+     "tarih": "2026-03-06",
+     "petrol": 40.6,
+     "nasdaq100_1h": -1.06,
+     "nasdaq100_1a": -2.42,
+     "nasdaq100_3a": 17.51,
+     "nasdaq100_6a": 19.89,
+     "sp500_1h": -1.6,
+     "sp500_1a": -2.33,
+     "sp500_3a": 9.55,
+     "sp500_6a": 14.52,
+     "altin_1h": -1.88,
+     "altin_1a": -9.29,
+     "altin_3a": -15.38,
+     "altin_6a": -13.22,
+     "btc_1h": 4.16,
+     "btc_1a": 1.24,
+     "btc_3a": -10.59,
+     "btc_6a": 16.93
+    }
+   ]
+  },
+  "ay_dusus_40": {
+   "olay_sayisi": 3,
+   "varliklar": {
+    "nasdaq100": {
+     "1h": {
+      "n": 3,
+      "ortalama": 2.6,
+      "ortanca": 2.72,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -0.19,
+      "en_iyi": 5.26,
+      "taban": {
+       "ortalama": 0.32,
+       "pozitif": 0.586
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 3,
+      "ortalama": 4.92,
+      "ortanca": 4.61,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -12.25,
+      "en_iyi": 22.39,
+      "taban": {
+       "ortalama": 1.49,
+       "pozitif": 0.631
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 3,
+      "ortalama": 17.28,
+      "ortanca": 16.73,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -4.15,
+      "en_iyi": 39.26,
+      "taban": {
+       "ortalama": 4.16,
+       "pozitif": 0.696
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 3,
+      "ortalama": 24.67,
+      "ortanca": 7.97,
+      "pozitif": 1.0,
+      "guven": [
+       0.438,
+       1.0
+      ],
+      "en_kotu": 5.39,
+      "en_iyi": 60.64,
+      "taban": {
+       "ortalama": 8.43,
+       "pozitif": 0.75
+      },
+      "yeterli": false
+     }
+    },
+    "sp500": {
+     "1h": {
+      "n": 3,
+      "ortalama": -0.35,
+      "ortanca": 1.47,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -6.23,
+      "en_iyi": 3.71,
+      "taban": {
+       "ortalama": 0.15,
+       "pozitif": 0.562
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 3,
+      "ortalama": 3.89,
+      "ortanca": 5.8,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -10.79,
+      "en_iyi": 16.65,
+      "taban": {
+       "ortalama": 0.6,
+       "pozitif": 0.599
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 3,
+      "ortalama": 11.24,
+      "ortanca": 11.49,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -6.3,
+      "en_iyi": 28.52,
+      "taban": {
+       "ortalama": 1.99,
+       "pozitif": 0.64
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 3,
+      "ortalama": 15.75,
+      "ortanca": 11.39,
+      "pozitif": 0.667,
+      "guven": [
+       0.208,
+       0.939
+      ],
+      "en_kotu": -5.94,
+      "en_iyi": 41.8,
+      "taban": {
+       "ortalama": 3.96,
+       "pozitif": 0.672
+      },
+      "yeterli": false
+     }
+    },
+    "altin": {
+     "1h": {
+      "n": 2,
+      "ortalama": 4.06,
+      "ortanca": 4.06,
+      "pozitif": 1.0,
+      "guven": [
+       0.342,
+       1.0
+      ],
+      "en_kotu": 2.66,
+      "en_iyi": 5.46,
+      "taban": {
+       "ortalama": 0.23,
+       "pozitif": 0.552
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 2,
+      "ortalama": 12.1,
+      "ortanca": 12.1,
+      "pozitif": 1.0,
+      "guven": [
+       0.342,
+       1.0
+      ],
+      "en_kotu": 7.96,
+      "en_iyi": 16.24,
+      "taban": {
+       "ortalama": 1.03,
+       "pozitif": 0.565
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 2,
+      "ortalama": 16.05,
+      "ortanca": 16.05,
+      "pozitif": 1.0,
+      "guven": [
+       0.342,
+       1.0
+      ],
+      "en_kotu": 15.86,
+      "en_iyi": 16.24,
+      "taban": {
+       "ortalama": 3.0,
+       "pozitif": 0.641
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 2,
+      "ortalama": 26.88,
+      "ortanca": 26.88,
+      "pozitif": 1.0,
+      "guven": [
+       0.342,
+       1.0
+      ],
+      "en_kotu": 21.61,
+      "en_iyi": 32.16,
+      "taban": {
+       "ortalama": 6.18,
+       "pozitif": 0.701
+      },
+      "yeterli": false
+     }
+    },
+    "btc": {
+     "1h": {
+      "n": 1,
+      "ortalama": 27.96,
+      "ortanca": 27.96,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 27.96,
+      "en_iyi": 27.96,
+      "taban": {
+       "ortalama": 1.26,
+       "pozitif": 0.546
+      },
+      "yeterli": false
+     },
+     "1a": {
+      "n": 1,
+      "ortalama": 32.46,
+      "ortanca": 32.46,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 32.46,
+      "en_iyi": 32.46,
+      "taban": {
+       "ortalama": 5.72,
+       "pozitif": 0.561
+      },
+      "yeterli": false
+     },
+     "3a": {
+      "n": 1,
+      "ortalama": 88.47,
+      "ortanca": 88.47,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 88.47,
+      "en_iyi": 88.47,
+      "taban": {
+       "ortalama": 20.9,
+       "pozitif": 0.595
+      },
+      "yeterli": false
+     },
+     "6a": {
+      "n": 1,
+      "ortalama": 113.0,
+      "ortanca": 113.0,
+      "pozitif": 1.0,
+      "guven": [
+       0.207,
+       1.0
+      ],
+      "en_kotu": 113.0,
+      "en_iyi": 113.0,
+      "taban": {
+       "ortalama": 50.44,
+       "pozitif": 0.646
+      },
+      "yeterli": false
+     }
+    }
+   },
+   "olaylar": [
+    {
+     "tarih": "1986-02-04",
+     "petrol": -40.1,
+     "nasdaq100_1h": 2.72,
+     "nasdaq100_1a": 4.61,
+     "nasdaq100_3a": 16.73,
+     "nasdaq100_6a": 5.39,
+     "sp500_1h": 1.47,
+     "sp500_1a": 5.8,
+     "sp500_3a": 11.49,
+     "sp500_6a": 11.39
+    },
+    {
+     "tarih": "2008-10-22",
+     "petrol": -45.4,
+     "nasdaq100_1h": 5.26,
+     "nasdaq100_1a": -12.25,
+     "nasdaq100_3a": -4.15,
+     "nasdaq100_6a": 7.97,
+     "sp500_1h": 3.71,
+     "sp500_1a": -10.79,
+     "sp500_3a": -6.3,
+     "sp500_6a": -5.94,
+     "altin_1h": 2.66,
+     "altin_1a": 7.96,
+     "altin_3a": 15.86,
+     "altin_6a": 21.61
+    },
+    {
+     "tarih": "2020-03-16",
+     "petrol": -44.3,
+     "nasdaq100_1h": -0.19,
+     "nasdaq100_1a": 22.39,
+     "nasdaq100_3a": 39.26,
+     "nasdaq100_6a": 60.64,
+     "sp500_1h": -6.23,
+     "sp500_1a": 16.65,
+     "sp500_3a": 28.52,
+     "sp500_6a": 41.8,
+     "altin_1h": 5.46,
+     "altin_1a": 16.24,
+     "altin_3a": 16.24,
+     "altin_6a": 32.16,
+     "btc_1h": 27.96,
+     "btc_1a": 32.46,
+     "btc_3a": 88.47,
+     "btc_6a": 113.0
+    }
+   ]
+  }
+ },
+ "petrol": {
+  "ilk": "1986-01-02",
+  "son_tarih": "2026-10-30",
+  "son": 107.74,
+  "hafta": -1.81,
+  "ay": 10.86
+ },
+ "su_an": [],
+ "durum": "ok"
+}
