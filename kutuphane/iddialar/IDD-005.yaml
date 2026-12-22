@@ -1,0 +1,17 @@
+id: IDD-005
+baslik: Nasdaq 3 ayda %15'ten fazla düştüyse sonraki 6 ay yükselir
+varlik: NASDAQ100
+kosul:
+  tip: son_n_ay_getiri
+  ay: 3
+  esik_yuzde: 15
+  yon: alti
+sonuc:
+  tip: sonraki_n_ay
+  ay: 6
+  yon: yukselis
+iddia_olasiligi: 0.65
+kullanici_agirligi: 0.5
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

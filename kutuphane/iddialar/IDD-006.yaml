@@ -1,0 +1,17 @@
+id: IDD-006
+baslik: VIX 30'un üstündeyken S&P 500 sonraki 12 ayda yükselir
+varlik: SP500
+kosul:
+  tip: gosterge_esik
+  gosterge: vix_vekil
+  esik: 30
+  yon: uzeri
+sonuc:
+  tip: sonraki_n_ay
+  ay: 12
+  yon: yukselis
+iddia_olasiligi: 0.75
+kullanici_agirligi: 0.5
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

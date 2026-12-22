@@ -1,0 +1,16 @@
+id: IDD-007
+baslik: ABD seçim yılından sonraki 12 ayda Nasdaq yükselir
+varlik: NASDAQ100
+kosul:
+  tip: olay_sonrasi
+  olay: abd_secimi
+  pencere_ay: 1
+sonuc:
+  tip: sonraki_n_ay
+  ay: 12
+  yon: yukselis
+iddia_olasiligi: 0.7
+kullanici_agirligi: 0.3
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

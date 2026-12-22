@@ -1,0 +1,16 @@
+id: IDD-001
+baslik: Nasdaq iki güçlü yıldan sonra düşer
+varlik: NASDAQ100
+kosul:
+  tip: ust_uste_yillik_getiri
+  yil_sayisi: 2
+  esik_yuzde: 10
+  yon: uzeri
+sonuc:
+  tip: sonraki_yil_kapanis
+  yon: dusus
+iddia_olasiligi: 0.7
+kullanici_agirligi: 0.5
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

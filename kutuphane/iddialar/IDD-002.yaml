@@ -1,0 +1,14 @@
+id: IDD-002
+baslik: ABD borsası her 10 yılda bir zirveden %30'dan fazla düşer
+varlik: SP500
+kosul:
+  tip: periyodik_dusus
+  pencere_yil: 10
+  esik_yuzde: 30
+sonuc:
+  tip: pencere_icinde
+iddia_olasiligi: 0.9
+kullanici_agirligi: 0.0
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

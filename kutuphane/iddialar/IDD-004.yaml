@@ -1,0 +1,16 @@
+id: IDD-004
+baslik: Bitcoin halving'den sonraki 12 ayda yükselir
+varlik: BTC
+kosul:
+  tip: olay_sonrasi
+  olay: btc_halving
+  pencere_ay: 12
+sonuc:
+  tip: sonraki_n_ay
+  ay: 12
+  yon: yukselis
+iddia_olasiligi: 0.8
+kullanici_agirligi: 0.5
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

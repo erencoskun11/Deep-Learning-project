@@ -1,0 +1,17 @@
+id: IDD-003
+baslik: Reel faiz negatifken altın 12 ayda yükselir
+varlik: ALTIN
+kosul:
+  tip: gosterge_esik
+  gosterge: reel10
+  esik: 0
+  yon: alti
+sonuc:
+  tip: sonraki_n_ay
+  ay: 12
+  yon: yukselis
+iddia_olasiligi: 0.7
+kullanici_agirligi: 0.5
+kaynak: ekip görüşü
+durum: aktif
+olusturma_tarihi: '2026-10-24'

@@ -1,0 +1,984 @@
+{
+ "uretim": "2026-10-31T21:24:15Z",
+ "iddialar": [
+  {
+   "iddia": {
+    "id": "IDD-001",
+    "baslik": "Nasdaq iki güçlü yıldan sonra düşer",
+    "varlik": "NASDAQ100",
+    "kosul": {
+     "tip": "ust_uste_yillik_getiri",
+     "yil_sayisi": 2,
+     "esik_yuzde": 10,
+     "yon": "uzeri"
+    },
+    "sonuc": {
+     "tip": "sonraki_yil_kapanis",
+     "yon": "dusus"
+    },
+    "iddia_olasiligi": 0.7,
+    "kullanici_agirligi": 0.5,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1985-10",
+    "sonuc": {
+     "olay_sayisi": 13,
+     "bagimsiz_olay": 13,
+     "tutan": 3,
+     "tarihsel_oran": 0.231,
+     "guven_araligi": [
+      0.082,
+      0.503
+     ],
+     "baz_oran": 0.175,
+     "fark_iddia": 0.469,
+     "uyari": true,
+     "guven": 0.722
+    },
+    "olaylar": [
+     {
+      "tarih": "1989",
+      "getiri": 26.17,
+      "tuttu": false,
+      "deger": [
+       10.5,
+       13.5
+      ]
+     },
+     {
+      "tarih": "1990",
+      "getiri": -10.41,
+      "tuttu": true,
+      "deger": [
+       13.5,
+       26.2
+      ]
+     },
+     {
+      "tarih": "1997",
+      "getiri": 20.63,
+      "tuttu": false,
+      "deger": [
+       42.5,
+       42.5
+      ]
+     },
+     {
+      "tarih": "1998",
+      "getiri": 85.3,
+      "tuttu": false,
+      "deger": [
+       42.5,
+       20.6
+      ]
+     },
+     {
+      "tarih": "1999",
+      "getiri": 101.95,
+      "tuttu": false,
+      "deger": [
+       20.6,
+       85.3
+      ]
+     },
+     {
+      "tarih": "2000",
+      "getiri": -36.84,
+      "tuttu": true,
+      "deger": [
+       85.3,
+       102.0
+      ]
+     },
+     {
+      "tarih": "2005",
+      "getiri": 1.49,
+      "tuttu": false,
+      "deger": [
+       49.1,
+       10.4
+      ]
+     },
+     {
+      "tarih": "2011",
+      "getiri": 2.7,
+      "tuttu": false,
+      "deger": [
+       53.5,
+       19.2
+      ]
+     },
+     {
+      "tarih": "2014",
+      "getiri": 17.94,
+      "tuttu": false,
+      "deger": [
+       16.8,
+       35.0
+      ]
+     },
+     {
+      "tarih": "2015",
+      "getiri": 8.43,
+      "tuttu": false,
+      "deger": [
+       35.0,
+       17.9
+      ]
+     },
+     {
+      "tarih": "2021",
+      "getiri": 26.63,
+      "tuttu": false,
+      "deger": [
+       38.0,
+       47.6
+      ]
+     },
+     {
+      "tarih": "2022",
+      "getiri": -32.97,
+      "tuttu": true,
+      "deger": [
+       47.6,
+       26.6
+      ]
+     },
+     {
+      "tarih": "2025",
+      "getiri": 20.17,
+      "tuttu": false,
+      "deger": [
+       53.8,
+       24.9
+      ]
+     }
+    ],
+    "simdi": {
+     "aktif": true,
+     "hedef_yil": 2027,
+     "son_yillar": [
+      20.2,
+      12.4
+     ],
+     "gecici": true
+    },
+    "duyarlilik": [
+     {
+      "esik": 5.0,
+      "olay": 20,
+      "oran": 0.25
+     },
+     {
+      "esik": 10.0,
+      "olay": 13,
+      "oran": 0.231
+     },
+     {
+      "esik": 15.0,
+      "olay": 10,
+      "oran": 0.2
+     },
+     {
+      "esik": 20.0,
+      "olay": 7,
+      "oran": 0.286
+     }
+    ],
+    "ufuk": "12"
+   },
+   "etkin_agirlik": 0.361,
+   "kullanilan_oran": 0.223,
+   "oran_kaynagi": "tarihsel",
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-002",
+    "baslik": "ABD borsası her 10 yılda bir zirveden %30'dan fazla düşer",
+    "varlik": "SP500",
+    "kosul": {
+     "tip": "periyodik_dusus",
+     "pencere_yil": 10,
+     "esik_yuzde": 30
+    },
+    "sonuc": {
+     "tip": "pencere_icinde"
+    },
+    "iddia_olasiligi": 0.9,
+    "kullanici_agirligi": 0.0,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1927-12",
+    "sonuc": {
+     "olay_sayisi": 89,
+     "bagimsiz_olay": 7,
+     "tutan": 61,
+     "tarihsel_oran": 0.685,
+     "guven_araligi": [
+      0.583,
+      0.772
+     ],
+     "baz_oran": null,
+     "fark_iddia": 0.215,
+     "uyari": true,
+     "guven": 0.615
+    },
+    "olaylar": [
+     {
+      "tarih": "1991-2000",
+      "getiri": -36.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "1992-2001",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1993-2002",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1994-2003",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1995-2004",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1996-2005",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1997-2006",
+      "getiri": -49.1,
+      "tuttu": true
+     },
+     {
+      "tarih": "1998-2007",
+      "getiri": -51.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "1999-2008",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2000-2009",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2001-2010",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2002-2011",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2003-2012",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2004-2013",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2005-2014",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2006-2015",
+      "getiri": -56.8,
+      "tuttu": true
+     },
+     {
+      "tarih": "2007-2016",
+      "getiri": -53.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2008-2017",
+      "getiri": -27.6,
+      "tuttu": false
+     },
+     {
+      "tarih": "2009-2018",
+      "getiri": -19.8,
+      "tuttu": false
+     },
+     {
+      "tarih": "2010-2019",
+      "getiri": -33.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2011-2020",
+      "getiri": -33.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2012-2021",
+      "getiri": -33.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2013-2022",
+      "getiri": -33.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2014-2023",
+      "getiri": -33.9,
+      "tuttu": true
+     },
+     {
+      "tarih": "2015-2024",
+      "getiri": -33.9,
+      "tuttu": true
+     }
+    ],
+    "dusus_donemleri": [
+     "1929-10",
+     "1970-05",
+     "1974-07",
+     "1987-10",
+     "2001-09",
+     "2008-10",
+     "2020-03"
+    ],
+    "son_dusus": "2020-03",
+    "simdi": {
+     "aktif": false,
+     "zirveden": -3.1,
+     "son_dusustan_yil": 6.7
+    },
+    "duyarlilik": []
+   },
+   "etkin_agirlik": 0.0,
+   "kullanilan_oran": null,
+   "oran_kaynagi": null,
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-003",
+    "baslik": "Reel faiz negatifken altın 12 ayda yükselir",
+    "varlik": "ALTIN",
+    "kosul": {
+     "tip": "gosterge_esik",
+     "gosterge": "reel10",
+     "esik": 0,
+     "yon": "alti"
+    },
+    "sonuc": {
+     "tip": "sonraki_n_ay",
+     "ay": 12,
+     "yon": "yukselis"
+    },
+    "iddia_olasiligi": 0.7,
+    "kullanici_agirligi": 0.5,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1975-01",
+    "sonuc": {
+     "olay_sayisi": 14,
+     "bagimsiz_olay": 14,
+     "tutan": 9,
+     "tarihsel_oran": 0.643,
+     "guven_araligi": [
+      0.388,
+      0.837
+     ],
+     "baz_oran": 0.597,
+     "fark_iddia": 0.057,
+     "uyari": false,
+     "guven": 0.737
+    },
+    "olaylar": [
+     {
+      "tarih": "1975-01",
+      "getiri": -25.57,
+      "tuttu": false,
+      "deger": -4.3
+     },
+     {
+      "tarih": "1978-10",
+      "getiri": 72.69,
+      "tuttu": true,
+      "deger": -0.29
+     },
+     {
+      "tarih": "1979-10",
+      "getiri": 68.62,
+      "tuttu": true,
+      "deger": -1.77
+     },
+     {
+      "tarih": "1980-10",
+      "getiri": -33.74,
+      "tuttu": false,
+      "deger": -1.02
+     },
+     {
+      "tarih": "2005-09",
+      "getiri": 27.63,
+      "tuttu": true,
+      "deger": -0.49
+     },
+     {
+      "tarih": "2007-11",
+      "getiri": 4.35,
+      "tuttu": true,
+      "deger": -0.16
+     },
+     {
+      "tarih": "2011-05",
+      "getiri": 1.74,
+      "tuttu": true,
+      "deger": -0.4
+     },
+     {
+      "tarih": "2012-06",
+      "getiri": -23.68,
+      "tuttu": false,
+      "deger": -0.04
+     },
+     {
+      "tarih": "2017-01",
+      "getiri": 10.79,
+      "tuttu": true,
+      "deger": -0.07
+     },
+     {
+      "tarih": "2018-07",
+      "getiri": 16.54,
+      "tuttu": true,
+      "deger": -0.06
+     },
+     {
+      "tarih": "2019-08",
+      "getiri": 30.25,
+      "tuttu": true,
+      "deger": -0.12
+     },
+     {
+      "tarih": "2020-08",
+      "getiri": -8.11,
+      "tuttu": false,
+      "deger": -0.66
+     },
+     {
+      "tarih": "2021-08",
+      "getiri": -5.05,
+      "tuttu": false,
+      "deger": -3.97
+     },
+     {
+      "tarih": "2022-08",
+      "getiri": 13.89,
+      "tuttu": true,
+      "deger": -5.36
+     }
+    ],
+    "simdi": {
+     "aktif": false,
+     "son_ay": "2026-10"
+    },
+    "duyarlilik": [],
+    "ufuk": "12"
+   },
+   "etkin_agirlik": 0.368,
+   "kullanilan_oran": 0.7,
+   "oran_kaynagi": "iddia",
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-004",
+    "baslik": "Bitcoin halving'den sonraki 12 ayda yükselir",
+    "varlik": "BTC",
+    "kosul": {
+     "tip": "olay_sonrasi",
+     "olay": "btc_halving",
+     "pencere_ay": 12
+    },
+    "sonuc": {
+     "tip": "sonraki_n_ay",
+     "ay": 12,
+     "yon": "yukselis"
+    },
+    "iddia_olasiligi": 0.8,
+    "kullanici_agirligi": 0.5,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "2014-09",
+    "sonuc": {
+     "olay_sayisi": 3,
+     "bagimsiz_olay": 3,
+     "tutan": 3,
+     "tarihsel_oran": 1.0,
+     "guven_araligi": [
+      0.438,
+      1.0
+     ],
+     "baz_oran": 0.709,
+     "fark_iddia": -0.2,
+     "uyari": true,
+     "guven": 0.375
+    },
+    "olaylar": [
+     {
+      "tarih": "2016-07",
+      "getiri": 360.29,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2020-05",
+      "getiri": 294.59,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2024-04",
+      "getiri": 55.36,
+      "tuttu": true,
+      "deger": null
+     }
+    ],
+    "simdi": {
+     "aktif": false,
+     "son_ay": "2026-10"
+    },
+    "duyarlilik": [],
+    "ufuk": "12"
+   },
+   "etkin_agirlik": 0.188,
+   "kullanilan_oran": 0.884,
+   "oran_kaynagi": "tarihsel",
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-005",
+    "baslik": "Nasdaq 3 ayda %15'ten fazla düştüyse sonraki 6 ay yükselir",
+    "varlik": "NASDAQ100",
+    "kosul": {
+     "tip": "son_n_ay_getiri",
+     "ay": 3,
+     "esik_yuzde": 15,
+     "yon": "alti"
+    },
+    "sonuc": {
+     "tip": "sonraki_n_ay",
+     "ay": 6,
+     "yon": "yukselis"
+    },
+    "iddia_olasiligi": 0.65,
+    "kullanici_agirligi": 0.5,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1985-10",
+    "sonuc": {
+     "olay_sayisi": 11,
+     "bagimsiz_olay": 11,
+     "tutan": 6,
+     "tarihsel_oran": 0.545,
+     "guven_araligi": [
+      0.28,
+      0.787
+     ],
+     "baz_oran": 0.743,
+     "fark_iddia": 0.105,
+     "uyari": false,
+     "guven": 0.688
+    },
+    "olaylar": [
+     {
+      "tarih": "1986-09",
+      "getiri": 35.31,
+      "tuttu": true,
+      "deger": -15.45
+     },
+     {
+      "tarih": "1987-10",
+      "getiri": 17.23,
+      "tuttu": true,
+      "deger": -23.57
+     },
+     {
+      "tarih": "1990-08",
+      "getiri": 29.18,
+      "tuttu": true,
+      "deger": -18.01
+     },
+     {
+      "tarih": "2000-05",
+      "getiri": -24.59,
+      "tuttu": false,
+      "deger": -22.1
+     },
+     {
+      "tarih": "2000-11",
+      "getiri": -28.19,
+      "tuttu": false,
+      "deger": -38.53
+     },
+     {
+      "tarih": "2001-08",
+      "getiri": -7.52,
+      "tuttu": false,
+      "deger": -18.35
+     },
+     {
+      "tarih": "2002-04",
+      "getiri": -22.51,
+      "tuttu": false,
+      "deger": -17.62
+     },
+     {
+      "tarih": "2008-01",
+      "getiri": 0.42,
+      "tuttu": true,
+      "deger": -17.76
+     },
+     {
+      "tarih": "2008-10",
+      "getiri": 4.46,
+      "tuttu": true,
+      "deger": -27.82
+     },
+     {
+      "tarih": "2018-12",
+      "getiri": 21.19,
+      "tuttu": true,
+      "deger": -17.01
+     },
+     {
+      "tarih": "2022-06",
+      "getiri": -4.9,
+      "tuttu": false,
+      "deger": -22.47
+     }
+    ],
+    "simdi": {
+     "aktif": false,
+     "son_ay": "2026-10"
+    },
+    "duyarlilik": [
+     {
+      "esik": 7.5,
+      "olay": 27,
+      "oran": 0.778
+     },
+     {
+      "esik": 15.0,
+      "olay": 11,
+      "oran": 0.545
+     },
+     {
+      "esik": 22.5,
+      "olay": 6,
+      "oran": 0.667
+     },
+     {
+      "esik": 30.0,
+      "olay": 4,
+      "oran": 0.75
+     }
+    ],
+    "ufuk": "6"
+   },
+   "etkin_agirlik": 0.344,
+   "kullanilan_oran": 0.65,
+   "oran_kaynagi": "iddia",
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-006",
+    "baslik": "VIX 30'un üstündeyken S&P 500 sonraki 12 ayda yükselir",
+    "varlik": "SP500",
+    "kosul": {
+     "tip": "gosterge_esik",
+     "gosterge": "vix_vekil",
+     "esik": 30,
+     "yon": "uzeri"
+    },
+    "sonuc": {
+     "tip": "sonraki_n_ay",
+     "ay": 12,
+     "yon": "yukselis"
+    },
+    "iddia_olasiligi": 0.75,
+    "kullanici_agirligi": 0.5,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1927-12",
+    "sonuc": {
+     "olay_sayisi": 11,
+     "bagimsiz_olay": 11,
+     "tutan": 9,
+     "tarihsel_oran": 0.818,
+     "guven_araligi": [
+      0.523,
+      0.949
+     ],
+     "baz_oran": 0.694,
+     "fark_iddia": -0.068,
+     "uyari": false,
+     "guven": 0.688
+    },
+    "olaylar": [
+     {
+      "tarih": "1975-02",
+      "getiri": 22.21,
+      "tuttu": true,
+      "deger": 32.38
+     },
+     {
+      "tarih": "1987-11",
+      "getiri": 18.84,
+      "tuttu": true,
+      "deger": 31.65
+     },
+     {
+      "tarih": "1997-11",
+      "getiri": 21.8,
+      "tuttu": true,
+      "deger": 32.21
+     },
+     {
+      "tarih": "2001-09",
+      "getiri": -21.68,
+      "tuttu": false,
+      "deger": 35.07
+     },
+     {
+      "tarih": "2002-09",
+      "getiri": 22.16,
+      "tuttu": true,
+      "deger": 37.65
+     },
+     {
+      "tarih": "2008-09",
+      "getiri": -9.37,
+      "tuttu": false,
+      "deger": 30.24
+     },
+     {
+      "tarih": "2010-05",
+      "getiri": 23.48,
+      "tuttu": true,
+      "deger": 31.93
+     },
+     {
+      "tarih": "2011-08",
+      "getiri": 15.4,
+      "tuttu": true,
+      "deger": 35.03
+     },
+     {
+      "tarih": "2020-03",
+      "getiri": 53.71,
+      "tuttu": true,
+      "deger": 57.74
+     },
+     {
+      "tarih": "2022-10",
+      "getiri": 8.31,
+      "tuttu": true,
+      "deger": 30.01
+     },
+     {
+      "tarih": "2025-04",
+      "getiri": 29.45,
+      "tuttu": true,
+      "deger": 31.97
+     }
+    ],
+    "simdi": {
+     "aktif": false,
+     "son_ay": "2026-10"
+    },
+    "duyarlilik": [
+     {
+      "esik": 15.0,
+      "olay": 49,
+      "oran": 0.755
+     },
+     {
+      "esik": 30.0,
+      "olay": 11,
+      "oran": 0.818
+     },
+     {
+      "esik": 45.0,
+      "olay": 2,
+      "oran": 1.0
+     },
+     {
+      "esik": 60.0,
+      "olay": 1,
+      "oran": 1.0
+     }
+    ],
+    "ufuk": "12"
+   },
+   "etkin_agirlik": 0.344,
+   "kullanilan_oran": 0.75,
+   "oran_kaynagi": "iddia",
+   "durum": "ok"
+  },
+  {
+   "iddia": {
+    "id": "IDD-007",
+    "baslik": "ABD seçim yılından sonraki 12 ayda Nasdaq yükselir",
+    "varlik": "NASDAQ100",
+    "kosul": {
+     "tip": "olay_sonrasi",
+     "olay": "abd_secimi",
+     "pencere_ay": 1
+    },
+    "sonuc": {
+     "tip": "sonraki_n_ay",
+     "ay": 12,
+     "yon": "yukselis"
+    },
+    "iddia_olasiligi": 0.7,
+    "kullanici_agirligi": 0.3,
+    "kaynak": "ekip görüşü",
+    "durum": "aktif",
+    "olusturma_tarihi": "2026-10-24"
+   },
+   "test": {
+    "durum": "ok",
+    "veri_baslangic": "1985-10",
+    "sonuc": {
+     "olay_sayisi": 10,
+     "bagimsiz_olay": 10,
+     "tutan": 9,
+     "tarihsel_oran": 0.9,
+     "guven_araligi": [
+      0.596,
+      0.982
+     ],
+     "baz_oran": 0.827,
+     "fark_iddia": -0.2,
+     "uyari": true,
+     "guven": 0.667
+    },
+    "olaylar": [
+     {
+      "tarih": "1988-11",
+      "getiri": 32.66,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "1992-11",
+      "getiri": 10.2,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "1996-11",
+      "getiri": 25.96,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2000-11",
+      "getiri": -36.32,
+      "tuttu": false,
+      "deger": null
+     },
+     {
+      "tarih": "2004-11",
+      "getiri": 6.43,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2008-11",
+      "getiri": 49.06,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2012-11",
+      "getiri": 30.25,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2016-11",
+      "getiri": 32.32,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2020-11",
+      "getiri": 31.53,
+      "tuttu": true,
+      "deger": null
+     },
+     {
+      "tarih": "2024-11",
+      "getiri": 21.52,
+      "tuttu": true,
+      "deger": null
+     }
+    ],
+    "simdi": {
+     "aktif": false,
+     "son_ay": "2026-10"
+    },
+    "duyarlilik": [],
+    "ufuk": "12"
+   },
+   "etkin_agirlik": 0.2,
+   "kullanilan_oran": 0.888,
+   "oran_kaynagi": "tarihsel",
+   "durum": "ok"
+  }
+ ]
+}
