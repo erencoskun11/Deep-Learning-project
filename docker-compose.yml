@@ -1,0 +1,124 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: proje_postgres
+    environment:
+      POSTGRES_USER: proje
+      POSTGRES_PASSWORD: proje
+      POSTGRES_DB: proje
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=40"]
+    volumes:
+      - postgres_veri:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U proje -d proje"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    deploy:
+      resources:
+        limits:
+          memory: 384M
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: proje_backend
+    environment:
+      PROJE_KOK: /app
+      VERITABANI_URL: postgresql://proje:proje@postgres:5432/proje
+      MODEL_PARALEL: threads
+      MODEL_IS_SAYISI: "2"
+      OTOMATIK_GUNCELLEME: "1"
+      GUNCELLEME_ARALIGI_SAAT: "24"
+      TZ: Europe/Istanbul
+      DERIN_MODEL: "1"
+      KERAS_BACKEND: torch
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      DERIN_IS_PARCACIGI: "2"
+      FINBERT: "1"
+      HF_HOME: /app/data/hf
+    volumes:
+      - ./data:/app/data
+      - ./kutuphane:/app/kutuphane
+      - ./raporlar:/app/raporlar
+      - ./backend:/app/backend
+      - ./src:/app/src
+    ports:
+      - "8000:8000"
+    command: ["uvicorn", "backend.app.main:uygulama", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          memory: 2560M
+    restart: unless-stopped
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.18.0
+    container_name: proje_mlflow
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --artifacts-destination /mlflow/artifacts
+    volumes:
+      - mlflow_veri:/mlflow
+    ports:
+      - "5000:5000"
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+    restart: unless-stopped
+
+  prefect:
+    image: prefecthq/prefect:3-python3.11
+    container_name: proje_prefect
+    command: ["prefect", "server", "start", "--host", "0.0.0.0", "--port", "4200"]
+    environment:
+      PREFECT_API_DATABASE_CONNECTION_URL: postgresql+asyncpg://proje:proje@postgres:5432/prefect
+      PREFECT_SERVER_API_HOST: 0.0.0.0
+      PREFECT_UI_API_URL: http://localhost:4200/api
+    ports:
+      - "4200:4200"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana-oss:11.3.1
+    container_name: proje_grafana
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+    volumes:
+      - grafana_veri:/var/lib/grafana
+      - ./docker/grafana/provisioning:/etc/grafana/provisioning:ro
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+    restart: unless-stopped
+
+volumes:
+  postgres_veri:
+  mlflow_veri:
+  grafana_veri:
