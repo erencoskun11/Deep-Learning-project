@@ -1,0 +1,815 @@
+{
+ "uretim": "2026-10-31T21:28:35Z",
+ "surum": "makro-1",
+ "son_ay": "2026-08",
+ "hedefler": {
+  "y10": {
+   "son_deger": 4.68,
+   "son_ay": "2026-08",
+   "ufuklar": {
+    "1": {
+     "ufuk_ay": 1,
+     "hedef_ay": "2026-09",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -0.42,
+      "0.1": -0.3,
+      "0.25": -0.16,
+      "0.5": -0.01,
+      "0.75": 0.16,
+      "0.9": 0.33,
+      "0.95": 0.43
+     },
+     "seviye": {
+      "0.05": 4.26,
+      "0.1": 4.38,
+      "0.25": 4.52,
+      "0.5": 4.67,
+      "0.75": 4.84,
+      "0.9": 5.01,
+      "0.95": 5.11
+     },
+     "p_dusus": 0.515,
+     "degerlendirme": {
+      "ornek": 319,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.0492,
+        "beceri": 0.0,
+        "kapsama_90": 0.966,
+        "yon_isabet": 0.517
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.0489,
+        "beceri": 0.0057,
+        "kapsama_90": 0.9,
+        "yon_isabet": 0.492
+       },
+       "sabit": {
+        "pinball": 0.0494,
+        "beceri": -0.0026,
+        "kapsama_90": 0.966,
+        "yon_isabet": 0.034
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "3": {
+     "ufuk_ay": 3,
+     "hedef_ay": "2026-11",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -0.873,
+      "0.1": -0.642,
+      "0.25": -0.34,
+      "0.5": 0.02,
+      "0.75": 0.3,
+      "0.9": 0.63,
+      "0.95": 0.911
+     },
+     "seviye": {
+      "0.05": 3.807,
+      "0.1": 4.038,
+      "0.25": 4.34,
+      "0.5": 4.7,
+      "0.75": 4.98,
+      "0.9": 5.31,
+      "0.95": 5.591
+     },
+     "p_dusus": 0.486,
+     "degerlendirme": {
+      "ornek": 317,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.0996,
+        "beceri": 0.0,
+        "kapsama_90": 0.972,
+        "yon_isabet": 0.413
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.102,
+        "beceri": -0.0237,
+        "kapsama_90": 0.89,
+        "yon_isabet": 0.454
+       },
+       "sabit": {
+        "pinball": 0.099,
+        "beceri": 0.0064,
+        "kapsama_90": 0.972,
+        "yon_isabet": 0.016
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "6": {
+     "ufuk_ay": 6,
+     "hedef_ay": "2027-02",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -1.28,
+      "0.1": -1.005,
+      "0.25": -0.502,
+      "0.5": -0.05,
+      "0.75": 0.46,
+      "0.9": 0.925,
+      "0.95": 1.315
+     },
+     "seviye": {
+      "0.05": 3.4,
+      "0.1": 3.675,
+      "0.25": 4.178,
+      "0.5": 4.63,
+      "0.75": 5.14,
+      "0.9": 5.605,
+      "0.95": 5.995
+     },
+     "p_dusus": 0.524,
+     "degerlendirme": {
+      "ornek": 314,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.1426,
+        "beceri": 0.0,
+        "kapsama_90": 0.981,
+        "yon_isabet": 0.522
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.1518,
+        "beceri": -0.0646,
+        "kapsama_90": 0.901,
+        "yon_isabet": 0.5
+       },
+       "sabit": {
+        "pinball": 0.1425,
+        "beceri": 0.0009,
+        "kapsama_90": 0.981,
+        "yon_isabet": 0.006
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "12": {
+     "ufuk_ay": 12,
+     "hedef_ay": "2027-08",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -2.062,
+      "0.1": -1.337,
+      "0.25": -0.75,
+      "0.5": -0.08,
+      "0.75": 0.68,
+      "0.9": 1.21,
+      "0.95": 1.858
+     },
+     "seviye": {
+      "0.05": 2.618,
+      "0.1": 3.343,
+      "0.25": 3.93,
+      "0.5": 4.6,
+      "0.75": 5.36,
+      "0.9": 5.89,
+      "0.95": 6.538
+     },
+     "p_dusus": 0.526,
+     "degerlendirme": {
+      "ornek": 308,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.2031,
+        "beceri": 0.0,
+        "kapsama_90": 0.984,
+        "yon_isabet": 0.451
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.2244,
+        "beceri": -0.1053,
+        "kapsama_90": 0.886,
+        "yon_isabet": 0.49
+       },
+       "sabit": {
+        "pinball": 0.1987,
+        "beceri": 0.0212,
+        "kapsama_90": 0.987,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    }
+   }
+  },
+  "enf": {
+   "son_deger": 3.397,
+   "son_ay": "2026-08",
+   "ufuklar": {
+    "1": {
+     "ufuk_ay": 1,
+     "hedef_ay": "2026-09",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -0.671,
+      "0.1": -0.459,
+      "0.25": -0.22,
+      "0.5": -0.005,
+      "0.75": 0.214,
+      "0.9": 0.471,
+      "0.95": 0.623
+     },
+     "seviye": {
+      "0.05": 2.725,
+      "0.1": 2.937,
+      "0.25": 3.176,
+      "0.5": 3.391,
+      "0.75": 3.611,
+      "0.9": 3.868,
+      "0.95": 4.019
+     },
+     "p_dusus": 0.506,
+     "degerlendirme": {
+      "ornek": 317,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.0995,
+        "beceri": 0.0,
+        "kapsama_90": 0.883,
+        "yon_isabet": 0.498
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.099,
+        "beceri": 0.0048,
+        "kapsama_90": 0.855,
+        "yon_isabet": 0.552
+       },
+       "sabit": {
+        "pinball": 0.0995,
+        "beceri": 0.0006,
+        "kapsama_90": 0.883,
+        "yon_isabet": 0.003
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "3": {
+     "ufuk_ay": 3,
+     "hedef_ay": "2026-11",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -1.535,
+      "0.1": -0.992,
+      "0.25": -0.46,
+      "0.5": -0.007,
+      "0.75": 0.47,
+      "0.9": 1.043,
+      "0.95": 1.461
+     },
+     "seviye": {
+      "0.05": 1.862,
+      "0.1": 2.404,
+      "0.25": 2.936,
+      "0.5": 3.389,
+      "0.75": 3.866,
+      "0.9": 4.44,
+      "0.95": 4.858
+     },
+     "p_dusus": 0.504,
+     "degerlendirme": {
+      "ornek": 315,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.2144,
+        "beceri": 0.0,
+        "kapsama_90": 0.905,
+        "yon_isabet": 0.498
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.2154,
+        "beceri": -0.0046,
+        "kapsama_90": 0.863,
+        "yon_isabet": 0.562
+       },
+       "sabit": {
+        "pinball": 0.2142,
+        "beceri": 0.0011,
+        "kapsama_90": 0.905,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "6": {
+     "ufuk_ay": 6,
+     "hedef_ay": "2027-02",
+     "model": "gbm_uyumlu",
+     "degisim": {
+      "0.05": -1.709,
+      "0.1": -1.111,
+      "0.25": -0.584,
+      "0.5": 0.096,
+      "0.75": 0.696,
+      "0.9": 1.106,
+      "0.95": 1.652
+     },
+     "seviye": {
+      "0.05": 1.687,
+      "0.1": 2.285,
+      "0.25": 2.813,
+      "0.5": 3.493,
+      "0.75": 4.092,
+      "0.9": 4.502,
+      "0.95": 5.048
+     },
+     "p_dusus": 0.465,
+     "degerlendirme": {
+      "ornek": 312,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.327,
+        "beceri": 0.0,
+        "kapsama_90": 0.901,
+        "yon_isabet": 0.413
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.3156,
+        "beceri": 0.0347,
+        "kapsama_90": 0.891,
+        "yon_isabet": 0.538
+       },
+       "sabit": {
+        "pinball": 0.3265,
+        "beceri": 0.0016,
+        "kapsama_90": 0.901,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "gbm_uyumlu"
+     }
+    },
+    "12": {
+     "ufuk_ay": 12,
+     "hedef_ay": "2027-08",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -4.215,
+      "0.1": -2.891,
+      "0.25": -1.164,
+      "0.5": 0.002,
+      "0.75": 1.07,
+      "0.9": 2.587,
+      "0.95": 3.778
+     },
+     "seviye": {
+      "0.05": -0.818,
+      "0.1": 0.506,
+      "0.25": 2.232,
+      "0.5": 3.399,
+      "0.75": 4.467,
+      "0.9": 5.983,
+      "0.95": 7.175
+     },
+     "p_dusus": 0.5,
+     "degerlendirme": {
+      "ornek": 307,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.4914,
+        "beceri": 0.0,
+        "kapsama_90": 0.906,
+        "yon_isabet": 0.479
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.5007,
+        "beceri": -0.0189,
+        "kapsama_90": 0.834,
+        "yon_isabet": 0.554
+       },
+       "sabit": {
+        "pinball": 0.491,
+        "beceri": 0.0009,
+        "kapsama_90": 0.906,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    }
+   }
+  },
+  "reel10": {
+   "son_deger": 1.284,
+   "son_ay": "2026-08",
+   "ufuklar": {
+    "1": {
+     "ufuk_ay": 1,
+     "hedef_ay": "2026-09",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -0.679,
+      "0.1": -0.511,
+      "0.25": -0.285,
+      "0.5": -0.033,
+      "0.75": 0.258,
+      "0.9": 0.533,
+      "0.95": 0.726
+     },
+     "seviye": {
+      "0.05": 0.604,
+      "0.1": 0.772,
+      "0.25": 0.999,
+      "0.5": 1.251,
+      "0.75": 1.542,
+      "0.9": 1.816,
+      "0.95": 2.01
+     },
+     "p_dusus": 0.528,
+     "degerlendirme": {
+      "ornek": 317,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.1017,
+        "beceri": 0.0,
+        "kapsama_90": 0.883,
+        "yon_isabet": 0.53
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.1009,
+        "beceri": 0.0076,
+        "kapsama_90": 0.874,
+        "yon_isabet": 0.543
+       },
+       "sabit": {
+        "pinball": 0.1021,
+        "beceri": -0.0038,
+        "kapsama_90": 0.88,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "3": {
+     "ufuk_ay": 3,
+     "hedef_ay": "2026-11",
+     "model": "gbm_uyumlu",
+     "degisim": {
+      "0.05": -0.85,
+      "0.1": -0.805,
+      "0.25": -0.525,
+      "0.5": -0.032,
+      "0.75": 0.281,
+      "0.9": 0.665,
+      "0.95": 0.689
+     },
+     "seviye": {
+      "0.05": 0.433,
+      "0.1": 0.479,
+      "0.25": 0.758,
+      "0.5": 1.252,
+      "0.75": 1.565,
+      "0.9": 1.949,
+      "0.95": 1.972
+     },
+     "p_dusus": 0.525,
+     "degerlendirme": {
+      "ornek": 315,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.211,
+        "beceri": 0.0,
+        "kapsama_90": 0.898,
+        "yon_isabet": 0.508
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.2042,
+        "beceri": 0.0322,
+        "kapsama_90": 0.889,
+        "yon_isabet": 0.584
+       },
+       "sabit": {
+        "pinball": 0.2105,
+        "beceri": 0.0023,
+        "kapsama_90": 0.895,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "gbm_uyumlu"
+     }
+    },
+    "6": {
+     "ufuk_ay": 6,
+     "hedef_ay": "2027-02",
+     "model": "gbm_uyumlu",
+     "degisim": {
+      "0.05": -1.935,
+      "0.1": -1.783,
+      "0.25": -0.564,
+      "0.5": -0.262,
+      "0.75": 0.505,
+      "0.9": 1.314,
+      "0.95": 1.425
+     },
+     "seviye": {
+      "0.05": -0.651,
+      "0.1": -0.5,
+      "0.25": 0.72,
+      "0.5": 1.021,
+      "0.75": 1.788,
+      "0.9": 2.598,
+      "0.95": 2.709
+     },
+     "p_dusus": 0.585,
+     "degerlendirme": {
+      "ornek": 312,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.3254,
+        "beceri": 0.0,
+        "kapsama_90": 0.865,
+        "yon_isabet": 0.538
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.3093,
+        "beceri": 0.0497,
+        "kapsama_90": 0.875,
+        "yon_isabet": 0.587
+       },
+       "sabit": {
+        "pinball": 0.3264,
+        "beceri": -0.0029,
+        "kapsama_90": 0.853,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "gbm_uyumlu"
+     }
+    },
+    "12": {
+     "ufuk_ay": 12,
+     "hedef_ay": "2027-08",
+     "model": "gbm_uyumlu",
+     "degisim": {
+      "0.05": -3.449,
+      "0.1": -2.536,
+      "0.25": -0.977,
+      "0.5": -0.039,
+      "0.75": 0.706,
+      "0.9": 1.404,
+      "0.95": 1.868
+     },
+     "seviye": {
+      "0.05": -2.166,
+      "0.1": -1.252,
+      "0.25": 0.306,
+      "0.5": 1.244,
+      "0.75": 1.99,
+      "0.9": 2.687,
+      "0.95": 3.151
+     },
+     "p_dusus": 0.513,
+     "degerlendirme": {
+      "ornek": 307,
+      "test_baslangic": "2000-01",
+      "skor": {
+       "iklim": {
+        "pinball": 0.4938,
+        "beceri": 0.0,
+        "kapsama_90": 0.866,
+        "yon_isabet": 0.524
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.4841,
+        "beceri": 0.0195,
+        "kapsama_90": 0.863,
+        "yon_isabet": 0.609
+       },
+       "sabit": {
+        "pinball": 0.4969,
+        "beceri": -0.0063,
+        "kapsama_90": 0.857,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "gbm_uyumlu"
+     }
+    }
+   }
+  },
+  "likidite_net": {
+   "son_deger": 859.576,
+   "son_ay": "2026-08",
+   "ufuklar": {
+    "1": {
+     "ufuk_ay": 1,
+     "hedef_ay": "2026-09",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -3.11,
+      "0.1": -1.909,
+      "0.25": -0.705,
+      "0.5": 0.39,
+      "0.75": 1.471,
+      "0.9": 3.476,
+      "0.95": 5.421
+     },
+     "seviye": {
+      "0.05": 856.466,
+      "0.1": 857.667,
+      "0.25": 858.871,
+      "0.5": 859.966,
+      "0.75": 861.047,
+      "0.9": 863.052,
+      "0.95": 864.997
+     },
+     "p_dusus": 0.411,
+     "degerlendirme": {
+      "ornek": 157,
+      "test_baslangic": "2013-07",
+      "skor": {
+       "iklim": {
+        "pinball": 0.5687,
+        "beceri": 0.0,
+        "kapsama_90": 0.949,
+        "yon_isabet": 0.548
+       },
+       "gbm_uyumlu": {
+        "pinball": 0.6284,
+        "beceri": -0.1049,
+        "kapsama_90": 0.866,
+        "yon_isabet": 0.554
+       },
+       "sabit": {
+        "pinball": 0.5556,
+        "beceri": 0.023,
+        "kapsama_90": 0.955,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "3": {
+     "ufuk_ay": 3,
+     "hedef_ay": "2026-11",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -7.096,
+      "0.1": -3.653,
+      "0.25": -1.326,
+      "0.5": 1.056,
+      "0.75": 3.471,
+      "0.9": 8.973,
+      "0.95": 14.518
+     },
+     "seviye": {
+      "0.05": 852.48,
+      "0.1": 855.923,
+      "0.25": 858.25,
+      "0.5": 860.632,
+      "0.75": 863.048,
+      "0.9": 868.55,
+      "0.95": 874.094
+     },
+     "p_dusus": 0.389,
+     "degerlendirme": {
+      "ornek": 143,
+      "test_baslangic": "2014-07",
+      "skor": {
+       "iklim": {
+        "pinball": 1.3209,
+        "beceri": 0.0,
+        "kapsama_90": 0.944,
+        "yon_isabet": 0.49
+       },
+       "gbm_uyumlu": {
+        "pinball": 1.6721,
+        "beceri": -0.2659,
+        "kapsama_90": 0.888,
+        "yon_isabet": 0.455
+       },
+       "sabit": {
+        "pinball": 1.264,
+        "beceri": 0.043,
+        "kapsama_90": 0.951,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "6": {
+     "ufuk_ay": 6,
+     "hedef_ay": "2027-02",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -13.732,
+      "0.1": -6.537,
+      "0.25": -2.335,
+      "0.5": 1.892,
+      "0.75": 6.759,
+      "0.9": 18.236,
+      "0.95": 28.633
+     },
+     "seviye": {
+      "0.05": 845.844,
+      "0.1": 853.039,
+      "0.25": 857.241,
+      "0.5": 861.468,
+      "0.75": 866.335,
+      "0.9": 877.812,
+      "0.95": 888.209
+     },
+     "p_dusus": 0.388,
+     "degerlendirme": {
+      "ornek": 140,
+      "test_baslangic": "2014-07",
+      "skor": {
+       "iklim": {
+        "pinball": 2.3213,
+        "beceri": 0.0,
+        "kapsama_90": 0.957,
+        "yon_isabet": 0.45
+       },
+       "gbm_uyumlu": {
+        "pinball": 2.6376,
+        "beceri": -0.1363,
+        "kapsama_90": 0.907,
+        "yon_isabet": 0.443
+       },
+       "sabit": {
+        "pinball": 2.1323,
+        "beceri": 0.0814,
+        "kapsama_90": 0.95,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    },
+    "12": {
+     "ufuk_ay": 12,
+     "hedef_ay": "2027-08",
+     "model": "iklim",
+     "degisim": {
+      "0.05": -17.095,
+      "0.1": -11.45,
+      "0.25": -3.177,
+      "0.5": 3.662,
+      "0.75": 18.36,
+      "0.9": 32.392,
+      "0.95": 58.617
+     },
+     "seviye": {
+      "0.05": 842.481,
+      "0.1": 848.126,
+      "0.25": 856.4,
+      "0.5": 863.238,
+      "0.75": 877.936,
+      "0.9": 891.968,
+      "0.95": 918.193
+     },
+     "p_dusus": 0.366,
+     "degerlendirme": {
+      "ornek": 134,
+      "test_baslangic": "2014-07",
+      "skor": {
+       "iklim": {
+        "pinball": 4.3168,
+        "beceri": 0.0,
+        "kapsama_90": 1.0,
+        "yon_isabet": 0.44
+       },
+       "gbm_uyumlu": {
+        "pinball": 4.7255,
+        "beceri": -0.0947,
+        "kapsama_90": 0.955,
+        "yon_isabet": 0.575
+       },
+       "sabit": {
+        "pinball": 3.9121,
+        "beceri": 0.0938,
+        "kapsama_90": 1.0,
+        "yon_isabet": 0.0
+       }
+      },
+      "secilen": "iklim"
+     }
+    }
+   }
+  }
+ }
+}
