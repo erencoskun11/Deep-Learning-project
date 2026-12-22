@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="str.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+#str_tablo td:first-child{white-space:normal;min-width:230px;max-width:320px}#str_tablo td{vertical-align:top}
+.kural-ad small{display:block;color:var(--mut);font-size:12px;font-weight:400;margin-top:2px}
+.simdi-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.simdi-izgara div{background:var(--bg);border-radius:10px;padding:10px 12px} .simdi-izgara small{display:block;color:var(--mut);font-size:12px} .simdi-izgara b{font-size:18px}
+</style>
+</head><body><main>
+<h1 data-i18n="str.baslik"></h1><p class="alt" data-i18n="str.alt"></p>
+<div class="panel"><div class="cipler" id="varliklar"></div><p class="not" id="str_bilgi" style="margin:10px 0 0"></p></div>
+<div id="hata"></div>
+<h2 data-i18n="str.simdi_baslik"></h2>
+<div class="panel"><p class="not" id="str_simdi_not"></p><div class="simdi-izgara" id="str_simdi"></div><div class="sar"><table id="str_simdi_tablo"></table></div><p class="not" data-i18n="str.simdi_uyari"></p></div>
+<h2 data-i18n="str.sonuc_baslik"></h2>
+<div class="panel">
+ <div class="sekmeler" id="str_donem"></div><p class="not" id="str_donem_bilgi" style="margin:8px 0"></p>
+ <div class="sar"><table id="str_tablo"></table></div>
+ <p id="str_sonuc" style="margin:12px 0 4px"></p><p class="not" data-i18n="str.yontem"></p>
+</div>
+<h2 data-i18n="str.egri_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="str.egri_not"></p><div class="grafik" style="height:380px"><canvas id="str_egri"></canvas></div></div>
+<script>
+let VARLIKLAR=['nasdaq100','sp500','altin','btc'],SECILI=new URLSearchParams(location.search).get('varlik')||oku('str_varlik','nasdaq100'),DONEM=oku('str_donem','tum'),D=null,G=null;
+const KURALLAR=['elde_tut','sabit_yarim','oynakta_yarisi','dusus_sonrasi_cik','dusus_sonrasi_al','kar_al','karma_risk','trend'],REF=['elde_tut','sabit_yarim'],DONEMLER=['tum','ilk_yari','ikinci_yari','son_5_yil'];
+function cipler(){const C=document.getElementById('varliklar');C.innerHTML=VARLIKLAR.map(k=>`<span class="cip ${k===SECILI?'secili':''}" data-v="${k}"><i class="renk" style="background:${varlikRengi(k)}"></i>${t('varlik.'+k)}</span>`).join('');C.querySelectorAll('.cip').forEach(c=>c.onclick=()=>{SECILI=c.dataset.v;yaz('str_varlik',SECILI);yukle()})}
+const poz=x=>x==null?'–':`%${Math.round(x*100)}`;
+function simdi(){const s=D.simdi;if(!s){document.getElementById('str_simdi').innerHTML='';document.getElementById('str_simdi_tablo').innerHTML='';return}
+ document.getElementById('str_simdi_not').textContent=t('str.simdi_not',{t:s.tarih});
+ document.getElementById('str_simdi').innerHTML=`<div><small>${t('str.s_vol')}</small><b>${t('str.vol_yuzdelik',{p:s.vol_yuzdelik})}</b></div><div><small>${t('str.s_ay')}</small><b class="${yon(s.gecmis_ay)}">${yuzdeIsaretli(s.gecmis_ay,1)}</b></div><div><small>${t('str.s_trend')}</small><b>${s.trend_ustunde?t('str.ustunde'):t('str.altinda')}</b></div>`;
+ document.getElementById('str_simdi_tablo').innerHTML=`<thead><tr><th>${t('str.kural')}</th><th class="s">${t('str.kural_diyor')}</th></tr></thead><tbody>`+KURALLAR.map(k=>`<tr><td class="kural-ad">${t(`str.k_${k}`)}</td><td class="s"><b>${s.pozisyonlar[k]===0?t('str.nakit'):s.pozisyonlar[k]===1?t('str.tam'):t('str.yarim')}</b></td></tr>`).join('')+'</tbody>'}
+function tablo(){
+ document.getElementById('str_donem').innerHTML=DONEMLER.map(k=>`<button data-k="${k}" class="${k===DONEM?'secili':''}">${t(`str.p_${k}`)}</button>`).join('');
+ document.querySelectorAll('#str_donem button').forEach(b=>b.onclick=()=>{DONEM=b.dataset.k;yaz('str_donem',DONEM);tablo()});
+ const P=D.karsilastirma[DONEM],K=P.kurallar,H=D.hukum;
+ document.getElementById('str_donem_bilgi').textContent=t('str.donem_bilgi',{a:P.baslangic,b:P.bitis});
+ const rozet=(ok,met)=>ok==null?'–':`<span class="rozet ${ok?'iyi':'kotu'}">${ok?'✓':'✗'} ${met}</span>`;
+ document.getElementById('str_tablo').innerHTML=`<thead><tr><th>${t('str.kural')}</th><th class="s">${t('str.getiri')}</th><th class="s">${t('str.sharpe')}</th><th class="s">${t('str.dusus')}</th><th class="s">${t('str.carpan')}</th><th class="s">${t('str.yatirimda')}</th><th>${t('str.iki')}</th></tr></thead><tbody>`+
+ KURALLAR.map(k=>{const o=K[k];if(!o)return '';const h=H[k];const ref=REF.includes(k);
+  return `<tr><td class="kural-ad"><b>${t(`str.k_${k}`)}</b><small>${t(`str.a_${k}`)}</small></td><td class="s">${yuzdeIsaretli(o.yillik_getiri,1)}</td><td class="s">${sayi(o.sharpe,2)}</td><td class="s">${yuzdeIsaretli(o.en_buyuk_dusus,0)}</td><td class="s">${sayi(100*o.carpan,0)}</td><td class="s">%${o.yatirimda_oran}</td><td>${ref||!h||h.durum?'–':rozet(h.sharpe_iki_yarida_iyi,t('str.r_sharpe'))+'<br>'+rozet(h.dusus_iki_yarida_az,t('str.r_dusus'))}</td></tr>`}).join('')+'</tbody>';
+ const gecen=KURALLAR.filter(k=>!REF.includes(k)&&H[k]&&H[k].sharpe_iki_yarida_iyi);
+ let m;
+ if(gecen.length)m=t('str.sonuc_var',{k:gecen.map(k=>t(`str.k_${k}`)).join(', ')})+' '+gecen.map(k=>H[k].getiri_iki_yarida_iyi?'':t('str.getiri_dustu',{k:t(`str.k_${k}`)})).join(' ');
+ else m=t('str.sonuc_yok');
+ document.getElementById('str_sonuc').innerHTML=`<b>${t('str.sonuc')}</b> ${m}`}
+function egri(){
+ const E=D.egri;if(G)G.destroy();
+ G=new Chart(document.getElementById('str_egri'),{type:'line',data:{labels:E.ay,datasets:KURALLAR.map((k,i)=>({label:t(`str.k_${k}`),data:E[k].map(v=>100*v),pointRadius:0,borderWidth:k==='elde_tut'?2.6:1.4,borderColor:k==='elde_tut'?css('--ink'):css(`--s${i+1}`),borderDash:k==='sabit_yarim'?[4,3]:[]}))},
+  options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},scales:grafikEksen({type:'logarithmic'}),plugins:{legend:{position:'bottom',labels:{color:css('--ink2'),boxWidth:12,usePointStyle:false}},tooltip:Object.assign(ipucu(),{callbacks:{label:c=>`${c.dataset.label}: ${sayi(c.parsed.y,0)}`}})}}})}
+async function yukle(){
+ try{D=await api('/api/tahmin/strateji?varlik='+SECILI)}catch(h){hataGoster('hata',h);return}
+ VARLIKLAR=['nasdaq100','sp500','altin','btc'].filter(v=>D.varliklar.includes(v));if(!VARLIKLAR.includes(SECILI))SECILI=VARLIKLAR[0];
+ cipler();document.getElementById('str_bilgi').textContent=t('str.bilgi',{a:D.veri_baslangic,b:D.veri_bitis,n:D.ay,m:sayi(D.maliyet*100,1),o:Math.round(D.esikler.oynak*100),d:Math.abs(D.esikler.dusus),y:D.esikler.yukselis,tr:D.esikler.trend_ay});
+ simdi();tablo();egri()}
+HAZIR.then(yukle);document.addEventListener('dildegisti',()=>{if(D)yukle()});document.addEventListener('temadegisti',()=>{if(D){egri()}});
+</script></main></body></html>
