@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="bek.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<style>
+.bizim{background:var(--bg);border-radius:12px;padding:14px 16px;margin:10px 0;font-size:16px;line-height:1.5}
+.bizim b{font-variant-numeric:tabular-nums}
+.izgara4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:8px 0}
+.izgara4 div{background:var(--bg);border-radius:10px;padding:10px 12px} .izgara4 small{display:block;color:var(--mut);font-size:12px} .izgara4 b{font-size:19px;font-variant-numeric:tabular-nums}
+#fed_tablo td,#bek_tablo td{vertical-align:top} #fed_tablo td.nt{white-space:normal;min-width:220px;max-width:360px}
+.hedef-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(430px,1fr));gap:12px}
+.hedef-izgara .panel{margin:0}
+</style>
+</head><body><main>
+<h1 data-i18n="bek.baslik"></h1><p class="alt" data-i18n="bek.alt"></p>
+<div id="hata"></div>
+<h2 data-i18n="bek.faiz_baslik"></h2>
+<div class="panel">
+ <p class="not" id="fed_karar"></p>
+ <div class="bizim" id="fed_bizim"></div>
+ <div class="izgara4" id="fed_kutular"></div>
+ <div class="sar"><table id="fed_tablo"></table></div>
+ <p class="not" id="fed_piyasa" style="margin-top:8px"></p>
+</div>
+<h2 data-i18n="bek.m2_baslik"></h2>
+<div class="panel"><div class="izgara4" id="m2_kutular"></div><p class="not" id="m2_not"></p></div>
+<h2 data-i18n="bek.varlik_baslik"></h2>
+<div class="panel">
+ <p class="not" data-i18n="bek.varlik_not"></p>
+ <div class="sekmeler" id="ufuk_sekme"></div>
+ <div class="sar"><table id="bek_tablo"></table></div>
+ <p class="not" id="bek_sayi" style="margin-top:8px"></p>
+</div>
+<h2 data-i18n="bek.hedef_baslik"></h2>
+<div class="hedef-izgara" id="hedefler"></div>
+<h2 data-i18n="bek.yontem_baslik"></h2>
+<div class="panel"><p class="not" data-i18n="bek.yontem"></p><p class="not" id="bek_uretim"></p></div>
+<script>
+let D=null,UFUK=oku('bek_ufuk','3');
+const VARLIKLAR=['nasdaq100','sp500','altin','btc'],UFUKLAR=['1','3','6','12'];
+const nm=x=>Math.abs(x%1)<1e-9?String(Math.abs(x)):sayi(Math.abs(x),1);
+function adim(x){if(x==null)return '–';if(Math.abs(x)<1e-9)return t('bek.degismez');return x>0?t('bek.artirim',{n:nm(x)}):t('bek.indirim',{n:nm(x)})}
+const adimSinif=x=>x==null||x===0?'':x>0?'asagi':'yukari';
+const lnk=u=>u?`<a href="${u}" target="_blank" rel="noopener noreferrer">${t('bek.kaynak')}</a>`:'';
+const esc=s=>String(s==null?'':s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+function faiz(){const f=D.fed,b=f.bizim;
+ document.getElementById('fed_karar').textContent=t('bek.karar',{a:sayi(f.mevcut_aralik[0],2),b:sayi(f.mevcut_aralik[1],2),t:f.karar_tarihi,k:f.karar||''});
+ document.getElementById('fed_bizim').innerHTML=t('bek.bizim_metin',{a26:`<b>${adim(b.adim_2026)}</b>`,a27:`<b>${adim(b.adim_2027)}</b>`,s27:`<b>%${sayi(b.seviye_2027,2)}</b>`,s26:`<b>%${sayi(b.seviye_2026,2)}</b>`,n:b.n_2027,en:adim(b.en_az_2027),ec:adim(b.en_cok_2027)});
+ const np=f.nokta_grafigi;
+ document.getElementById('fed_kutular').innerHTML=`<div><small>${t('bek.simdi')}</small><b>%${sayi(f.simdi,3)}</b></div><div><small>${t('bek.s26')}</small><b>%${sayi(b.seviye_2026,3)}</b></div><div><small>${t('bek.s27')}</small><b>%${sayi(b.seviye_2027,3)}</b></div><div><small>${t('bek.nokta27',{t:np.tarih||''})}</small><b>${np.medyan&&np.medyan['2027']!=null?'%'+sayi(np.medyan['2027'],2):'–'}</b></div>`;
+ const nok=np.medyan&&np.medyan['2026']!=null?`<tr><td><b>${t('bek.nokta_ad')}</b></td><td>${np.tarih||''}</td><td class="s ${adimSinif(np.adim['2026'])}">${adim(np.adim['2026'])}</td><td class="s ${adimSinif(np.adim['2027'])}">${adim(np.adim['2027'])}</td><td class="nt not">${t('bek.nokta_not',{a:sayi(np.medyan['2026'],1),b:sayi(np.medyan['2027'],1),c:sayi(np.medyan['2028'],1)})}</td><td>${lnk(np.kaynak)}</td></tr>`:'';
+ document.getElementById('fed_tablo').innerHTML=`<thead><tr><th>${t('bek.kurum')}</th><th>${t('bek.tarih')}</th><th class="s">${t('bek.k26')}</th><th class="s">${t('bek.k27')}</th><th>${t('bek.not')}</th><th></th></tr></thead><tbody>${nok}`+f.kurumlar.map(k=>`<tr><td><b>${esc(k.kurum)}</b></td><td>${esc(k.tarih)}</td><td class="s ${adimSinif(k.adim_2026)}">${adim(k.adim_2026)}</td><td class="s ${adimSinif(k.adim_2027)}">${adim(k.adim_2027)}</td><td class="nt not">${esc(k.not)}${k.guven&&k.guven!=='orta'?` <span class="rozet uyari">${esc(k.guven)}</span>`:''}</td><td>${lnk(k.kaynak)}</td></tr>`).join('')+'</tbody>';
+ const p=f.piyasa;document.getElementById('fed_piyasa').textContent=p?t('bek.piyasa',{b:sayi(p.bono_3ay,2),f:puanIsaretli(p.fark,2),t:p.tarih}):t('bek.piyasa_yok')}
+function m2(){const m=D.para_arzi;
+ document.getElementById('m2_kutular').innerHTML=m&&m.yillik_yuzde!=null?`<div><small>${t('bek.m2_deger',{a:m.ay||''})}</small><b>${sayi((m.deger_milyar||0)/1000,2)} ${t('bek.trilyon')}</b></div><div><small>${t('bek.m2_yillik')}</small><b>${yuzdeIsaretli(m.yillik_yuzde,1)}</b></div><div><small>${t('bek.m2_3ay')}</small><b>${yuzdeIsaretli(m.uc_ay_yuzde,1)}</b></div><div><small>${t('bek.m2_normal')}</small><b>${yuzdeIsaretli(m.normal_yillik_yuzde,1)}</b></div>`:'';
+ document.getElementById('m2_not').textContent=m&&m.z!=null?t('bek.m2_yorum',{z:sayi(m.z,2)}):t('bek.m2_yok')}
+function varliklar(){
+ document.getElementById('ufuk_sekme').innerHTML=UFUKLAR.map(u=>`<button data-u="${u}" class="${u===UFUK?'secili':''}">${t('bek.n_ay',{n:u})}</button>`).join('');
+ document.querySelectorAll('#ufuk_sekme button').forEach(b=>b.onclick=()=>{UFUK=b.dataset.u;yaz('bek_ufuk',UFUK);varliklar()});
+ const M=D.model||{};
+ const satir=a=>{const m=(M[a]||{}).ufuklar,x=m&&m[UFUK];if(!x)return `<tr><td><i class="renk" style="background:${varlikRengi(a)}"></i>${t(`varlik.${a}`)}</td><td class="not" colspan="8">${t('bek.model_yok')}</td></tr>`;
+  const c=v=>v==null?'<td class="s">–</td>':`<td class="s ${yon(v)}">${puanIsaretli(v,1)}</td>`;const hf=(x.haber||0)+(x.fed||0);
+  return `<tr><td><i class="renk" style="background:${varlikRengi(a)}"></i>${t(`varlik.${a}`)}</td><td class="s">${x.saf_olasilik!=null?'%'+Math.round(x.saf_olasilik*100):'–'}</td><td class="s"><b>%${Math.round(x.olasilik*100)}</b></td>${c(x.faiz)}${c(x.likidite)}${c(x.kurum)}${c(hf)}${c(x.toplam)}</tr>`};
+ document.getElementById('bek_tablo').innerHTML=`<thead><tr><th>${t('bek.varlik')}</th><th class="s">${t('bek.saf')}</th><th class="s">${t('bek.ayarli')}</th><th class="s">${t('bek.c_faiz')}</th><th class="s">${t('bek.c_m2')}</th><th class="s">${t('bek.c_kurum')}</th><th class="s">${t('bek.c_haber')}</th><th class="s">${t('bek.c_toplam')}</th></tr></thead><tbody>${VARLIKLAR.map(satir).join('')}</tbody>`;
+ document.getElementById('bek_sayi').textContent=t('bek.sayi_not')}
+function hedefler(){
+ document.getElementById('hedefler').innerHTML=VARLIKLAR.map(a=>{const v=D.varliklar[a]||{hedefler:[]};let ic;
+  if(!v.hedefler.length)ic=`<p class="not">${esc((D.yetersiz||{})[a]||t('bek.hedef_yok'))}</p>`;
+  else ic=`<div class="sar"><table><thead><tr><th>${t('bek.kurum')}</th><th class="s">${t('bek.hedef')}</th><th class="s">${t('bek.uzaklik')}</th><th>${t('bek.hedef_tarih')}</th><th></th></tr></thead><tbody>`+v.hedefler.map(h=>`<tr><td>${esc(h.kurum)}</td><td class="s">${fiyatBicim(h.hedef,0)}</td><td class="s ${yon(h.uzaklik)}">${yuzdeIsaretli(h.uzaklik,1)}</td><td>${esc(h.hedef_tarih)}</td><td>${lnk(h.kaynak)}</td></tr>`).join('')+`</tbody></table></div><p class="not" style="margin:6px 0 0">${v.yeterli?t('bek.medyan',{u:yuzdeIsaretli(v.medyan_uzaklik,1),y:yuzdeIsaretli(v.medyan_yillik,1)}):t('bek.az_hedef')}</p>`+(v.vekil?`<p class="not" style="margin:4px 0 0">${t('bek.vekil',{v:t(`varlik.${v.vekil}`)})}</p>`:'');
+  return `<div class="panel"><h3 style="margin-top:0"><i class="renk" style="background:${varlikRengi(a)}"></i>${t(`varlik.${a}`)}</h3>${ic}</div>`}).join('');
+ document.getElementById('bek_uretim').textContent=t('bek.uretim',{d:D.derleme_tarihi||'',u:(D.uretim||'').slice(0,10)})}
+function ciz(){faiz();m2();varliklar();hedefler()}
+async function yukle(){try{D=await api('/api/beklenti')}catch(h){hataGoster('hata',h);return}ciz()}
+HAZIR.then(yukle);document.addEventListener('dildegisti',()=>{if(D)ciz()});
+</script></main></body></html>

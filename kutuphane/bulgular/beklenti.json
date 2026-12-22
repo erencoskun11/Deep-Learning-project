@@ -1,0 +1,321 @@
+{
+ "uretim": "2026-10-31T21:24:15Z",
+ "derleme_tarihi": "2026-10-31",
+ "bugun": "2026-10-31",
+ "fed": {
+  "simdi": 3.875,
+  "mevcut_aralik": [
+   3.75,
+   4.0
+  ],
+  "karar_tarihi": "2026-10-28",
+  "karar": "Faiz aralığı değişmedi; oy 10-2, Cook ve Hammack %0,25 artırım istedi.",
+  "karar_kaynak": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/",
+  "nokta_grafigi": {
+   "tarih": "2026-09-16",
+   "medyan": {
+    "2026": 4.1,
+    "2027": 4.1,
+    "2028": 3.9,
+    "uzun_vade": 3.2
+   },
+   "adim": {
+    "2026": 1,
+    "2027": 0
+   },
+   "kaynak": "https://investinglive.com/central-banks/fed-dot-plot-signals-another-2026-rate-hike-as-growth-strengthens-and-inflation-remains-elevated/"
+  },
+  "kurumlar": [
+   {
+    "kurum": "Goldman Sachs",
+    "tarih": "2026-09-14",
+    "adim_2026": 0,
+    "adim_2027": -2,
+    "not": "Eylül'de artırım, 2027'de 2 indirim (öncekinden daha geç).",
+    "kaynak": "https://www.khaleejtimes.com/business/goldman-sachs-jp-morgan-expect-september-fed-hike-as-inflation-lingers",
+    "guven": "orta"
+   },
+   {
+    "kurum": "JPMorgan",
+    "tarih": "2026-09-14",
+    "adim_2026": 1,
+    "adim_2027": null,
+    "not": "Eylül ve Aralık'ta artırım; 2027 için açık görüş bulunamadı (sayıya katılmadı).",
+    "kaynak": "https://www.khaleejtimes.com/business/goldman-sachs-jp-morgan-expect-september-fed-hike-as-inflation-lingers",
+    "guven": "orta"
+   },
+   {
+    "kurum": "Citi",
+    "tarih": "2026-10-15",
+    "adim_2026": 1,
+    "adim_2027": -1,
+    "not": "Aralık 2026'da artırım, Haziran 2027'den itibaren indirim (adet belirtilmedi, en az 1 sayıldı).",
+    "kaynak": "https://www.thestreet.com/fed/bank-of-america-october-fed-rate-hike",
+    "guven": "düşük"
+   },
+   {
+    "kurum": "UBS",
+    "tarih": "2026-10-15",
+    "adim_2026": 1,
+    "adim_2027": 1,
+    "not": "Aralık 2026 ve Mart 2027'de artırım.",
+    "kaynak": "https://www.thestreet.com/fed/bank-of-america-october-fed-rate-hike",
+    "guven": "düşük"
+   },
+   {
+    "kurum": "Oxford Economics",
+    "tarih": "2026-09-12",
+    "adim_2026": 0,
+    "adim_2027": -1,
+    "not": "2026'da değişiklik yok, ilk indirim 2027 (adet belirtilmedi, 1 sayıldı).",
+    "kaynak": "https://www.kucoin.com/news/flash/20-wall-street-banks-update-fed-rate-forecasts-for-2026",
+    "guven": "düşük"
+   },
+   {
+    "kurum": "Morgan Stanley",
+    "tarih": "2026-09-12",
+    "adim_2026": null,
+    "adim_2027": null,
+    "not": "Bir kaynak 'ilk indirim 2027' diyor, başka bir kaynak UBS ile aynı artırım görüşünü yazıyor; çelişkili, sayıya katılmadı.",
+    "kaynak": "https://www.kucoin.com/news/flash/20-wall-street-banks-update-fed-rate-forecasts-for-2026",
+    "guven": "çelişkili"
+   },
+   {
+    "kurum": "Bank of America",
+    "tarih": "2026-10-15",
+    "adim_2026": null,
+    "adim_2027": null,
+    "not": "Ekim'de artırım bekliyordu (gerçekleşmedi); 2027 görüşü bulunamadı.",
+    "kaynak": "https://www.thestreet.com/fed/bank-of-america-october-fed-rate-hike",
+    "guven": "orta"
+   }
+  ],
+  "bizim": {
+   "adim_2026": 1.0,
+   "adim_2027": -1.0,
+   "seviye_2026": 4.125,
+   "seviye_2027": 3.875,
+   "n_2026": 6,
+   "n_2027": 5,
+   "en_az_2027": -2,
+   "en_cok_2027": 1,
+   "ay_2026": 2.0,
+   "ay_2027": 14.0
+  },
+  "piyasa": {
+   "bono_3ay": 3.97,
+   "tarih": "2026-10-30",
+   "fark": 0.1,
+   "not": "3 aylık ABD bono faizi; Fed aralığının ortasından fark."
+  }
+ },
+ "para_arzi": {
+  "seri": "ABD M2",
+  "deger_milyar": 23413.9,
+  "ay": "2026-09",
+  "yillik_yuzde": 5.7,
+  "uc_ay_yuzde": 1.5,
+  "alti_ay_yuzde": 3.5,
+  "normal_yillik_yuzde": 6.5,
+  "kaynak": "https://www.macroradar.io/m2-money-supply",
+  "not": "Rekor seviyede ama yıllık büyüme uzun vadeli ortalamaya (yaklaşık %6,5) yakın.",
+  "z": -0.217
+ },
+ "z": {
+  "faiz": {
+   "1": -0.25,
+   "3": -0.458,
+   "6": -0.333,
+   "12": -0.083
+  },
+  "likidite": -0.217
+ },
+ "yol_adimi": {
+  "1": 0.5,
+  "3": 0.92,
+  "6": 0.67,
+  "12": 0.17
+ },
+ "varliklar": {
+  "nasdaq100": {
+   "vekil": "sp500",
+   "fiyat": 7580.06982421875,
+   "hedefler": [
+    {
+     "kurum": "Morgan Stanley",
+     "tarih": "2026-05-13",
+     "hedef": 8300.0,
+     "hedef_tarih": "2027-06-30",
+     "uzaklik": 9.5,
+     "ay": 8.0,
+     "yillik_esdeger": 14.7,
+     "baslik": "S&P 500 2027 ortası hedefi 8.300",
+     "kaynak": "https://www.newsquawk.com/headlines/morgan-stanley-raises-its-sp-500-year-end-target-to-8000-prev-7800-and-its-2027-mid-year-target-to-8300"
+    },
+    {
+     "kurum": "UBS",
+     "tarih": "2026-08-21",
+     "hedef": 8400.0,
+     "hedef_tarih": "2027-06-30",
+     "uzaklik": 10.8,
+     "ay": 8.0,
+     "yillik_esdeger": 16.8,
+     "baslik": "S&P 500 2027 ortası hedefi 8.400 (UBS GWM)",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    },
+    {
+     "kurum": "Barclays",
+     "tarih": "2026-09-09",
+     "hedef": 8800.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 16.1,
+     "ay": 14.0,
+     "yillik_esdeger": 13.6,
+     "baslik": "S&P 500 2027 sonu hedefi 8.800",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    },
+    {
+     "kurum": "Goldman Sachs",
+     "tarih": "2026-10-19",
+     "hedef": 8700.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 14.8,
+     "ay": 14.0,
+     "yillik_esdeger": 12.5,
+     "baslik": "S&P 500 2027 sonu hedefi 8.700",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    }
+   ],
+   "yeterli": true,
+   "medyan_uzaklik": 12.8,
+   "medyan_yillik": 14.2
+  },
+  "sp500": {
+   "vekil": null,
+   "fiyat": 7580.06982421875,
+   "hedefler": [
+    {
+     "kurum": "Morgan Stanley",
+     "tarih": "2026-05-13",
+     "hedef": 8300.0,
+     "hedef_tarih": "2027-06-30",
+     "uzaklik": 9.5,
+     "ay": 8.0,
+     "yillik_esdeger": 14.7,
+     "baslik": "S&P 500 2027 ortası hedefi 8.300",
+     "kaynak": "https://www.newsquawk.com/headlines/morgan-stanley-raises-its-sp-500-year-end-target-to-8000-prev-7800-and-its-2027-mid-year-target-to-8300"
+    },
+    {
+     "kurum": "UBS",
+     "tarih": "2026-08-21",
+     "hedef": 8400.0,
+     "hedef_tarih": "2027-06-30",
+     "uzaklik": 10.8,
+     "ay": 8.0,
+     "yillik_esdeger": 16.8,
+     "baslik": "S&P 500 2027 ortası hedefi 8.400 (UBS GWM)",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    },
+    {
+     "kurum": "Barclays",
+     "tarih": "2026-09-09",
+     "hedef": 8800.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 16.1,
+     "ay": 14.0,
+     "yillik_esdeger": 13.6,
+     "baslik": "S&P 500 2027 sonu hedefi 8.800",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    },
+    {
+     "kurum": "Goldman Sachs",
+     "tarih": "2026-10-19",
+     "hedef": 8700.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 14.8,
+     "ay": 14.0,
+     "yillik_esdeger": 12.5,
+     "baslik": "S&P 500 2027 sonu hedefi 8.700",
+     "kaynak": "https://www.simianx.ai/stories/wall-street-sp-500-year-end-targets-forecast-vs-actual"
+    }
+   ],
+   "yeterli": true,
+   "medyan_uzaklik": 12.8,
+   "medyan_yillik": 14.2
+  },
+  "altin": {
+   "vekil": null,
+   "fiyat": 3898.89990234375,
+   "hedefler": [
+    {
+     "kurum": "HSBC",
+     "tarih": "2026-07-09",
+     "hedef": 5025.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 28.9,
+     "ay": 14.0,
+     "yillik_esdeger": 24.3,
+     "baslik": "Altın 2027 sonu hedefi 5.025",
+     "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/"
+    },
+    {
+     "kurum": "Wells Fargo",
+     "tarih": "2026-08-20",
+     "hedef": 5500.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 41.1,
+     "ay": 14.0,
+     "yillik_esdeger": 34.3,
+     "baslik": "Altın 2027 sonu hedefi 5.400-5.600 (orta nokta)",
+     "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/"
+    },
+    {
+     "kurum": "Morgan Stanley",
+     "tarih": "2026-08-20",
+     "hedef": 4450.0,
+     "hedef_tarih": "2026-12-31",
+     "uzaklik": 14.1,
+     "ay": 2.0,
+     "yillik_esdeger": 69.7,
+     "baslik": "Altın 2026 son çeyrek taban senaryo 4.450",
+     "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/"
+    },
+    {
+     "kurum": "Citi",
+     "tarih": "2026-08-24",
+     "hedef": 5000.0,
+     "hedef_tarih": "2027-08-24",
+     "uzaklik": 28.2,
+     "ay": 9.8,
+     "yillik_esdeger": 35.8,
+     "baslik": "Altın 6-12 ay hedefi 5.000",
+     "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/"
+    },
+    {
+     "kurum": "Goldman Sachs",
+     "tarih": "2026-09-18",
+     "hedef": 5400.0,
+     "hedef_tarih": "2027-12-31",
+     "uzaklik": 38.5,
+     "ay": 14.0,
+     "yillik_esdeger": 32.2,
+     "baslik": "Altın 2027 sonu hedefi 5.400 (2026 sonu 4.650)",
+     "kaynak": "https://goldenarkreserve.com/insights/gold-price-forecast-october-2026/"
+    }
+   ],
+   "yeterli": true,
+   "medyan_uzaklik": 28.9,
+   "medyan_yillik": 34.3
+  },
+  "btc": {
+   "vekil": null,
+   "fiyat": 77404.953125,
+   "hedefler": [],
+   "yeterli": false
+  }
+ },
+ "yetersiz": {
+  "btc": "Büyük bankalardan güncel ve tarihli 2027 BTC hedefi bulunamadı (eski hedefler: Bernstein/Standard Chartered 150.000 dolar, tarihsiz).",
+  "nasdaq100": "Nasdaq-100 için kurum endeks hedefi bulunamadı; S&P 500 hedefleri vekil olarak kullanılır."
+ }
+}
