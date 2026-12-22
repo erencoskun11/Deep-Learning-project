@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="gost.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+.gizgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.gkart{background:var(--kart);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;cursor:pointer;transition:border-color .15s}
+.gkart.secili{border-color:var(--vurgu);box-shadow:0 0 0 1px var(--vurgu)}
+.gkart .ad{font-size:13px;color:var(--ink2);min-height:34px} .gkart .deger{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.gkart canvas{width:100%;height:36px;margin:6px 0}
+.ydz{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--s1),var(--grid) 35%,var(--grid) 65%,var(--s8));margin:8px 0 2px}
+.ydz b{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;background:var(--ink);transform:translateX(-50%)}
+.ydz-et{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+.seviye{font-size:12px;font-weight:600}
+.tahmin-kutu{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;border-top:1px dashed var(--grid);padding-top:8px}.tahmin-kutu small{display:block;font-size:11px;color:var(--mut)}.tahmin-kutu b{font-size:15px}
+</style>
+</head><body><main>
+<h1 data-i18n="gost.baslik"></h1><p class="alt" id="alt" data-i18n="gost.alt2"></p>
+<div id="hata"></div>
+<div class="panel" id="detay" style="margin-bottom:16px;display:none">
+ <div class="panel-ust"><div><div class="ad" id="d_ad"></div><div class="buyuk" id="d_deger"></div><div style="margin-top:6px"><span id="d_degisim"></span> <span class="not" id="d_seviye"></span></div><p class="not" id="d_aciklama" style="margin:6px 0 0"></p></div><div class="sekmeler" id="sekmeler"></div></div>
+ <div class="grafik" style="height:320px;margin-top:10px"><canvas id="g"></canvas></div>
+ <p class="not" data-i18n="gost.bant_not"></p>
+</div>
+<div class="gizgara" id="liste"></div>
+<p class="not" id="tahmin_notu" style="margin-top:12px"></p>
+<h2 data-i18n="lik.baslik"></h2>
+<p class="alt" data-i18n="lik.alt"></p>
+<div id="lik_hata"></div>
+<div class="gizgara" id="lik_kartlar"></div>
+<div class="panel" id="lik_panel" style="margin-top:12px;display:none"><div class="cipler" id="lik_sec"></div><div class="grafik" style="height:280px;margin-top:8px"><canvas id="g_lik"></canvas></div><p class="not" id="lik_kaynak"></p></div>
+<h3 data-i18n="lik.gelecek"></h3>
+<div class="panel" id="lik_gelecek"></div>
+<h3 data-i18n="lik.kripto"></h3>
+<div class="panel" id="lik_kripto"></div>
+<h3 data-i18n="lik.onculuk"></h3>
+<div class="panel"><p class="not" data-i18n="lik.onculuk_not"></p><div class="sar"><table id="lik_onculuk"></table></div></div>
+<h3 data-i18n="lik.haber_olay"></h3>
+<div class="panel"><p class="not" data-i18n="lik.haber_olay_not"></p><div class="sar"><table id="lik_haber_olay"></table></div></div>
+<h2 data-i18n="mz.baslik"></h2>
+<p class="alt" data-i18n="mz.alt"></p>
+<div id="mz_hata"></div>
+<div class="panel"><div class="sar"><table id="mz_zincir"></table></div><p class="not" data-i18n="mz.zincir_not"></p></div>
+<h3 data-i18n="mz.bilesik"></h3>
+<div class="panel"><p class="not" data-i18n="mz.bilesik_not"></p><div class="sonuc-kart" id="mz_simdi"></div><div class="sar"><table id="mz_olay"></table></div></div>
+<h3 data-i18n="lik.rejim"></h3>
+<div class="panel"><p class="not" data-i18n="lik.rejim_not"></p><div class="sar"><table id="lik_rejim"></table></div></div>
+<script>
+let LISTE=[],SECILI=oku('gost_secili','vix'),ARAL=oku('gost_aralik','20y'),G=null;
+const ARALIK={'5y':60,'10y':120,'20y':240,'tumu':null};
+function seviye(y){const s=y<15?0:y<35?1:y<65?2:y<85?3:4;const r=['--s1','--s1','--ink2','--s8','--s8'][s];return `<span class="seviye" style="color:${css(r)}">${t(['gost.sv0','gost.sv1','gost.sv2','gost.sv3','gost.sv4'][s])}</span>`}
+function birimli(g,x){return g.birim==='%'?sayi(x,2)+'%':sayi(x,2)}
+function degisim12(g){const x=g.degisim_12a;return x==null?'':`<span class="degisim notr">${ok(x)} ${g.birim==='%'?puanIsaretli(x):(x>0?'+':x<0?'−':'')+sayi(Math.abs(x),2)}</span>`}
+function tahminSatiri(g){const st=g.sistem_tahmini;if(!st)return '';return `<div class="tahmin-kutu">${['3','12'].filter(u=>st[u]).map(u=>{const x=st[u].seviye;const fark=x['0.5']-g.deger;return `<div><small>${t('gost.t_ufuk',{n:u})}</small><b>${birimli(g,x['0.5'])}</b> <span class="${fark>0.05?'asagi':fark<-0.05?'yukari':''}" style="font-size:12px">${fark>0?'▲':fark<0?'▼':''}</span><small>${birimli(g,x['0.05'])} … ${birimli(g,x['0.95'])}</small></div>`}).join('')}</div>`}
+async function yukle(){
+ document.getElementById('hata').innerHTML='';
+ let d;try{d=await api('/api/gostergeler')}catch(h){hataGoster('hata',h);return}
+ LISTE=d.gostergeler;if(!LISTE.find(g=>g.anahtar===SECILI))SECILI=LISTE[0].anahtar;
+ document.getElementById('alt').textContent=t('gost.alt2')+' '+t('gost.veri_ayi')+': '+d.ay+'.';
+ document.getElementById('tahmin_notu').textContent=d.tahmin_notu;
+ const L=document.getElementById('liste');L.innerHTML='';
+ for(const g of LISTE){
+  L.insertAdjacentHTML('beforeend',`<div class="gkart ${g.anahtar===SECILI?'secili':''}" data-a="${g.anahtar}"><div class="ad">${g.ad}</div><div class="sat" style="justify-content:space-between;margin:0"><span class="deger">${birimli(g,g.deger)}</span>${degisim12(g)}</div><canvas></canvas><div class="ydz"><b style="left:${g.yuzdelik}%"></b></div><div class="ydz-et"><span>${t('gost.dusuk')}</span>${seviye(g.yuzdelik)}<span>${t('gost.yuksek')}</span></div><div class="not" style="margin-top:6px">${t('gost.yuzdelik_a',{y:g.yuzdelik,ilk:g.ilk_ay.slice(0,4)})}</div>${tahminSatiri(g)}</div>`);
+  cizSpark(L.lastElementChild.querySelector('canvas'),g.son_24,css('--vurgu'))}
+ L.querySelectorAll('.gkart').forEach(e=>e.onclick=()=>{SECILI=e.dataset.a;yaz('gost_secili',SECILI);L.querySelectorAll('.gkart').forEach(x=>x.classList.toggle('secili',x===e));detay();document.getElementById('detay').scrollIntoView({behavior:'smooth',block:'start'})});
+ detay();
+}
+async function detay(){
+ const g=LISTE.find(x=>x.anahtar===SECILI);if(!g)return;
+ let s;try{s=await api('/api/gostergeler/seri?anahtar='+SECILI)}catch(h){hataGoster('hata',h);return}
+ document.getElementById('detay').style.display='';
+ document.getElementById('d_ad').textContent=g.ad;document.getElementById('d_deger').textContent=birimli(g,g.deger);
+ document.getElementById('d_degisim').innerHTML=degisim12(g)+` <span class="not">${t('gost.12ay')}</span>`;
+ document.getElementById('d_seviye').innerHTML=' · '+seviye(g.yuzdelik)+` · ${t('gost.yuzdelik_a',{y:g.yuzdelik,ilk:g.ilk_ay.slice(0,4)})}`;
+ document.getElementById('d_aciklama').innerHTML=g.aciklama+(g.aciklama?' · ':'')+t('gost.aralik_bilgi',{p10:birimli(g,g.p10),p90:birimli(g,g.p90),min:birimli(g,g.en_dusuk),max:birimli(g,g.en_yuksek)})+(g.sistem_tahmini?'<br><b>'+t('gost.sistem_tahmini')+':</b> '+Object.entries(g.sistem_tahmini).map(([u,x])=>`${t('gost.t_ufuk',{n:u})} ${birimli(g,x.seviye['0.5'])} (${birimli(g,x.seviye['0.05'])} … ${birimli(g,x.seviye['0.95'])})`).join(' · ')+`<br><span class="not">${t('gost.t_not')}</span>`:'');
+ document.getElementById('sekmeler').innerHTML=Object.keys(ARALIK).map(a=>`<button data-a="${a}" class="${a===ARAL?'secili':''}">${t('ara.'+a)}</button>`).join('');
+ document.querySelectorAll('#sekmeler button').forEach(b=>b.onclick=()=>{ARAL=b.dataset.a;yaz('gost_aralik',ARAL);detay()});
+ const n=ARALIK[ARAL];const ay=n?s.ay.slice(-n):s.ay,dg=n?s.deger.slice(-n):s.deger;
+ const sabit=v=>ay.map(()=>v);
+ if(G)G.destroy();
+ G=new Chart(document.getElementById('g'),{type:'line',plugins:[ARTI_IMLEC],data:{labels:ay,datasets:[
+  {label:'p10',data:sabit(s.p10),borderWidth:0,pointRadius:0},
+  {label:t('gost.normal_bant'),data:sabit(s.p90),borderWidth:0,pointRadius:0,fill:'-1',backgroundColor:css('--grid')+'99'},
+  {label:t('gost.medyan'),data:sabit(s.medyan),borderColor:css('--mut'),borderDash:[4,4],borderWidth:1,pointRadius:0},
+  {label:g.ad,data:dg,borderColor:css('--vurgu'),borderWidth:2,pointRadius:0,pointHoverRadius:4,tension:.15}]},
+  options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'top',align:'start',labels:{color:css('--ink2'),usePointStyle:true,pointStyle:'circle',boxWidth:8,filter:i=>i.text!=='p10'}},tooltip:{...ipucu(),filter:i=>i.datasetIndex===3,displayColors:false,callbacks:{label:i=>birimli(g,i.raw)}}},scales:grafikEksen({ticks:{color:css('--mut'),callback:x=>g.birim==='%'?x+'%':x}})}});
+ G.options.scales.x.ticks.callback=function(x){return this.getLabelForValue(x).slice(0,4)};G.update();
+}
+let LIK=null,LSEC=oku('lik_sec','net_likidite'),GL=null;
+const LIK_AD=['net_likidite','kuresel_mb','abd_m2','euro_m2_usd','kuresel_m2','stablecoin'];
+const OLCU_AD=['net_likidite','kuresel_mb','abd_m2','euro_m2_usd','stablecoin'];
+function onculukSatir(a,o,x){const e=x.en_iyi;const yon_=v=>v==null?'–':`<span class="${yon(v)}">${sayi(v,2)}</span>`;
+ return `<tr><td>${t('varlik.'+a)}</td><td>${t('lik.'+o)}</td><td class="s">${e.gecikme_hafta}</td><td class="s">${yon_(e.korelasyon)} <span class="not">(${e.n_bagimsiz})</span></td><td class="s">${yon_(e.korelasyon_kilitli)}</td><td class="s"><span class="${yon(e.artarken)}">${yuzdeIsaretli(e.artarken,1)}</span> / <span class="${yon(e.azalirken)}">${yuzdeIsaretli(e.azalirken,1)}</span></td><td>${x.anlamli&&x.kilitli_ayni_yon?'<span class="rozet iyi">'+t('lik.guclu')+'</span>':x.kilitli_ayni_yon?'<span class="rozet uyari">'+t('lik.zayif')+'</span>':'<span class="rozet">'+t('lik.tutarsiz')+'</span>'}</td><td class="s">${x.simdi_gecikmeli==null?'–':degisimMetin(x.simdi_gecikmeli)}</td></tr>`}
+function milyar(x){return x>=1000?sayi(x/1000,2)+' '+t('lik.trilyon'):sayi(x,0)+' '+t('lik.milyar')}
+async function likidite(){
+ try{LIK=await api('/api/gostergeler/likidite')}catch(h){hataGoster('lik_hata',h);return}
+ const g=LIK.gostergeler||{},var_=LIK_AD.filter(a=>g[a]);
+ document.getElementById('lik_kartlar').innerHTML=var_.length?var_.map(a=>{const x=g[a];return `<div class="gkart ${a===LSEC?'secili':''}" data-a="${a}"><div class="ad">${t('lik.'+a)}</div><div class="deger">${milyar(x.son)}</div><div class="not">${t('lik.yillik')}: ${degisimRozet(x.yillik)} · ${t('lik.ceyreklik')}: ${degisimRozet(x.ceyreklik)}</div><div class="not">${x.son_tarih}</div></div>`}).join(''):`<div class="panel not">${t('lik.yok')}</div>`;
+ if(LIK.eksik&&LIK.eksik.length&&var_.length)document.getElementById('lik_kartlar').insertAdjacentHTML('beforeend',`<div class="gkart" style="cursor:default"><div class="ad">${t('lik.eksik')}</div><div class="not">${LIK.eksik.map(a=>t('lik.'+a)).join(', ')}</div><div class="not">${t('lik.eksik_not')}</div></div>`);
+ document.querySelectorAll('#lik_kartlar .gkart[data-a]').forEach(e=>e.onclick=()=>{LSEC=e.dataset.a;yaz('lik_sec',LSEC);likidite()});
+ if(!var_.includes(LSEC))LSEC=var_[0];
+ if(LSEC){document.getElementById('lik_panel').style.display='';const x=g[LSEC];
+  document.getElementById('lik_sec').innerHTML=`<b>${t('lik.'+LSEC)}</b>`;document.getElementById('lik_kaynak').textContent=t('lik.kaynak',{k:x.kaynak||'–'});
+  if(GL)GL.destroy();
+  GL=new Chart(document.getElementById('g_lik'),{data:{labels:x.seri.tarih,datasets:[{type:'line',label:t('lik.seviye'),data:x.seri.deger,borderColor:css('--vurgu'),borderWidth:2,pointRadius:0,yAxisID:'y'},{type:'bar',label:t('lik.yillik_deg'),data:x.seri.yillik,backgroundColor:x.seri.yillik.map(v=>v==null?'transparent':v>=0?css('--iyi')+'88':css('--kotu')+'88'),yAxisID:'y2'}]},options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'top',align:'start',labels:{color:css('--ink2'),usePointStyle:true,boxWidth:8}},tooltip:{...ipucu(),callbacks:{label:i=>i.datasetIndex===0?`${t('lik.seviye')}: ${milyar(i.raw)}`:`${t('lik.yillik_deg')}: ${yuzdeIsaretli(i.raw,1)}`}}},scales:{x:{grid:{display:false},ticks:{color:css('--mut'),maxRotation:0,autoSkip:true,callback:function(v){return this.getLabelForValue(v).slice(0,4)}}},y:{grid:{color:css('--grid')},ticks:{color:css('--mut'),callback:v=>milyar(v)}},y2:{position:'right',grid:{display:false},ticks:{color:css('--mut'),callback:v=>v+'%'}}}}});
+ }
+ const H=LIK.haber||{},T=LIK.tahmin||{};let h='';
+ h+=`<div class="sonuc-kart">`;
+ for(const [a,ad] of [['likidite_net','lik.net_likidite'],['likidite_m2','lik.abd_m2'],['likidite_kuresel','lik.kuresel_m2']]){const x=T[a];if(!x)continue;for(const u of ['3','12']){const q=x.ufuklar[u];if(!q)continue;const d=q.degisim;h+=`<div><small>${t(ad)} · ${t('gost.t_ufuk',{n:u})}</small><b class="${yon(d['0.5'])}">${yuzdeIsaretli(d['0.5'],1)}</b><small>${t('lik.aralik',{a:yuzdeIsaretli(d['0.05'],1),b:yuzdeIsaretli(d['0.95'],1)})} · ${t('lik.azalma',{p:Math.round(q.p_dusus*100)})}</small></div>`}}
+ if(H.durum==='ok'||H.durum==='yetersiz')h+=`<div><small>${t('lik.haber_durus',{g:H.gun||30})}</small><b class="${yon(H.ton||0)}">${H.ton==null?'–':(H.ton>0.15?t('lik.genisleme'):H.ton<-0.15?t('lik.daralma'):t('lik.dengeli'))}</b><small>${t('lik.sayac',{g:H.genisleme||0,d:H.daralma||0})}</small></div>`;
+ h+=`</div>`;
+ const orn=(H.ornekler||{});const liste=[...(orn.genisleme||[]).map(x=>['genisleme',x]),...(orn.daralma||[]).map(x=>['daralma',x])];
+ if(liste.length)h+=`<div style="margin-top:10px">${liste.map(([d,x])=>`<div class="not">${d==='genisleme'?'<span class="yukari">▲</span>':'<span class="asagi">▼</span>'} ${x.tarih} · ${x.baglanti?`<a href="${x.baglanti}" target="_blank" rel="noopener">${x.baslik}</a>`:x.baslik}</div>`).join('')}</div>`;
+ h+=`<p class="not">${t('lik.gelecek_not')}</p>`;
+ document.getElementById('lik_gelecek').innerHTML=h;
+ const O=LIK.onculuk||{};const os=[];for(const a of ['nasdaq100','sp500','altin','btc'])for(const o of OLCU_AD){const x=(O[a]||{})[o];if(x)os.push(onculukSatir(a,o,x))}
+ document.getElementById('lik_onculuk').innerHTML=os.length?`<thead><tr><th>${t('hab.varlik')}</th><th>${t('lik.olcu')}</th><th class="s">${t('lik.gecikme')}</th><th class="s">${t('lik.kor')}</th><th class="s">${t('lik.kor25')}</th><th class="s">${t('lik.art_azal')}</th><th>${t('lik.sonuc')}</th><th class="s">${t('lik.simdi_olcu')}</th></tr></thead><tbody>${os.join('')}</tbody>`:`<tr><td class="not">${t('lik.yok')}</td></tr>`;
+ const HO=LIK.haber_olaylari||{};const ht=document.getElementById('lik_haber_olay');
+ if(HO.durum!=='ok')ht.innerHTML=`<tr><td class="not">${t('hab.ton_yok')}</td></tr>`;
+ else{const h_=x=>x&&x.n?`<span class="${yon(x.ortalama)}">${yuzdeIsaretli(x.ortalama,1)}</span> · ↑%${Math.round(x.pozitif*100)} <span class="not">(${x.n}; ${t('lik.normal')} ${yuzdeIsaretli(x.normal,1)})</span>`:'–';
+  ht.innerHTML=`<thead><tr><th>${t('hab.varlik')}</th><th class="s">${t('lik.ho_olumlu',{n:HO.olumlu_olay})}</th><th class="s">${t('lik.ho_olumsuz',{n:HO.olumsuz_olay})}</th></tr></thead><tbody>`+['nasdaq100','sp500','altin','btc'].filter(a=>HO.varliklar[a]).map(a=>`<tr><td>${t('varlik.'+a)}</td><td class="s">${h_(HO.varliklar[a].olumlu_3a)}</td><td class="s">${h_(HO.varliklar[a].olumsuz_3a)}</td></tr>`).join('')+`</tbody><caption class="not" style="caption-side:bottom;text-align:left">${t('lik.ho_simdi',{z:sayi(HO.simdi,2),ilk:HO.ilk})}</caption>`}
+ const st=g.stablecoin,ko=(O.btc||{});let kh='';
+ if(st)kh+=`<div class="sonuc-kart"><div><small>${t('lik.stablecoin')}</small><b>${milyar(st.son)}</b><small>${t('lik.yillik')}: ${degisimRozet(st.yillik)} · ${t('lik.ceyreklik')}: ${degisimRozet(st.ceyreklik)}</small></div>`+['stablecoin','net_likidite','kuresel_mb'].filter(o=>ko[o]).map(o=>{const e=ko[o].en_iyi;return `<div><small>${t('lik.btc_ile',{o:t('lik.'+o)})}</small><b class="${yon(e.korelasyon)}">${sayi(e.korelasyon,2)}</b><small>${t('lik.btc_ozet',{l:e.gecikme_hafta,a:yuzdeIsaretli(e.artarken,1),z:yuzdeIsaretli(e.azalirken,1),k:e.korelasyon_kilitli==null?'–':sayi(e.korelasyon_kilitli,2)})}</small></div>`}).join('')+`</div>`;
+ kh+=`<p class="not">${t('lik.kripto_not')}</p>`;document.getElementById('lik_kripto').innerHTML=kh;
+ const R=LIK.rejim||{};const sat=[];
+ for(const a of ['nasdaq100','sp500','altin','btc'])for(const o of ['net_likidite','abd_m2','stablecoin']){const x=(R[a]||{})[o];if(!x)continue;const y=x['12']||x['6']||x['3'];const u=x['12']?'12':x['6']?'6':'3';sat.push(`<tr><td>${t('varlik.'+a)}</td><td>${t('lik.'+o)}</td><td class="s">${u}</td><td class="s"><span class="${yon(y.artarken.ortalama)}">${yuzdeIsaretli(y.artarken.ortalama,1)}</span> · ↑%${Math.round(y.artarken.pozitif*100)} <span class="not">(${y.artarken.n})</span></td><td class="s">${y.azalirken.n?`<span class="${yon(y.azalirken.ortalama)}">${yuzdeIsaretli(y.azalirken.ortalama,1)}</span> · ↑%${Math.round((y.azalirken.pozitif||0)*100)} <span class="not">(${y.azalirken.n})</span>`:`<span class="not">${t('lik.hic_azalmadi')}</span>`}</td></tr>`)}
+ document.getElementById('lik_rejim').innerHTML=sat.length?`<thead><tr><th>${t('hab.varlik')}</th><th>${t('lik.olcu')}</th><th class="s">${t('lik.ufuk_ay')}</th><th class="s">${t('lik.artarken')}</th><th class="s">${t('lik.azalirken')}</th></tr></thead><tbody>${sat.join('')}</tbody>`:`<tr><td class="not">${t('lik.yok')}</td></tr>`;
+}
+async function makroZincir(){
+ let d;try{d=await api('/api/gostergeler/makro-zincir')}catch(h){hataGoster('mz_hata',h);return}
+ const guc=g=>g==='guclu'?'<span class="rozet iyi">'+t('mz.guclu')+'</span>':g==='zayif'?'<span class="rozet uyari">'+t('mz.zayif')+'</span>':'<span class="rozet">'+t('mz.yok')+'</span>';
+ document.getElementById('mz_zincir').innerHTML=`<thead><tr><th>${t('mz.soru')}</th><th class="s">${t('mz.sonuc')}</th><th class="s">${t('mz.gecikme')}</th><th class="s">${t('mz.kor')}</th><th class="s">${t('mz.yarilar')}</th><th class="s">${t('mz.simdi')}</th></tr></thead><tbody>`+
+  d.zincirler.filter(z=>z.durum==='ok'&&z.iliski).map(z=>{const e=z.iliski.en_iyi;return `<tr><td style="white-space:normal">${t(`mz.z_${z.anahtar}`)}</td><td class="s">${guc(z.iliski.gucu)}</td><td class="s">${e.gecikme_ay} ${t('sen.ay')}</td><td class="s"><b class="${yon(e.korelasyon)}">${sayi(e.korelasyon,2)}</b> <span class="not">(n=${e.n})</span></td><td class="s">${sayi(e.yari1,2)} / ${sayi(e.yari2,2)}</td><td class="s">${t('mz.yuzdelik',{p:z.simdi.yuzdelik})}</td></tr>`}).join('')+'</tbody>';
+ const B=d.bilesikler||{};const adlar=Object.keys(B);
+ document.getElementById('mz_simdi').innerHTML=adlar.map(a=>{const b=B[a];const durum=b.simdi>1?t('mz.cok_yuksek'):b.simdi<-1?t('mz.cok_dusuk'):t('mz.normal');return `<div><small>${t('sig.'+a)}</small><b class="${b.simdi>1||b.simdi<-1?'asagi':''}">${(b.simdi>0?'+':'')+sayi(b.simdi,1)}</b><small>${durum} · ${b.aciklama}</small></div>`}).join('');
+ const V=['nasdaq100','sp500','altin','btc'];const sat=[];
+ for(const a of adlar)for(const yonAd of ['yukari','asagi']){const k=(B[a].olaylar||{})[yonAd];if(!k)continue;const hucreler=V.map(v=>{const x=k[v+'_6a'];return `<td class="s">${x?`<span class="${yon(x.ortalama)}">${yuzdeIsaretli(x.ortalama,1)}</span> · ↑%${Math.round(x.pozitif*100)} <span class="not">(${x.n}; ${t('lik.normal')} ${yuzdeIsaretli(x.normal,1)})</span>`:'–'}</td>`}).join('');
+  sat.push(`<tr><td>${t('sig.'+a)}</td><td>${yonAd==='yukari'?t('mz.ustte',{n:k.olay}):t('mz.altta',{n:k.olay})}</td>${hucreler}</tr>`)}
+ document.getElementById('mz_olay').innerHTML=sat.length?`<thead><tr><th>${t('mz.gosterge')}</th><th>${t('mz.durum')}</th>${V.map(v=>`<th class="s">${t('varlik.'+v)} · 6 ${t('sen.ay')}</th>`).join('')}</tr></thead><tbody>${sat.join('')}</tbody>`:'';
+}
+HAZIR.then(()=>{yukle();likidite();makroZincir()});
+document.addEventListener('dildegisti',()=>{if(LISTE.length)yukle();likidite();makroZincir()});document.addEventListener('temadegisti',()=>{if(LISTE.length)yukle();if(LIK)likidite()});
+</script>
+</main></body></html>
