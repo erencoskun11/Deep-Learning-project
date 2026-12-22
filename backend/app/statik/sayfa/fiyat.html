@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="fiy.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head><body><main>
+<h1 data-i18n="fiy.baslik"></h1><p class="alt" data-i18n="fiy.alt"></p>
+<div class="sat">
+<select id="varlik"><option value="sp500" data-i18n="fiy.sp"></option><option value="altin" data-i18n="fiy.altin"></option><option value="y10" data-i18n="fiy.y10"></option><option value="vix" data-i18n="fiy.vix"></option><option value="petrol" data-i18n="fiy.petrol"></option></select>
+<select id="aralik"><option value="1y" data-i18n="fiy.1y"></option><option value="5y" selected data-i18n="fiy.5y"></option><option value="10y" data-i18n="fiy.10y"></option><option value="20y" data-i18n="fiy.20y"></option><option value="tumu" data-i18n="fiy.tumu"></option></select>
+<button id="log"></button></div>
+<div id="hata"></div><div class="grafik"><canvas id="g"></canvas></div>
+<script>
+let ch=null,log=false;
+function logEtiket(){document.getElementById('log').textContent=log?t('fiy.lin'):t('fiy.log')}
+async function ciz(){const va=document.getElementById('varlik').value,ar=document.getElementById('aralik').value;document.getElementById('hata').innerHTML='';let d;try{d=await api(`/api/fiyat?varlik=${va}&aralik=${ar}`)}catch(h){hataGoster('hata',h);return}if(ch)ch.destroy();
+ ch=new Chart(document.getElementById('g'),{type:'line',data:{labels:d.tarih,datasets:[{data:d.deger,borderColor:css('--vurgu'),borderWidth:1.5,pointRadius:0,tension:.15}]},options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false}},scales:{x:{grid:{display:false},ticks:{color:css('--mut'),maxRotation:0,autoSkip:true,maxTicksLimit:10,callback:function(x){return this.getLabelForValue(x).slice(0,7)}}},y:{type:log?'logarithmic':'linear',grid:{color:css('--grid')},ticks:{color:css('--mut')}}}}});logEtiket()}
+document.getElementById('varlik').onchange=ciz;document.getElementById('aralik').onchange=ciz;document.getElementById('log').onclick=function(){log=!log;ciz()};document.addEventListener('temadegisti',ciz);document.addEventListener('dildegisti',ciz);
+</script>
+</main></body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="pia.baslik"></title>
+<link rel="stylesheet" href="/statik/ortak.css"><script src="/statik/ortak.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head><body><main>
+<h1 data-i18n="pia.baslik"></h1><p class="alt" data-i18n="pia.alt"></p>
+<div id="hata"></div>
+<div class="piyasa">
+ <div class="liste"><div class="baslik"><span data-i18n="pia.varlik"></span><span id="liste_aralik"></span></div><div id="liste"></div></div>
+ <div class="panel">
+  <div class="panel-ust">
+   <div><div class="ad" id="p_ad"></div><div class="buyuk" id="p_fiyat"></div><div style="margin-top:6px"><span id="p_degisim"></span> <span class="not" id="p_aralik"></span></div><div class="not" id="p_kaynak"></div></div>
+   <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end"><div class="sekmeler" id="sekmeler"></div><button id="log" style="font-size:12px;padding:4px 10px"></button></div>
+  </div>
+  <div class="grafik" style="height:360px;margin-top:10px"><canvas id="g"></canvas></div>
+  <div class="donemler" id="donemler"></div>
+  <div class="istat" id="istat"></div>
+  <p class="not" id="p_not" style="margin-top:12px"></p>
+ </div>
+</div>
+<script>
+const ARALIK=['1a','3a','6a','yb','1y','5y','10y','20y','tumu'];
+let OZET=[],SECILI=new URLSearchParams(location.search).get('varlik')||'nasdaq100',ARAL=oku('pia_aralik','1y'),LOG=false,G=null,SON=null;
+function ad(a){return t('ara.'+a)}
+function sekmeler(){document.getElementById('sekmeler').innerHTML=ARALIK.map(a=>`<button data-a="${a}" class="${a===ARAL?'secili':''}">${ad(a)}</button>`).join('');document.querySelectorAll('#sekmeler button').forEach(b=>b.onclick=()=>{ARAL=b.dataset.a;yaz('pia_aralik',ARAL);sekmeler();liste();ciz()});document.getElementById('liste_aralik').textContent=ad(ARAL)}
+function listeDegisim(v){return ARAL in v.degisim?v.degisim[ARAL]:(SON&&SON.anahtar===v.anahtar?(v.tur==='oran'?SON.istatistik.degisim_puan:SON.istatistik.degisim_yuzde):null)}
+function liste(){
+ const L=document.getElementById('liste');L.innerHTML='';
+ for(const v of OZET){const d=listeDegisim(v);
+  L.insertAdjacentHTML('beforeend',`<div class="oge ${v.anahtar===SECILI?'secili':''}" data-a="${v.anahtar}"><div><div class="ad"><i class="renk" style="background:${varlikRengi(v.anahtar)}"></i>${v.ad}</div><div class="alt">${v.vekil_ad?t('pia.vekil')+': '+v.vekil_ad+' · ':''}${v.son_tarih}${v.veri_yasi_gun>7?' <span class="asagi">⚠</span>':''}</div></div><canvas></canvas><div class="sag"><b>${fiyatBicim(v.son,v.tur==='oran'?2:undefined)}${v.tur==='oran'?'%':''}</b><span class="${yon(d)}">${d==null?'':(v.tur==='oran'?puanIsaretli(d):yuzdeIsaretli(d))}</span></div></div>`);
+  cizSpark(L.lastElementChild.querySelector('canvas'),v.spark,varlikRengi(v.anahtar))}
+ L.querySelectorAll('.oge').forEach(e=>e.onclick=()=>{SECILI=e.dataset.a;history.replaceState(null,'','?varlik='+SECILI);liste();ciz()});
+}
+function donemler(v){document.getElementById('donemler').innerHTML=['1a','3a','6a','yb','1y','5y'].map(a=>`<div data-a="${a}"><small>${ad(a)}</small><b class="${yon(v.degisim[a])}">${v.degisim[a]==null?'–':(v.tur==='oran'?puanIsaretli(v.degisim[a]):yuzdeIsaretli(v.degisim[a],1))}</b></div>`).join('');document.querySelectorAll('#donemler div').forEach(e=>e.onclick=()=>{ARAL=e.dataset.a;sekmeler();liste();ciz()})}
+async function ciz(){
+ document.getElementById('hata').innerHTML='';
+ let d;try{d=await api(`/api/piyasa/seri?varlik=${SECILI}&aralik=${ARAL}`)}catch(h){hataGoster('hata',h);return}
+ SON=d;const v=OZET.find(x=>x.anahtar===SECILI);const ist=d.istatistik;const deg=d.tur==='oran'?ist.degisim_puan:ist.degisim_yuzde;
+ document.getElementById('p_ad').innerHTML=`<i class="renk" style="background:${varlikRengi(SECILI)}"></i> ${d.ad}`;
+ document.getElementById('p_fiyat').textContent=fiyatBicim(v.son,d.tur==='oran'?2:undefined)+(d.tur==='oran'?'%':'');
+ document.getElementById('p_degisim').innerHTML=degisimRozet(deg,d.tur);
+ document.getElementById('p_aralik').textContent=`${ad(ARAL)} · ${ist.baslangic.tarih} → ${ist.bitis.tarih}`;
+ document.getElementById('p_kaynak').innerHTML=`${t('pia.son_veri')}: <b>${d.son_tarih}</b> · ${t('pia.bugun')}: ${new Date().toLocaleDateString(DIL==='tr'?'tr-TR':'en-US')}`+(d.veri_yasi_gun>7?` <span class="rozet uyari">${t('pia.eski',{n:d.veri_yasi_gun})}</span>`:'')+`<br>`+(d.vekil_ad?t('pia.vekil')+': '+d.vekil_ad+' · ':'')+(d.frekans==='gunluk'?t('pia.gunluk'):t('pia.aylik'))+' · '+t('pia.kaynak')+': '+d.kaynak;
+ donemler(v);
+ const renk=deg==null||deg>=0?css('--iyi'):css('--kotu');const ilk=d.deger[0];
+ if(G)G.destroy();
+ G=new Chart(document.getElementById('g'),{type:'line',plugins:[ARTI_IMLEC],data:{labels:d.tarih,datasets:[{data:d.deger,borderColor:renk,borderWidth:2,pointRadius:0,pointHoverRadius:5,pointHoverBackgroundColor:renk,pointHoverBorderColor:css('--kart'),pointHoverBorderWidth:2,tension:.2,fill:true,backgroundColor:c=>egimDolgu(c,renk)}]},
+  options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{...ipucu(),displayColors:false,callbacks:{title:i=>i[0].label,label:i=>{const x=i.raw;const f=d.tur==='oran'?puanIsaretli(x-ilk):yuzdeIsaretli(100*(x/ilk-1));return [fiyatBicim(x)+(d.tur==='oran'?'%':''),t('pia.baslangictan')+': '+f]}}}},
+  scales:grafikEksen({type:LOG?'logarithmic':'linear',ticks:{color:css('--mut'),callback:x=>fiyatBicim(x,Math.abs(x)>=100?0:2)}})}});
+ G.options.scales.x.ticks.callback=function(x){const l=this.getLabelForValue(x);return ['1a','3a'].includes(ARAL)?l.slice(5):l.slice(0,7)};G.update();
+ const it=[];
+ if(d.tur!=='oran'){it.push([t('pia.yillik_getiri'),ist.yillik_getiri==null?'–':yuzdeIsaretli(ist.yillik_getiri,1),t('pia.yillik_getiri_a')]);it.push([t('pia.oynaklik'),ist.yillik_oynaklik==null?'–':'%'+sayi(ist.yillik_oynaklik,1),t('pia.oynaklik_a')]);it.push([t('pia.max_dusus'),yuzdeIsaretli(ist.max_dusus.yuzde,1),ist.max_dusus.zirve+' → '+ist.max_dusus.dip]);it.push([t('pia.zirveden'),yuzdeIsaretli(ist.zirveden_uzaklik,1),t('pia.zirveden_a')])}
+ it.push([t('pia.en_yuksek'),fiyatBicim(ist.en_yuksek.deger),ist.en_yuksek.tarih]);it.push([t('pia.en_dusuk'),fiyatBicim(ist.en_dusuk.deger),ist.en_dusuk.tarih]);
+ document.getElementById('istat').innerHTML=it.map(([a,b,c])=>`<div><small>${a}</small><b>${b}</b><i>${c}</i></div>`).join('');
+ document.getElementById('p_not').textContent=d.frekans==='aylik'?t('pia.aylik_not'):'';
+ document.getElementById('log').textContent=LOG?t('fiy.lin'):t('fiy.log');
+ liste();
+}
+async function yukle(){
+ let d;try{d=await api('/api/piyasa/ozet')}catch(h){hataGoster('hata',h);return}
+ OZET=d.varliklar;if(!OZET.find(v=>v.anahtar===SECILI))SECILI=OZET[0].anahtar;sekmeler();liste();ciz();
+}
+document.getElementById('log').onclick=()=>{LOG=!LOG;ciz()};
+HAZIR.then(yukle);document.addEventListener('dildegisti',()=>{if(OZET.length)yukle()});document.addEventListener('temadegisti',()=>{if(OZET.length){liste();ciz()}});
+</script>
+</main></body></html>
